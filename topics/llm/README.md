@@ -16,7 +16,7 @@ Test evidence coverage, claim support and executable output independently. Prese
 
 <a id="tasks"></a>
 
-## 5 tasks · 9 data resources · 65 papers
+## 5 tasks · 11 data resources · 84 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -42,6 +42,9 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | BioNLP | [Citation-Aware Continual Pre-Training for Biomedical Language Models](https://aclanthology.org/2026.bionlp-1.32/) |
+| 2026 | Findings of ACL | <a id="method-biomed-enriched"></a>[Biomed-Enriched: Data-Efficient Biomedical Pretraining via Paragraph-Level Annotation](https://aclanthology.org/2026.findings-acl.1713/) |
+| 2026 | IEEE JBHI | <a id="method-biomedgpt"></a>[BioMedGPT: An Open Multimodal Large Language Model for BioMedicine](https://pubmed.ncbi.nlm.nih.gov/40030352/) · [Code](https://github.com/PharMolix/OpenBioMed/tree/v1.0) |
 | 2026 | LREC | [Injecting Structured Biomedical Knowledge into Language Models:Continual Pretraining vs. GraphRAG](https://aclanthology.org/2026.lrec-1.855/) |
 | 2025 | NEJM AI | **BiomedCLIP** · [A Multimodal Biomedical Foundation Model Trained from Fifteen Million Image-Text Pairs](https://pubmed.ncbi.nlm.nih.gov/42932457/) |
 | 2024 | arXiv | **BioMedLM** · [BioMedLM: A 2.7B Parameter Language Model Trained On Biomedical Text](https://arxiv.org/abs/2403.18421) · [Code](https://github.com/stanford-crfm/BioMedLM) |
@@ -74,7 +77,11 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-gliner-biomed"></a>[GLiNER-BioMed: a suite of efficient models for open biomedical named entity recognition](https://pubmed.ncbi.nlm.nih.gov/42172599/) · [Code](https://github.com/ds4dh/GLiNER-biomed) |
+| 2026 | BioNLP | <a id="method-kalimba"></a>[KALIMBA: Knowledge-Assisted Literature Mining for Biological Interaction Analysis](https://aclanthology.org/2026.bionlp-1.71/) |
+| 2026 | BioNLP | [What Do Biomedical NER and Entity Linking Benchmarks Measure? A Corpus-Centric Diagnostic Framework](https://aclanthology.org/2026.bionlp-1.66/) |
 | 2026 | Cell Reports Medicine | [A unified framework and benchmark for generalizable biomedical knowledge extraction and applications with large language models](https://pubmed.ncbi.nlm.nih.gov/42580345/) |
+| 2026 | NeurIPS | <a id="method-starling"></a>**Starling** · [Self Driving Datasets: From 20 Million Papers to Nuanced Biomedical Knowledge at Scale](https://arxiv.org/abs/2605.07022) · [Code](https://github.com/starling-labs/starling) |
 | 2025 | BioNLP | [Benchmarking zero-shot biomedical relation triplet extraction across language model architectures](https://aclanthology.org/2025.bionlp-1.9/) |
 | 2025 | Findings of ACL | [GLiM: Integrating Graph Transformer and LLM for Document-Level Biomedical Relation Extraction with Incomplete Labeling](https://aclanthology.org/2025.findings-acl.727/) |
 | 2025 | IEEE TCBB | [Bi-Encoder-Based Approach to Biomedical Document-Level Entity Recognition and Relation Extraction](https://pubmed.ncbi.nlm.nih.gov/40811286/) |
@@ -95,7 +102,7 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Literature retrieval
 
-**Data**  [BEIR](https://github.com/beir-cellar/beir) · [SciFact](https://github.com/allenai/scifact)
+**Data**  [BEIR](https://github.com/beir-cellar/beir) · [SciFact](https://github.com/allenai/scifact) · [R2MED](https://github.com/R2MED/R2MED)
 
 **Methods**  BM25, dense retrieval or cross-encoder reranking.
 
@@ -105,6 +112,9 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | ACL | <a id="method-pubmed-reasoner"></a>[PubMed Reasoner: Dynamic Reasoning-based Retrieval for Evidence-Grounded Biomedical Question Answering](https://aclanthology.org/2026.acl-long.763/) · [Code](https://github.com/swiftzhang125/ACL_2026_PubMed_Reasoner) |
+| 2026 | EMNLP | <a id="method-r2med"></a>[R2MED: A Benchmark for Reasoning-Driven Medical Retrieval](https://aclanthology.org/2026.emnlp-main.2138/) · [Code](https://github.com/R2MED/R2MED) |
+| 2026 | JMIR Bioinformatics and Biotechnology | [Evidence-Temporal Retrieval-Augmented Generation for Biomedical Literature Analysis: Model Development and Evaluation in an Alzheimer's Disease Case Study](https://pubmed.ncbi.nlm.nih.gov/43148130/) |
 | 2026 | Journal of the American Medical Informatics Association | [A critical evaluation of generative query expansion on biomedical literature retrieval](https://pubmed.ncbi.nlm.nih.gov/41921511/) |
 | 2026 | Nature | [Synthesizing scientific literature with retrieval-augmented language models](https://pubmed.ncbi.nlm.nih.gov/41639446/) |
 | 2025 | ACL | [Query-driven Document-level Scientific Evidence Extraction from Biomedical Studies](https://aclanthology.org/2025.acl-long.1359/) |
@@ -132,11 +142,17 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Separate evidence retrieval from answer scoring. Measure exact match or macro F1 alongside citation support and abstention.
 
+**Related methods**  [PubMed Reasoner](#method-pubmed-reasoner)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | BioNLP | [VERICITE: Evaluating Sentence-Level Citation Faithfulness in Retrieval-Augmented Medical Question Answering](https://aclanthology.org/2026.bionlp-1.62/) |
+| 2026 | BioNLP | [When Evidence Conflicts: Uncertainty and Order Effects in Retrieval-Augmented Biomedical Question Answering](https://aclanthology.org/2026.bionlp-1.50/) |
 | 2026 | Database | [MedHopQA: a disease-centred multi-hop reasoning benchmark and evaluation framework for LLM-based biomedical question answering](https://pubmed.ncbi.nlm.nih.gov/42742456/) |
+| 2026 | Findings of ACL | <a id="method-med-sraf"></a>[Med-SRAF: A Multi-Agent Framework for Medical Reasoning via Semantic Routing and Agentic Fusion](https://aclanthology.org/2026.findings-acl.1895/) |
 | 2026 | IEEE TCBB | [Efficient Tuning Framework for Resource- Constrained Biomedical Question Answering](https://pubmed.ncbi.nlm.nih.gov/41489946/) |
+| 2026 | Journal of Biomedical Informatics | <a id="method-bioace"></a>[BioACE: An automated framework for biomedical answer and citation evaluations](https://pubmed.ncbi.nlm.nih.gov/42933677/) · [Code](https://github.com/deepaknlp/BioACE) |
+| 2026 | npj Digital Medicine | [A large-scale benchmark for evaluating large language models on medical question answering in Romanian](https://pubmed.ncbi.nlm.nih.gov/41723286/) |
 | 2024 | BioNLP | [Using Large Language Models to Evaluate Biomedical Query-Focused Summarisation](https://aclanthology.org/2024.bionlp-1.18/) |
 | 2024 | Computers in Biology and Medicine | [MedConceptsQA: Open source medical concepts QA benchmark](https://pubmed.ncbi.nlm.nih.gov/39276611/) |
 | 2024 | Findings of EMNLP | [SeRTS: Self-Rewarding Tree Search for Biomedical Retrieval-Augmented Generation](https://aclanthology.org/2024.findings-emnlp.71/) |
@@ -150,18 +166,25 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Research assistants
 
-**Data**  [BLADE](https://github.com/behavioral-data/BLADE)
+**Data**  [BLADE](https://github.com/behavioral-data/BLADE) · [BioAgent Bench](https://github.com/bioagent-bench/bioagent-bench)
 
 **Methods**  Fixed workflow, tool-using model or planner with review.
 
 **Evaluation**  Use isolated test tasks and fixed budgets. Check outputs against reference analyses, verify citations and record tool failures.
 
+**Related methods**  [Med-SRAF](#method-med-sraf) · [mLLMCelltype](../cell/README.md#method-mllmcelltype)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | arXiv | <a id="method-biovirtualcellbench"></a>[BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?](https://arxiv.org/abs/2612.30162) |
 | 2026 | Biology | [Trustworthy Agentic AI in Bioinformatics: From Workflow Automation to Traceable and Validated Biological Inference](https://pubmed.ncbi.nlm.nih.gov/42737969/) |
 | 2026 | Briefings in Bioinformatics | [Evaluating agentic bioinformatics through functionality, evidence, and validation](https://pubmed.ncbi.nlm.nih.gov/43084574/) |
 | 2026 | Cell Genomics | [Agentic genomics: From pipeline automation to autonomous validation](https://pubmed.ncbi.nlm.nih.gov/42480539/) |
 | 2026 | ICLR | [SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/047c84ec50bd8ea29349b996fc64af4b-Abstract-Conference.html) |
+| 2026 | ICML | <a id="method-bioagent-bench"></a>[BioAgent Bench: An AI Agent Evaluation Suite for Bioinformatics](https://proceedings.mlr.press/v306/fa26a.html) · [Code](https://github.com/bioagent-bench/bioagent-bench) |
+| 2026 | ISMB · Bioinformatics | <a id="method-baisbench"></a>**BAISBench** · [Benchmarking AI scientists for omics data-driven biological discovery](https://pubmed.ncbi.nlm.nih.gov/42412809/) · [Code](https://github.com/EperLuo/BaisBench) |
+| 2026 | Nature Methods | <a id="method-cellvoyager"></a>[CellVoyager: AI CompBio agent generates new insights by autonomously analyzing biological data](https://pubmed.ncbi.nlm.nih.gov/41845065/) · [Code](https://github.com/zou-group/CellVoyager) |
+| 2026 | NeurIPS | <a id="method-bioxarena"></a>[BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks](https://arxiv.org/abs/2605.15766) · [Code](https://github.com/mbzuai-ai4bio/BioXArena) |
 | 2026 | Patterns | [BioMaster: Multi-agent system for automated bioinformatics analysis workflow](https://pubmed.ncbi.nlm.nih.gov/42630761/) |
 | 2026 | Science | [Autonomous biomedical research with an artificial intelligence agent](https://pubmed.ncbi.nlm.nih.gov/42424436/) |
 | 2026 | Smart Medicine | [MacAma: Multi-AI Agent as a Co-Scientist for Automated Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/42549328/) |

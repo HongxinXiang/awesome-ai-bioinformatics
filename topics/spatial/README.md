@@ -16,7 +16,7 @@ Repeat with shuffled coordinates or a matched image-only baseline to identify th
 
 <a id="tasks"></a>
 
-## 5 tasks · 7 data resources · 59 papers
+## 5 tasks · 7 data resources · 72 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -42,7 +42,10 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-dost"></a>[DOST: Distance-preserving optimization for spatial transcriptomics](https://pubmed.ncbi.nlm.nih.gov/43122930/) · [Code](https://github.com/misratasci/DOST) |
+| 2026 | Cell Reports Methods | <a id="method-rif"></a>**RIF** · [An interpretable deep learning framework for revealing fine-grained spatial domains](https://pubmed.ncbi.nlm.nih.gov/42962665/) |
 | 2026 | IEEE TCBB | [Multi-Directional State Space Modeling for Deciphering Spatial Domains From Spatially Resolved Transcriptomics](https://pubmed.ncbi.nlm.nih.gov/42056000/) |
+| 2026 | Nature Computational Science | <a id="method-spatialformer"></a>[SpatialFormer: universal spatial representation learning from subcellular molecular to multicellular landscapes](https://pubmed.ncbi.nlm.nih.gov/42533054/) · [Code](https://github.com/TerminatorJ/Spatialformer) |
 | 2025 | ICML | [Global Context-aware Representation Learning for Spatially Resolved Transcriptomics](https://proceedings.mlr.press/v267/oh25d.html) |
 | 2025 | ICML | [SToFM: a Multi-scale Foundation Model for Spatial Transcriptomics](https://proceedings.mlr.press/v267/zhao25p.html) |
 | 2025 | IEEE TCBB | [Identifying Spatial Domains From Spatial Multi-Omics Data With Graph Mutual Information and Deep Subspace Learning](https://pubmed.ncbi.nlm.nih.gov/41182949/) |
@@ -74,6 +77,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Advanced Science | <a id="method-staid"></a>[STAID: A Self-Refining Deep Learning Framework for Spatial Cell-Type Deconvolution with Biologically Informed Modeling](https://pubmed.ncbi.nlm.nih.gov/42107049/) |
+| 2026 | ECCB · Bioinformatics | <a id="method-slotdeconv"></a>[SlotDeconv: spatial transcriptomics deconvolution via diversity-constrained prototype learning and spatial refinement](https://pubmed.ncbi.nlm.nih.gov/42635200/) · [Code](https://github.com/HannahNJIT/SlotDeconv) |
 | 2026 | Genome Biology | [Benchmarking cell-type deconvolution in cross-platform transcriptomic data](https://pubmed.ncbi.nlm.nih.gov/42629550/) |
 | 2026 | iScience | [CoexpressDeconvolve enables reference-free single-cell-resolution deconvolution from spot-based spatial transcriptomics](https://pubmed.ncbi.nlm.nih.gov/42733532/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [Spatial transcriptomics deconvolution methods generalize well to spatial chromatin accessibility data](https://doi.org/10.1093/bioinformatics/btaf268) |
@@ -98,11 +103,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Hold out tissue sections. Measure landmark error in physical units and test partial overlap and tissue distortion.
 
+**Related methods**  [CORAL](../multi/README.md#method-coral)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Cell Reports Methods | <a id="method-coast"></a>**COAST** · [Image-guided alignment of consecutive multi-modal tissue slides](https://pubmed.ncbi.nlm.nih.gov/42692020/) |
 | 2026 | JCIM | [SpaVCCA Identifies Spatial Transcriptomics Domains Across Slices by Coupling Variational Autoencoder with Canonical Correlation Analysis](https://pubmed.ncbi.nlm.nih.gov/42462182/) |
 | 2026 | Journal of Computational Biology | [GMSA: A Graph Matching and Point Cloud Registration-Based Method for Spatial Transcriptomics Data Alignment](https://pubmed.ncbi.nlm.nih.gov/42364090/) |
 | 2026 | Nature Communications | [Integrative cross-sample alignment and spatially differential gene analysis for spatial transcriptomics](https://pubmed.ncbi.nlm.nih.gov/42350375/) |
+| 2026 | Nature Communications | <a id="method-geaso"></a>**GEASO** · [Network model for alignment, stitching and slice-to-volume 3D reconstruction of large-scale spatially resolved slices](https://pubmed.ncbi.nlm.nih.gov/41862490/) · [Code](https://github.com/xkmaxidian/GEASO) |
 | 2025 | CIKM | [MUSE: A Multi-slice Joint Analysis Method for Spatial Transcriptomics Experiments](https://pubmed.ncbi.nlm.nih.gov/41527556/) |
 | 2025 | Genome Biology | [Spatial transcriptomic alignment, integration, and 3D reconstruction by STAIR](https://pubmed.ncbi.nlm.nih.gov/41398698/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [Refinement strategies for Tangram for reliable single-cell to spatial mapping](https://doi.org/10.1093/bioinformatics/btaf194) |
@@ -130,7 +139,9 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | --- | --- | --- |
 | 2026 | Briefings in Bioinformatics | [Decoding cell-cell communication in spatial transcriptomics: mechanistic insights, modeling constraints, and analytical caveats](https://pubmed.ncbi.nlm.nih.gov/42704267/) |
 | 2026 | Communications Biology | [Advancing spatial cellular communication inference with ligand diffusion and transport model](https://pubmed.ncbi.nlm.nih.gov/41501529/) |
+| 2026 | Genome Biology | [Benchmarking tools for deciphering cellular crosstalk in spatially-resolved transcriptomics](https://pubmed.ncbi.nlm.nih.gov/41952215/) |
 | 2026 | IEEE Transactions on Neural Networks and Learning Systems | [RegSDE-Comm: Neural Stochastic Differential Equation-Based Dynamic Spatial Accessibility Modeling for Spatial Cell-Cell Communication Inference](https://pubmed.ncbi.nlm.nih.gov/43192035/) |
+| 2026 | MethodsX | <a id="method-grail-heart"></a>[GRAIL-heart: A graph attention network for inferring ligand-receptor interactions in spatial transcriptomics](https://pubmed.ncbi.nlm.nih.gov/42656714/) |
 | 2026 | PLOS Computational Biology | [Spatial cell-cell communication inference based on cell-spot-ligand-receptor heterogeneous graphs](https://pubmed.ncbi.nlm.nih.gov/42804522/) |
 | 2025 | Complex Networks | [Cell signaling characterization for spatial transcriptomics (ST) data using network analysis](https://pubmed.ncbi.nlm.nih.gov/40510773/) |
 | 2025 | Genome Research | [Dissecting multilayer cell-cell communications with signaling feedback loops from spatial transcriptomics data](https://pubmed.ncbi.nlm.nih.gov/40262896/) |
@@ -150,12 +161,18 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Split patients before tiling. Select genes on training data. Report gene-wise correlation across spots within each held-out slide.
 
+**Related methods**  [STEP](../multi/README.md#method-step)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Cell Systems | <a id="method-past"></a>[Single-cell morpho-molecular foundation modeling from histopathology with PAST](https://pubmed.ncbi.nlm.nih.gov/43126126/) |
+| 2026 | Genome Biology | <a id="method-ressat"></a>[ResSAT: enhancing spatial transcriptomics prediction from H&amp;E-stained histology images with an interactive spot transformer](https://pubmed.ncbi.nlm.nih.gov/42363230/) |
+| 2026 | ICML | <a id="method-hexst"></a>[HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction](https://proceedings.mlr.press/v306/byeon26a.html) · [Code](https://github.com/QuIIL/HEXST) |
 | 2026 | IEEE JBHI | [Img2Gene: Debiased Spatially Resolved Transcriptomics With Biological Context From Pathology Images](https://pubmed.ncbi.nlm.nih.gov/41945845/) |
 | 2026 | Medical Image Analysis | [Spatial transcriptomics expression prediction from histopathology based on cross-modal mask reconstruction and contrastive learning](https://pubmed.ncbi.nlm.nih.gov/41330094/) |
 | 2026 | Medical Image Analysis | [STAG: Biologically guided spatial transcriptomics prediction via hypergraph learning](https://pubmed.ncbi.nlm.nih.gov/42425050/) |
 | 2026 | Nature Computational Science | [HESpotEx: a dual-stream deep learning framework for spot-level gene expression prediction from histological images](https://pubmed.ncbi.nlm.nih.gov/42141326/) |
+| 2026 | NeurIPS | <a id="method-cello"></a>**CELLO** · [Towards Scalable Context-Aware Single-Cell Spatial Transcriptomics Prediction from Histology Images](https://arxiv.org/abs/2609.36429) · [Code](https://github.com/zjgao02/CELLO) |
 | 2025 | Medical Image Analysis | [Completing spatial transcriptomics data for gene expression prediction benchmarking](https://pubmed.ncbi.nlm.nih.gov/40885036/) |
 | 2025 | Methods | [Inferring multi-slice spatially resolved gene expression from H&amp;E-stained histology images with STMCL](https://pubmed.ncbi.nlm.nih.gov/39755346/) · [Code](https://github.com/wenwenmin/STMCL) |
 | 2025 | Nature Methods | [Spatial gene expression at single-cell resolution from histology using deep learning with GHIST](https://pubmed.ncbi.nlm.nih.gov/40954301/) |

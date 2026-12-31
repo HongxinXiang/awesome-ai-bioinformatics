@@ -10,19 +10,27 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 <a id="venue-bioinformatics"></a>
 
-**Bioinformatics** · [2026 (7)](../papers/2026.md#venue-bioinformatics) · [2025 (7)](../papers/2025.md#venue-bioinformatics) · [2024 (7)](../papers/2024.md#venue-bioinformatics) · [2023 (7)](../papers/2023.md#venue-bioinformatics) · [Earlier (20)](../papers/earlier.md#venue-bioinformatics)
+**Bioinformatics** · [2026 (20)](../papers/2026.md#venue-bioinformatics) · [2025 (8)](../papers/2025.md#venue-bioinformatics) · [2024 (7)](../papers/2024.md#venue-bioinformatics) · [2023 (7)](../papers/2023.md#venue-bioinformatics) · [Earlier (20)](../papers/earlier.md#venue-bioinformatics)
 
 <a id="venue-briefings-in-bioinformatics"></a>
 
-**Briefings in Bioinformatics** · [2026 (4)](../papers/2026.md#venue-briefings-in-bioinformatics) · [2025 (4)](../papers/2025.md#venue-briefings-in-bioinformatics) · [2024 (5)](../papers/2024.md#venue-briefings-in-bioinformatics) · [2023 (11)](../papers/2023.md#venue-briefings-in-bioinformatics) · [Earlier (12)](../papers/earlier.md#venue-briefings-in-bioinformatics)
-
-<a id="venue-jcim"></a>
-
-**JCIM** · [2026 (8)](../papers/2026.md#venue-jcim) · [2025 (3)](../papers/2025.md#venue-jcim) · [2024 (9)](../papers/2024.md#venue-jcim) · [2023 (1)](../papers/2023.md#venue-jcim) · [Earlier (10)](../papers/earlier.md#venue-jcim)
+**Briefings in Bioinformatics** · [2026 (8)](../papers/2026.md#venue-briefings-in-bioinformatics) · [2025 (4)](../papers/2025.md#venue-briefings-in-bioinformatics) · [2024 (6)](../papers/2024.md#venue-briefings-in-bioinformatics) · [2023 (11)](../papers/2023.md#venue-briefings-in-bioinformatics) · [Earlier (12)](../papers/earlier.md#venue-briefings-in-bioinformatics)
 
 <a id="venue-nature-methods"></a>
 
-**Nature Methods** · [2026 (1)](../papers/2026.md#venue-nature-methods) · [2025 (5)](../papers/2025.md#venue-nature-methods) · [2024 (4)](../papers/2024.md#venue-nature-methods) · [2023 (1)](../papers/2023.md#venue-nature-methods) · [Earlier (16)](../papers/earlier.md#venue-nature-methods)
+**Nature Methods** · [2026 (12)](../papers/2026.md#venue-nature-methods) · [2025 (6)](../papers/2025.md#venue-nature-methods) · [2024 (4)](../papers/2024.md#venue-nature-methods) · [2023 (1)](../papers/2023.md#venue-nature-methods) · [Earlier (16)](../papers/earlier.md#venue-nature-methods)
+
+<a id="venue-jcim"></a>
+
+**JCIM** · [2026 (15)](../papers/2026.md#venue-jcim) · [2025 (3)](../papers/2025.md#venue-jcim) · [2024 (9)](../papers/2024.md#venue-jcim) · [2023 (1)](../papers/2023.md#venue-jcim) · [Earlier (10)](../papers/earlier.md#venue-jcim)
+
+<a id="venue-nature-communications"></a>
+
+**Nature Communications** · [2026 (12)](../papers/2026.md#venue-nature-communications) · [2025 (3)](../papers/2025.md#venue-nature-communications) · [2024 (2)](../papers/2024.md#venue-nature-communications) · [2023 (4)](../papers/2023.md#venue-nature-communications) · [Earlier (5)](../papers/earlier.md#venue-nature-communications)
+
+<a id="venue-ieee-jbhi"></a>
+
+**IEEE JBHI** · [2026 (16)](../papers/2026.md#venue-ieee-jbhi) · [2025 (2)](../papers/2025.md#venue-ieee-jbhi) · [2024 (3)](../papers/2024.md#venue-ieee-jbhi) · [Earlier (2)](../papers/earlier.md#venue-ieee-jbhi)
 
 <a id="venue-methods-in-molecular-biology"></a>
 
@@ -30,79 +38,119 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 <a id="venue-nucleic-acids-research"></a>
 
-**Nucleic Acids Research** · [2026 (4)](../papers/2026.md#venue-nucleic-acids-research) · [2025 (4)](../papers/2025.md#venue-nucleic-acids-research) · [2024 (3)](../papers/2024.md#venue-nucleic-acids-research) · [2023 (1)](../papers/2023.md#venue-nucleic-acids-research) · [Earlier (5)](../papers/earlier.md#venue-nucleic-acids-research)
-
-<a id="venue-nature-communications"></a>
-
-**Nature Communications** · [2026 (2)](../papers/2026.md#venue-nature-communications) · [2025 (3)](../papers/2025.md#venue-nature-communications) · [2024 (1)](../papers/2024.md#venue-nature-communications) · [2023 (4)](../papers/2023.md#venue-nature-communications) · [Earlier (5)](../papers/earlier.md#venue-nature-communications)
-
-<a id="venue-ieee-jbhi"></a>
-
-**IEEE JBHI** · [2026 (8)](../papers/2026.md#venue-ieee-jbhi) · [2025 (2)](../papers/2025.md#venue-ieee-jbhi) · [2024 (2)](../papers/2024.md#venue-ieee-jbhi) · [Earlier (2)](../papers/earlier.md#venue-ieee-jbhi)
-
-<a id="venue-ieee-tcbb"></a>
-
-**IEEE TCBB** · [2026 (10)](../papers/2026.md#venue-ieee-tcbb) · [2025 (4)](../papers/2025.md#venue-ieee-tcbb)
+**Nucleic Acids Research** · [2026 (7)](../papers/2026.md#venue-nucleic-acids-research) · [2025 (4)](../papers/2025.md#venue-nucleic-acids-research) · [2024 (3)](../papers/2024.md#venue-nucleic-acids-research) · [2023 (1)](../papers/2023.md#venue-nucleic-acids-research) · [Earlier (5)](../papers/earlier.md#venue-nucleic-acids-research)
 
 <a id="venue-analytical-chemistry"></a>
 
-**Analytical Chemistry** · [2026 (4)](../papers/2026.md#venue-analytical-chemistry) · [2024 (2)](../papers/2024.md#venue-analytical-chemistry) · [2023 (2)](../papers/2023.md#venue-analytical-chemistry) · [Earlier (4)](../papers/earlier.md#venue-analytical-chemistry)
+**Analytical Chemistry** · [2026 (9)](../papers/2026.md#venue-analytical-chemistry) · [2024 (2)](../papers/2024.md#venue-analytical-chemistry) · [2023 (2)](../papers/2023.md#venue-analytical-chemistry) · [Earlier (4)](../papers/earlier.md#venue-analytical-chemistry)
+
+<a id="venue-ieee-tcbb"></a>
+
+**IEEE TCBB** · [2026 (13)](../papers/2026.md#venue-ieee-tcbb) · [2025 (4)](../papers/2025.md#venue-ieee-tcbb)
 
 <a id="venue-nature"></a>
 
-**Nature** · [2026 (5)](../papers/2026.md#venue-nature) · [2024 (3)](../papers/2024.md#venue-nature) · [2023 (1)](../papers/2023.md#venue-nature) · [Earlier (3)](../papers/earlier.md#venue-nature)
+**Nature** · [2026 (8)](../papers/2026.md#venue-nature) · [2024 (3)](../papers/2024.md#venue-nature) · [2023 (1)](../papers/2023.md#venue-nature) · [Earlier (3)](../papers/earlier.md#venue-nature)
 
 <a id="venue-computers-in-biology-and-medicine"></a>
 
 **Computers in Biology and Medicine** · [2026 (1)](../papers/2026.md#venue-computers-in-biology-and-medicine) · [2025 (3)](../papers/2025.md#venue-computers-in-biology-and-medicine) · [2024 (1)](../papers/2024.md#venue-computers-in-biology-and-medicine) · [2023 (5)](../papers/2023.md#venue-computers-in-biology-and-medicine) · [Earlier (1)](../papers/earlier.md#venue-computers-in-biology-and-medicine)
 
+<a id="venue-genome-biology"></a>
+
+**Genome Biology** · [2026 (6)](../papers/2026.md#venue-genome-biology) · [2025 (2)](../papers/2025.md#venue-genome-biology) · [2024 (1)](../papers/2024.md#venue-genome-biology) · [Earlier (2)](../papers/earlier.md#venue-genome-biology)
+
 <a id="venue-ieee-acm-tcbb"></a>
 
 **IEEE/ACM TCBB** · [2024 (3)](../papers/2024.md#venue-ieee-acm-tcbb) · [2023 (4)](../papers/2023.md#venue-ieee-acm-tcbb) · [Earlier (4)](../papers/earlier.md#venue-ieee-acm-tcbb)
+
+<a id="venue-bmc-bioinformatics"></a>
+
+**BMC Bioinformatics** · [2026 (3)](../papers/2026.md#venue-bmc-bioinformatics) · [2023 (1)](../papers/2023.md#venue-bmc-bioinformatics) · [Earlier (5)](../papers/earlier.md#venue-bmc-bioinformatics)
+
+<a id="venue-cell-reports-methods"></a>
+
+**Cell Reports Methods** · [2026 (6)](../papers/2026.md#venue-cell-reports-methods) · [Earlier (2)](../papers/earlier.md#venue-cell-reports-methods)
+
+<a id="venue-journal-of-cheminformatics"></a>
+
+**Journal of Cheminformatics** · [2026 (3)](../papers/2026.md#venue-journal-of-cheminformatics) · [2025 (1)](../papers/2025.md#venue-journal-of-cheminformatics) · [2024 (3)](../papers/2024.md#venue-journal-of-cheminformatics) · [Earlier (1)](../papers/earlier.md#venue-journal-of-cheminformatics)
+
+<a id="venue-nature-computational-science"></a>
+
+**Nature Computational Science** · [2026 (6)](../papers/2026.md#venue-nature-computational-science) · [2025 (1)](../papers/2025.md#venue-nature-computational-science) · [2023 (1)](../papers/2023.md#venue-nature-computational-science)
+
+<a id="venue-nature-genetics"></a>
+
+**Nature Genetics** · [2026 (6)](../papers/2026.md#venue-nature-genetics) · [Earlier (2)](../papers/earlier.md#venue-nature-genetics)
 
 <a id="venue-nature-machine-intelligence"></a>
 
 **Nature Machine Intelligence** · [2026 (1)](../papers/2026.md#venue-nature-machine-intelligence) · [2024 (2)](../papers/2024.md#venue-nature-machine-intelligence) · [2023 (1)](../papers/2023.md#venue-nature-machine-intelligence) · [Earlier (4)](../papers/earlier.md#venue-nature-machine-intelligence)
 
-<a id="venue-genome-biology"></a>
+<a id="venue-plos-computational-biology"></a>
 
-**Genome Biology** · [2026 (2)](../papers/2026.md#venue-genome-biology) · [2025 (2)](../papers/2025.md#venue-genome-biology) · [2024 (1)](../papers/2024.md#venue-genome-biology) · [Earlier (2)](../papers/earlier.md#venue-genome-biology)
+**PLOS Computational Biology** · [2026 (5)](../papers/2026.md#venue-plos-computational-biology) · [2025 (1)](../papers/2025.md#venue-plos-computational-biology) · [Earlier (1)](../papers/earlier.md#venue-plos-computational-biology)
 
-<a id="venue-bmc-bioinformatics"></a>
+<a id="venue-advanced-science"></a>
 
-**BMC Bioinformatics** · [2023 (1)](../papers/2023.md#venue-bmc-bioinformatics) · [Earlier (5)](../papers/earlier.md#venue-bmc-bioinformatics)
+**Advanced Science** · [2026 (5)](../papers/2026.md#venue-advanced-science) · [2024 (1)](../papers/2024.md#venue-advanced-science)
+
+<a id="venue-cell-systems"></a>
+
+**Cell Systems** · [2026 (3)](../papers/2026.md#venue-cell-systems) · [2025 (1)](../papers/2025.md#venue-cell-systems) · [2023 (1)](../papers/2023.md#venue-cell-systems) · [Earlier (1)](../papers/earlier.md#venue-cell-systems)
+
+<a id="venue-nature-biotechnology"></a>
+
+**Nature Biotechnology** · [2026 (2)](../papers/2026.md#venue-nature-biotechnology) · [2024 (1)](../papers/2024.md#venue-nature-biotechnology) · [Earlier (3)](../papers/earlier.md#venue-nature-biotechnology)
 
 <a id="venue-science"></a>
 
 **Science** · [2026 (2)](../papers/2026.md#venue-science) · [2025 (1)](../papers/2025.md#venue-science) · [2023 (2)](../papers/2023.md#venue-science) · [Earlier (1)](../papers/earlier.md#venue-science)
 
-<a id="venue-journal-of-cheminformatics"></a>
+<a id="venue-cell"></a>
 
-**Journal of Cheminformatics** · [2026 (1)](../papers/2026.md#venue-journal-of-cheminformatics) · [2025 (1)](../papers/2025.md#venue-journal-of-cheminformatics) · [2024 (2)](../papers/2024.md#venue-journal-of-cheminformatics) · [Earlier (1)](../papers/earlier.md#venue-journal-of-cheminformatics)
+**Cell** · [2026 (3)](../papers/2026.md#venue-cell) · [Earlier (2)](../papers/earlier.md#venue-cell)
+
+<a id="venue-cell-genomics"></a>
+
+**Cell Genomics** · [2026 (4)](../papers/2026.md#venue-cell-genomics) · [2023 (1)](../papers/2023.md#venue-cell-genomics)
+
+<a id="venue-genome-research"></a>
+
+**Genome Research** · [2026 (3)](../papers/2026.md#venue-genome-research) · [2025 (1)](../papers/2025.md#venue-genome-research) · [Earlier (1)](../papers/earlier.md#venue-genome-research)
 
 <a id="venue-methods"></a>
 
 **Methods** · [2025 (2)](../papers/2025.md#venue-methods) · [2024 (1)](../papers/2024.md#venue-methods) · [Earlier (2)](../papers/earlier.md#venue-methods)
 
-<a id="venue-nature-biotechnology"></a>
-
-**Nature Biotechnology** · [2026 (1)](../papers/2026.md#venue-nature-biotechnology) · [2024 (1)](../papers/2024.md#venue-nature-biotechnology) · [Earlier (3)](../papers/earlier.md#venue-nature-biotechnology)
-
 <a id="venue-nature-medicine"></a>
 
 **Nature Medicine** · [2024 (4)](../papers/2024.md#venue-nature-medicine) · [2023 (1)](../papers/2023.md#venue-nature-medicine)
 
-<a id="venue-cell"></a>
+<a id="venue-neural-networks"></a>
 
-**Cell** · [2026 (2)](../papers/2026.md#venue-cell) · [Earlier (2)](../papers/earlier.md#venue-cell)
+**Neural Networks** · [2026 (3)](../papers/2026.md#venue-neural-networks) · [2023 (1)](../papers/2023.md#venue-neural-networks) · [Earlier (1)](../papers/earlier.md#venue-neural-networks)
 
-<a id="venue-cell-systems"></a>
+<a id="venue-bmc-biology"></a>
 
-**Cell Systems** · [2026 (1)](../papers/2026.md#venue-cell-systems) · [2025 (1)](../papers/2025.md#venue-cell-systems) · [2023 (1)](../papers/2023.md#venue-cell-systems) · [Earlier (1)](../papers/earlier.md#venue-cell-systems)
+**BMC Biology** · [2026 (1)](../papers/2026.md#venue-bmc-biology) · [2025 (3)](../papers/2025.md#venue-bmc-biology)
 
 <a id="venue-computational-biology-and-chemistry"></a>
 
 **Computational Biology and Chemistry** · [2026 (1)](../papers/2026.md#venue-computational-biology-and-chemistry) · [2025 (1)](../papers/2025.md#venue-computational-biology-and-chemistry) · [Earlier (2)](../papers/earlier.md#venue-computational-biology-and-chemistry)
+
+<a id="venue-ieee-transactions-on-neural-networks-and-learning-systems"></a>
+
+**IEEE Transactions on Neural Networks and Learning Systems** · [2026 (2)](../papers/2026.md#venue-ieee-transactions-on-neural-networks-and-learning-systems) · [2025 (1)](../papers/2025.md#venue-ieee-transactions-on-neural-networks-and-learning-systems) · [2023 (1)](../papers/2023.md#venue-ieee-transactions-on-neural-networks-and-learning-systems)
+
+<a id="venue-interdisciplinary-sciences-computational-life-sciences"></a>
+
+**Interdisciplinary Sciences, Computational Life Sciences** · [2026 (2)](../papers/2026.md#venue-interdisciplinary-sciences-computational-life-sciences) · [2024 (1)](../papers/2024.md#venue-interdisciplinary-sciences-computational-life-sciences) · [2023 (1)](../papers/2023.md#venue-interdisciplinary-sciences-computational-life-sciences)
+
+<a id="venue-journal-of-biomedical-informatics"></a>
+
+**Journal of Biomedical Informatics** · [2026 (4)](../papers/2026.md#venue-journal-of-biomedical-informatics)
 
 <a id="venue-journal-of-computational-biology"></a>
 
@@ -112,41 +160,53 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Medical Image Analysis** · [2026 (2)](../papers/2026.md#venue-medical-image-analysis) · [2025 (1)](../papers/2025.md#venue-medical-image-analysis) · [2024 (1)](../papers/2024.md#venue-medical-image-analysis)
 
-<a id="venue-nature-genetics"></a>
+<a id="venue-molecular-systems-biology"></a>
 
-**Nature Genetics** · [2026 (2)](../papers/2026.md#venue-nature-genetics) · [Earlier (2)](../papers/earlier.md#venue-nature-genetics)
+**Molecular Systems Biology** · [2026 (1)](../papers/2026.md#venue-molecular-systems-biology) · [2025 (1)](../papers/2025.md#venue-molecular-systems-biology) · [2023 (1)](../papers/2023.md#venue-molecular-systems-biology) · [Earlier (1)](../papers/earlier.md#venue-molecular-systems-biology)
 
-<a id="venue-advanced-science"></a>
+<a id="venue-pnas"></a>
 
-**Advanced Science** · [2026 (2)](../papers/2026.md#venue-advanced-science) · [2024 (1)](../papers/2024.md#venue-advanced-science)
+**PNAS** · [2026 (1)](../papers/2026.md#venue-pnas) · [Earlier (3)](../papers/earlier.md#venue-pnas)
 
 <a id="venue-artificial-intelligence-in-medicine"></a>
 
 **Artificial Intelligence in Medicine** · [2024 (2)](../papers/2024.md#venue-artificial-intelligence-in-medicine) · [Earlier (1)](../papers/earlier.md#venue-artificial-intelligence-in-medicine)
 
-<a id="venue-cell-reports-methods"></a>
+<a id="venue-communications-biology"></a>
 
-**Cell Reports Methods** · [2026 (1)](../papers/2026.md#venue-cell-reports-methods) · [Earlier (2)](../papers/earlier.md#venue-cell-reports-methods)
+**Communications Biology** · [2026 (2)](../papers/2026.md#venue-communications-biology) · [2024 (1)](../papers/2024.md#venue-communications-biology)
 
 <a id="venue-computational-and-structural-biotechnology-journal"></a>
 
 **Computational and Structural Biotechnology Journal** · [2025 (1)](../papers/2025.md#venue-computational-and-structural-biotechnology-journal) · [2024 (2)](../papers/2024.md#venue-computational-and-structural-biotechnology-journal)
 
+<a id="venue-computer-methods-and-programs-in-biomedicine"></a>
+
+**Computer Methods and Programs in Biomedicine** · [2026 (2)](../papers/2026.md#venue-computer-methods-and-programs-in-biomedicine) · [2024 (1)](../papers/2024.md#venue-computer-methods-and-programs-in-biomedicine)
+
 <a id="venue-current-opinion-in-structural-biology"></a>
 
 **Current Opinion in Structural Biology** · [2026 (2)](../papers/2026.md#venue-current-opinion-in-structural-biology) · [2025 (1)](../papers/2025.md#venue-current-opinion-in-structural-biology)
+
+<a id="venue-genomics-proteomics-bioinformatics"></a>
+
+**Genomics, Proteomics &amp; Bioinformatics** · [2026 (2)](../papers/2026.md#venue-genomics-proteomics-bioinformatics) · [2023 (1)](../papers/2023.md#venue-genomics-proteomics-bioinformatics)
 
 <a id="venue-gigascience"></a>
 
 **GigaScience** · [2024 (2)](../papers/2024.md#venue-gigascience) · [Earlier (1)](../papers/earlier.md#venue-gigascience)
 
-<a id="venue-ieee-transactions-on-neural-networks-and-learning-systems"></a>
+<a id="venue-ieee-tpami"></a>
 
-**IEEE Transactions on Neural Networks and Learning Systems** · [2026 (1)](../papers/2026.md#venue-ieee-transactions-on-neural-networks-and-learning-systems) · [2025 (1)](../papers/2025.md#venue-ieee-transactions-on-neural-networks-and-learning-systems) · [2023 (1)](../papers/2023.md#venue-ieee-transactions-on-neural-networks-and-learning-systems)
+**IEEE TPAMI** · [2026 (2)](../papers/2026.md#venue-ieee-tpami) · [Earlier (1)](../papers/earlier.md#venue-ieee-tpami)
 
-<a id="venue-interdisciplinary-sciences-computational-life-sciences"></a>
+<a id="venue-journal-of-bioinformatics-and-computational-biology"></a>
 
-**Interdisciplinary Sciences, Computational Life Sciences** · [2026 (1)](../papers/2026.md#venue-interdisciplinary-sciences-computational-life-sciences) · [2024 (1)](../papers/2024.md#venue-interdisciplinary-sciences-computational-life-sciences) · [2023 (1)](../papers/2023.md#venue-interdisciplinary-sciences-computational-life-sciences)
+**Journal of Bioinformatics and Computational Biology** · [2026 (1)](../papers/2026.md#venue-journal-of-bioinformatics-and-computational-biology) · [Earlier (2)](../papers/earlier.md#venue-journal-of-bioinformatics-and-computational-biology)
+
+<a id="venue-journal-of-chemical-theory-and-computation"></a>
+
+**Journal of Chemical Theory and Computation** · [2026 (2)](../papers/2026.md#venue-journal-of-chemical-theory-and-computation) · [2024 (1)](../papers/2024.md#venue-journal-of-chemical-theory-and-computation)
 
 <a id="venue-journal-of-genetics-and-genomics"></a>
 
@@ -164,29 +224,13 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Journal of the American Society for Mass Spectrometry** · [2026 (1)](../papers/2026.md#venue-journal-of-the-american-society-for-mass-spectrometry) · [2024 (1)](../papers/2024.md#venue-journal-of-the-american-society-for-mass-spectrometry) · [2023 (1)](../papers/2023.md#venue-journal-of-the-american-society-for-mass-spectrometry)
 
-<a id="venue-molecular-systems-biology"></a>
-
-**Molecular Systems Biology** · [2025 (1)](../papers/2025.md#venue-molecular-systems-biology) · [2023 (1)](../papers/2023.md#venue-molecular-systems-biology) · [Earlier (1)](../papers/earlier.md#venue-molecular-systems-biology)
-
-<a id="venue-nature-computational-science"></a>
-
-**Nature Computational Science** · [2026 (1)](../papers/2026.md#venue-nature-computational-science) · [2025 (1)](../papers/2025.md#venue-nature-computational-science) · [2023 (1)](../papers/2023.md#venue-nature-computational-science)
-
-<a id="venue-neural-networks"></a>
-
-**Neural Networks** · [2026 (1)](../papers/2026.md#venue-neural-networks) · [2023 (1)](../papers/2023.md#venue-neural-networks) · [Earlier (1)](../papers/earlier.md#venue-neural-networks)
-
-<a id="venue-plos-computational-biology"></a>
-
-**PLOS Computational Biology** · [2026 (1)](../papers/2026.md#venue-plos-computational-biology) · [2025 (1)](../papers/2025.md#venue-plos-computational-biology) · [Earlier (1)](../papers/earlier.md#venue-plos-computational-biology)
-
-<a id="venue-pnas"></a>
-
-**PNAS** · [Earlier (3)](../papers/earlier.md#venue-pnas)
-
 <a id="venue-pharmaceuticals"></a>
 
 **Pharmaceuticals** · [2026 (1)](../papers/2026.md#venue-pharmaceuticals) · [2025 (1)](../papers/2025.md#venue-pharmaceuticals) · [2023 (1)](../papers/2023.md#venue-pharmaceuticals)
+
+<a id="venue-rna-biology"></a>
+
+**RNA Biology** · [2026 (3)](../papers/2026.md#venue-rna-biology)
 
 <a id="venue-science-advances"></a>
 
@@ -200,10 +244,6 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Annual Review of Biomedical Data Science** · [2024 (1)](../papers/2024.md#venue-annual-review-of-biomedical-data-science) · [2023 (1)](../papers/2023.md#venue-annual-review-of-biomedical-data-science)
 
-<a id="venue-bmc-biology"></a>
-
-**BMC Biology** · [2025 (2)](../papers/2025.md#venue-bmc-biology)
-
 <a id="venue-bmc-genomics"></a>
 
 **BMC Genomics** · [2024 (1)](../papers/2024.md#venue-bmc-genomics) · [Earlier (1)](../papers/earlier.md#venue-bmc-genomics)
@@ -211,10 +251,6 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-briefings-in-functional-genomics"></a>
 
 **Briefings in Functional Genomics** · [Earlier (2)](../papers/earlier.md#venue-briefings-in-functional-genomics)
-
-<a id="venue-cell-genomics"></a>
-
-**Cell Genomics** · [2026 (1)](../papers/2026.md#venue-cell-genomics) · [2023 (1)](../papers/2023.md#venue-cell-genomics)
 
 <a id="venue-cell-reports"></a>
 
@@ -224,37 +260,34 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Chemical Science** · [2024 (1)](../papers/2024.md#venue-chemical-science) · [Earlier (1)](../papers/earlier.md#venue-chemical-science)
 
-<a id="venue-computer-methods-and-programs-in-biomedicine"></a>
+<a id="venue-chemistry"></a>
+<a id="venue-chemistry-a-european-journal"></a>
 
-**Computer Methods and Programs in Biomedicine** · [2026 (1)](../papers/2026.md#venue-computer-methods-and-programs-in-biomedicine) · [2024 (1)](../papers/2024.md#venue-computer-methods-and-programs-in-biomedicine)
+**Chemistry – A European Journal** · [2026 (1)](../papers/2026.md#venue-chemistry-a-european-journal) · [Earlier (1)](../papers/earlier.md#venue-chemistry-a-european-journal)
 
-<a id="venue-genome-research"></a>
+<a id="venue-development"></a>
 
-**Genome Research** · [2025 (1)](../papers/2025.md#venue-genome-research) · [Earlier (1)](../papers/earlier.md#venue-genome-research)
+**Development** · [2026 (2)](../papers/2026.md#venue-development)
 
 <a id="venue-human-genetics"></a>
 
 **Human Genetics** · [2025 (1)](../papers/2025.md#venue-human-genetics) · [Earlier (1)](../papers/earlier.md#venue-human-genetics)
 
-<a id="venue-ieee-tpami"></a>
-
-**IEEE TPAMI** · [2026 (1)](../papers/2026.md#venue-ieee-tpami) · [Earlier (1)](../papers/earlier.md#venue-ieee-tpami)
-
 <a id="venue-ieee-transactions-on-nanobioscience"></a>
 
 **IEEE Transactions on Nanobioscience** · [2023 (2)](../papers/2023.md#venue-ieee-transactions-on-nanobioscience)
 
-<a id="venue-journal-of-bioinformatics-and-computational-biology"></a>
+<a id="venue-information-fusion"></a>
 
-**Journal of Bioinformatics and Computational Biology** · [Earlier (2)](../papers/earlier.md#venue-journal-of-bioinformatics-and-computational-biology)
-
-<a id="venue-journal-of-biomedical-informatics"></a>
-
-**Journal of Biomedical Informatics** · [2026 (2)](../papers/2026.md#venue-journal-of-biomedical-informatics)
+**Information Fusion** · [2026 (1)](../papers/2026.md#venue-information-fusion) · [2025 (1)](../papers/2025.md#venue-information-fusion)
 
 <a id="venue-journal-of-chromatography-a"></a>
 
 **Journal of Chromatography A** · [2025 (1)](../papers/2025.md#venue-journal-of-chromatography-a) · [Earlier (1)](../papers/earlier.md#venue-journal-of-chromatography-a)
+
+<a id="venue-journal-of-the-american-chemical-society"></a>
+
+**Journal of the American Chemical Society** · [2026 (2)](../papers/2026.md#venue-journal-of-the-american-chemical-society)
 
 <a id="venue-molecular-informatics"></a>
 
@@ -264,6 +297,10 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **NAR Genomics and Bioinformatics** · [2026 (1)](../papers/2026.md#venue-nar-genomics-and-bioinformatics) · [Earlier (1)](../papers/earlier.md#venue-nar-genomics-and-bioinformatics)
 
+<a id="venue-nature-biomedical-engineering"></a>
+
+**Nature Biomedical Engineering** · [2026 (1)](../papers/2026.md#venue-nature-biomedical-engineering) · [2025 (1)](../papers/2025.md#venue-nature-biomedical-engineering)
+
 <a id="venue-nature-reviews-genetics"></a>
 
 **Nature Reviews Genetics** · [2025 (2)](../papers/2025.md#venue-nature-reviews-genetics)
@@ -272,9 +309,9 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Physical Chemistry Chemical Physics** · [2023 (2)](../papers/2023.md#venue-physical-chemistry-chemical-physics)
 
-<a id="venue-rna-biology"></a>
+<a id="venue-protein-science"></a>
 
-**RNA Biology** · [2026 (2)](../papers/2026.md#venue-rna-biology)
+**Protein Science** · [2026 (2)](../papers/2026.md#venue-protein-science)
 
 <a id="venue-scientific-data"></a>
 
@@ -283,6 +320,14 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-scientific-reports"></a>
 
 **Scientific Reports** · [2026 (1)](../papers/2026.md#venue-scientific-reports) · [Earlier (1)](../papers/earlier.md#venue-scientific-reports)
+
+<a id="venue-elife"></a>
+
+**eLife** · [2026 (1)](../papers/2026.md#venue-elife) · [2024 (1)](../papers/2024.md#venue-elife)
+
+<a id="venue-npj-digital-medicine"></a>
+
+**npj Digital Medicine** · [2026 (1)](../papers/2026.md#venue-npj-digital-medicine) · [2025 (1)](../papers/2025.md#venue-npj-digital-medicine)
 
 <a id="venue-acm-transactions-on-computing-for-healthcare"></a>
 
@@ -296,6 +341,10 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **ACS Central Science** · [Earlier (1)](../papers/earlier.md#venue-acs-central-science)
 
+<a id="venue-acs-omega"></a>
+
+**ACS Omega** · [2026 (1)](../papers/2026.md#venue-acs-omega)
+
 <a id="venue-acs-synthetic-biology"></a>
 
 **ACS Synthetic Biology** · [2023 (1)](../papers/2023.md#venue-acs-synthetic-biology)
@@ -303,6 +352,10 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-advances-in-experimental-medicine-and-biology"></a>
 
 **Advances in Experimental Medicine and Biology** · [2026 (1)](../papers/2026.md#venue-advances-in-experimental-medicine-and-biology)
+
+<a id="venue-analytica-chimica-acta"></a>
+
+**Analytica Chimica Acta** · [2026 (1)](../papers/2026.md#venue-analytica-chimica-acta)
 
 <a id="venue-analytical-biochemistry"></a>
 
@@ -364,17 +417,9 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **ChemMedChem** · [Earlier (1)](../papers/earlier.md#venue-chemmedchem)
 
-<a id="venue-chemistry"></a>
-
-**Chemistry** · [Earlier (1)](../papers/earlier.md#venue-chemistry)
-
 <a id="venue-chinese-medical-sciences-journal"></a>
 
 **Chinese Medical Sciences Journal** · [2025 (1)](../papers/2025.md#venue-chinese-medical-sciences-journal)
-
-<a id="venue-communications-biology"></a>
-
-**Communications Biology** · [2026 (1)](../papers/2026.md#venue-communications-biology)
 
 <a id="venue-communications-chemistry"></a>
 
@@ -420,10 +465,6 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Genome Medicine** · [2026 (1)](../papers/2026.md#venue-genome-medicine)
 
-<a id="venue-genomics-proteomics-bioinformatics"></a>
-
-**Genomics, Proteomics &amp; Bioinformatics** · [2023 (1)](../papers/2023.md#venue-genomics-proteomics-bioinformatics)
-
 <a id="venue-hgg-advances"></a>
 
 **HGG Advances** · [2024 (1)](../papers/2024.md#venue-hgg-advances)
@@ -444,6 +485,10 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **IEEE Transactions on Medical Imaging** · [2023 (1)](../papers/2023.md#venue-ieee-transactions-on-medical-imaging)
 
+<a id="venue-international-journal-of-biological-macromolecules"></a>
+
+**International Journal of Biological Macromolecules** · [2026 (1)](../papers/2026.md#venue-international-journal-of-biological-macromolecules)
+
 <a id="venue-international-journal-of-medical-informatics"></a>
 
 **International Journal of Medical Informatics** · [2023 (1)](../papers/2023.md#venue-international-journal-of-medical-informatics)
@@ -455,6 +500,10 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-jacs-au"></a>
 
 **JACS Au** · [2025 (1)](../papers/2025.md#venue-jacs-au)
+
+<a id="venue-jmir-bioinformatics-and-biotechnology"></a>
+
+**JMIR Bioinformatics and Biotechnology** · [2026 (1)](../papers/2026.md#venue-jmir-bioinformatics-and-biotechnology)
 
 <a id="venue-journal-of-agricultural-biological-and-environmental-statistics"></a>
 
@@ -471,10 +520,6 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-journal-of-chemical-information-and-modeling"></a>
 
 **Journal of Chemical Information and Modeling** · [Earlier (1)](../papers/earlier.md#venue-journal-of-chemical-information-and-modeling)
-
-<a id="venue-journal-of-chemical-theory-and-computation"></a>
-
-**Journal of Chemical Theory and Computation** · [2024 (1)](../papers/2024.md#venue-journal-of-chemical-theory-and-computation)
 
 <a id="venue-journal-of-computer-aided-molecular-design"></a>
 
@@ -512,10 +557,6 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Journal of Visualized Experiments** · [2025 (1)](../papers/2025.md#venue-journal-of-visualized-experiments)
 
-<a id="venue-journal-of-the-american-chemical-society"></a>
-
-**Journal of the American Chemical Society** · [2026 (1)](../papers/2026.md#venue-journal-of-the-american-chemical-society)
-
 <a id="venue-journal-of-the-american-medical-informatics-association"></a>
 
 **Journal of the American Medical Informatics Association** · [2026 (1)](../papers/2026.md#venue-journal-of-the-american-medical-informatics-association)
@@ -524,9 +565,17 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **Methods of Information in Medicine** · [Earlier (1)](../papers/earlier.md#venue-methods-of-information-in-medicine)
 
+<a id="venue-methodsx"></a>
+
+**MethodsX** · [2026 (1)](../papers/2026.md#venue-methodsx)
+
 <a id="venue-microscopy"></a>
 
 **Microscopy** · [2023 (1)](../papers/2023.md#venue-microscopy)
+
+<a id="venue-molecular-cellular-proteomics"></a>
+
+**Molecular &amp; Cellular Proteomics** · [2026 (1)](../papers/2026.md#venue-molecular-cellular-proteomics)
 
 <a id="venue-molecular-biosystems"></a>
 
@@ -548,9 +597,13 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **NEJM AI** · [2025 (1)](../papers/2025.md#venue-nejm-ai)
 
-<a id="venue-nature-biomedical-engineering"></a>
+<a id="venue-nature-cancer"></a>
 
-**Nature Biomedical Engineering** · [2025 (1)](../papers/2025.md#venue-nature-biomedical-engineering)
+**Nature Cancer** · [2026 (1)](../papers/2026.md#venue-nature-cancer)
+
+<a id="venue-nature-cell-biology"></a>
+
+**Nature Cell Biology** · [2026 (1)](../papers/2026.md#venue-nature-cell-biology)
 
 <a id="venue-nature-immunology"></a>
 
@@ -563,6 +616,10 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-nature-reviews-nephrology"></a>
 
 **Nature Reviews Nephrology** · [Earlier (1)](../papers/earlier.md#venue-nature-reviews-nephrology)
+
+<a id="venue-nature-structural-molecular-biology"></a>
+
+**Nature Structural &amp; Molecular Biology** · [2026 (1)](../papers/2026.md#venue-nature-structural-molecular-biology)
 
 <a id="venue-optics-express"></a>
 
@@ -595,6 +652,10 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-protein-engineering-design-selection"></a>
 
 **Protein Engineering, Design &amp; Selection** · [2023 (1)](../papers/2023.md#venue-protein-engineering-design-selection)
+
+<a id="venue-proteins"></a>
+
+**Proteins** · [2026 (1)](../papers/2026.md#venue-proteins)
 
 <a id="venue-proteomics"></a>
 
@@ -636,14 +697,18 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **The Journal of Physical Chemistry A** · [2025 (1)](../papers/2025.md#venue-the-journal-of-physical-chemistry-a)
 
-<a id="venue-elife"></a>
+<a id="venue-the-journal-of-physical-chemistry-letters"></a>
 
-**eLife** · [2024 (1)](../papers/2024.md#venue-elife)
+**The Journal of Physical Chemistry Letters** · [2026 (1)](../papers/2026.md#venue-the-journal-of-physical-chemistry-letters)
 
 <a id="venue-iscience"></a>
 
 **iScience** · [2026 (1)](../papers/2026.md#venue-iscience)
 
-<a id="venue-npj-digital-medicine"></a>
+<a id="venue-npj-drug-discovery"></a>
 
-**npj Digital Medicine** · [2025 (1)](../papers/2025.md#venue-npj-digital-medicine)
+**npj Drug Discovery** · [2026 (1)](../papers/2026.md#venue-npj-drug-discovery)
+
+<a id="venue-npj-systems-biology-and-applications"></a>
+
+**npj Systems Biology and Applications** · [2026 (1)](../papers/2026.md#venue-npj-systems-biology-and-applications)

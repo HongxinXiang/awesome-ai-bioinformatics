@@ -16,7 +16,7 @@ For perturbations, compare against no change and the average training response b
 
 <a id="tasks"></a>
 
-## 5 tasks · 10 data resources · 66 papers
+## 5 tasks · 13 data resources · 91 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -44,9 +44,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | --- | --- | --- |
 | 2026 | Advanced Science | [Evaluating the Utilities of Foundation Models in Single-Cell Data Analysis](https://pubmed.ncbi.nlm.nih.gov/41869863/) |
 | 2026 | Bioinformatics | [Bayesian hyperparameter optimization improves scGPT fine-tuning for single-cell multi-omics integration](https://pubmed.ncbi.nlm.nih.gov/42286785/) |
+| 2026 | Cell Genomics | <a id="method-heimdall"></a>[Heimdall: Disentangling tokenizer design in single-cell foundation models](https://pubmed.ncbi.nlm.nih.gov/43172223/) |
 | 2026 | Cell Reports Methods | [stFormer integrates spatial ligand signaling into a foundation model for spatial transcriptomics](https://pubmed.ncbi.nlm.nih.gov/42815472/) |
 | 2026 | ICLR | [VCWorld: A Biological World Model for Virtual Cell Simulation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/767ff070c27c8954babe74eccf3fbe91-Abstract-Conference.html) |
+| 2026 | ICML | <a id="method-scdiva"></a>[ScDiVa: Masked Discrete Diffusion for Joint Modeling of Single-Cell Identity and Expression](https://proceedings.mlr.press/v306/wang26cp.html) · [Code](https://github.com/wangmingxuan666/ScDiVa) |
 | 2026 | Nature | **UCE** · [Universal cell embedding provides a foundation model for cell biology](https://www.nature.com/articles/s41586-026-10689-z) · [Code](https://github.com/snap-stanford/UCE) |
+| 2026 | Nature Methods | [Evaluating the role of pretraining dataset size and diversity on single-cell foundation model performance](https://pubmed.ncbi.nlm.nih.gov/42265208/) |
+| 2026 | NeurIPS | <a id="method-cellmsa"></a>[CellMSA: Context Modeling for Single-Cell Representation Learning](https://arxiv.org/abs/2609.38908) · [Code](https://github.com/PharMolix/CellMSA) |
+| 2026 | NeurIPS | [Learning Biological Hierarchies in Single-Cell Foundation Models](https://arxiv.org/abs/2611.10838) |
+| 2026 | NeurIPS | <a id="method-sctrilemma"></a>[scTrilemma: Balancing Identity, Invariance, and Fidelity in Single-Cell Representation Learning](https://arxiv.org/abs/2609.38840) · [Code](https://github.com/yunhak0/scTrilemma) |
 | 2026 | Science | **TranscriptFormer** · [TranscriptFormer: A generative cell atlas across 1.5 billion years of evolution](https://pubmed.ncbi.nlm.nih.gov/42096520/) · [Code](https://github.com/czi-ai/TranscriptFormer) |
 | 2025 | Genome Biology | [Zero-shot evaluation reveals limitations of single-cell foundation models](https://pubmed.ncbi.nlm.nih.gov/40251685/) |
 | 2025 | ICML | [PertEval-scFM: Benchmarking Single-Cell Foundation Models for Perturbation Effect Prediction](https://proceedings.mlr.press/v267/wenteler25a.html) |
@@ -77,6 +83,9 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Cell Genomics | <a id="method-protocloud"></a>[ProtoCloud: A prototypical self-explaining model for single-cell analysis](https://pubmed.ncbi.nlm.nih.gov/41997134/) · [Code](https://github.com/Ding-Group/ProtoCloud) |
+| 2026 | Communications Biology | <a id="method-mllmcelltype"></a>**mLLMCelltype** · [Large language model consensus substantially improves the cell type annotation accuracy for scRNA-seq data](https://pubmed.ncbi.nlm.nih.gov/42260142/) · [Code](https://github.com/cafferychen777/mLLMCelltype) |
+| 2026 | Genomics, Proteomics &amp; Bioinformatics | <a id="method-abct"></a>[ABCT: A Cell Type Annotator for Spatial Single-cell Data Based on Anchor Cells of Marker Genes](https://pubmed.ncbi.nlm.nih.gov/43150550/) · [Code](https://github.com/ercsb-spatial/ABCT) |
 | 2025 | Chinese Medical Sciences Journal | [scPANDA: PAN-Blood Data Annotator with a 10-Million Single-Cell Atlas](https://pubmed.ncbi.nlm.nih.gov/40164519/) |
 | 2024 | Heliyon | [Identification of kidney cell types in scRNA-seq and snRNA-seq data using machine learning algorithms](https://pubmed.ncbi.nlm.nih.gov/39403515/) |
 | 2023 | Bioinformatics | [Hierarchical and automated cell-type annotation and inference of cancer cell of origin with Census](https://pubmed.ncbi.nlm.nih.gov/38011649/) |
@@ -95,8 +104,12 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Evaluate biological conservation alongside batch mixing. Check that cell types span batches before interpreting a mixing score.
 
+**Related methods**  [CellMSA](#method-cellmsa)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-cobra"></a>[COBRA: cell-type-specific orthogonal batch effect removal algorithm in single cell RNA-sequencing data](https://pubmed.ncbi.nlm.nih.gov/42684056/) · [Code](https://github.com/wonlab-healthstat/COBRA) |
+| 2026 | Genome Research | <a id="method-idlc"></a>**iDLC** · [Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport](https://pubmed.ncbi.nlm.nih.gov/43126669/) · [Code](https://github.com/zlsys3/iDLC) |
 | 2023 | Bioinformatics | [SCIBER: a simple method for removing batch effects from single-cell RNA-sequencing data](https://pubmed.ncbi.nlm.nih.gov/36548380/) |
 | 2022 | Briefings in Bioinformatics | [Integrating single-cell datasets with ambiguous batch information by incorporating molecular network features](https://pubmed.ncbi.nlm.nih.gov/34553223/) |
 | 2022 | Briefings in Bioinformatics | [Scalable batch-correction approach for integrating large-scale single-cell transcriptomes](https://pubmed.ncbi.nlm.nih.gov/35947966/) |
@@ -111,7 +124,7 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Trajectory inference
 
-**Data**  [dynverse](https://dynverse.org/)
+**Data**  [dynverse](https://dynverse.org/) · [scTimeBench](https://github.com/li-lab-mcgill/scTimeBench)
 
 **Methods**  Diffusion maps, graph abstraction or RNA velocity.
 
@@ -119,6 +132,12 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-global-stationaryot"></a>[Global StationaryOT: trajectory inference for aging time courses of single-cell snapshots](https://pubmed.ncbi.nlm.nih.gov/42490198/) · [Code](https://github.com/ColeBoyle/global-stationaryOT) |
+| 2026 | Cell Systems | <a id="method-deep-lineage"></a>[Deep Lineage: Single-cell lineage tracing and fate inference using deep learning](https://pubmed.ncbi.nlm.nih.gov/42950828/) |
+| 2026 | ECCB · Bioinformatics | <a id="method-sctimebench"></a>[scTimeBench: a streamlined benchmarking platform for single-cell time-series analysis](https://pubmed.ncbi.nlm.nih.gov/42635195/) · [Code](https://github.com/li-lab-mcgill/scTimeBench) |
+| 2026 | Nature Communications | <a id="method-velotest"></a>[velotest: statistical assessment of RNA velocity embeddings reveals quality differences for reliable trajectory visualizations](https://pubmed.ncbi.nlm.nih.gov/43064728/) |
+| 2026 | NeurIPS | <a id="method-pace"></a>[PACE: Geometry-Aware Bridge Transport for Single-Cell Trajectory Inference](https://arxiv.org/abs/2605.18587) · [Code](https://github.com/AI4Science-WestlakeU/PACE) |
+| 2026 | Nucleic Acids Research | <a id="method-sctransient"></a>**scTransient** · [Single-cell trajectory inference for detecting transient events in biological processes](https://pubmed.ncbi.nlm.nih.gov/42033223/) · [Code](https://github.com/xomicsdatascience/scTransient) |
 | 2025 | ISMB/ECCB · Bioinformatics | [ARTEMIS integrates autoencoders and Schrödinger Bridges to predict continuous dynamics of gene expression, cell population, and perturbation from time-series single-cell data](https://doi.org/10.1093/bioinformatics/btaf218) |
 | 2024 | Methods in Molecular Biology | [Inferring Tree-Shaped Single-Cell Trajectories with Totem](https://pubmed.ncbi.nlm.nih.gov/39068362/) |
 | 2024 | Nature Communications | [TFvelo: gene regulation inspired RNA velocity estimation](https://pubmed.ncbi.nlm.nih.gov/38360714/) |
@@ -138,19 +157,29 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Perturbation response
 
-**Data**  [scPerturb](https://scperturb.org/) · [Norman et al.](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344) · [sci-Plex collection](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944) · [LINCS L1000](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742)
+**Data**  [scPerturb](https://scperturb.org/) · [Norman et al.](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344) · [sci-Plex collection](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944) · [LINCS L1000](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742) · [Chem-PerturBridge](https://huggingface.co/datasets/theislab/chem-perturbridge) · [Virtual Cell Challenge 2026](https://arcinstitute.org/news/virtual-cell-challenge-2026)
 
 **Methods**  No change, training-mean change, linear model and conditional encoder.
 
 **Evaluation**  Group by drug or gene before splitting. Keep dose replicates together. Score condition-level changes against matched controls with correlation and RMSE.
 
+**Related methods**  [BioVirtualCellBench](../llm/README.md#method-biovirtualcellbench)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Advanced Science | [Predicting Single-Cell Perturbation Responses Across Biological Contexts With a Deep Generative Model Integrating Optimal Transport](https://pubmed.ncbi.nlm.nih.gov/42667121/) |
+| 2026 | Bioinformatics | <a id="method-dgp-la"></a>**DGP-LA** · [Dynamic graph prior-guided latent adaptation for generalizable single-cell perturbation response prediction](https://pubmed.ncbi.nlm.nih.gov/42865067/) · [Code](https://github.com/bieyl/DGP-LA) |
 | 2026 | Cell | [Predicting cellular responses to perturbation across diverse contexts with State](https://pubmed.ncbi.nlm.nih.gov/42673963/) |
+| 2026 | Cell | [Virtual Cell Challenge 2026: Benchmarking zero-shot generalization across cellular contexts](https://pubmed.ncbi.nlm.nih.gov/42648290/) · [Evaluation code](https://github.com/ArcInstitute/cell-eval2) |
 | 2026 | ICLR | [scDFM: Distributional Flow Matching Model for Robust Single-Cell Perturbation Prediction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/75f029a1289a47aa99c86588239f0c12-Abstract-Conference.html) |
+| 2026 | ICML | [Needles in the Haystack: Addressing Signal Dilution Improves scRNA-seq Perturbation Response Modeling and Evaluation](https://proceedings.mlr.press/v306/mejia26a.html) · [Code](https://github.com/shiftbioscience/Needles-In-The-Haystack) |
+| 2026 | ICML | [What Makes a Representation Good for Single-Cell Perturbation Prediction?](https://proceedings.mlr.press/v306/jiang26ad.html) |
+| 2026 | IJCAI | [Predicting Context-Aware Transcriptional Responses to Unseen Genetic Perturbation Subject to Interactome Distance Constraints](https://ijcai.org/proceedings/2026/625) |
 | 2026 | Nature Machine Intelligence | [Conditional Monge Gap enables generalizable single-cell perturbation modelling](https://www.nature.com/articles/s42256-026-01242-8) |
 | 2026 | Nature Methods | [Benchmarking algorithms for generalizable single-cell perturbation response prediction](https://pubmed.ncbi.nlm.nih.gov/41381899/) |
+| 2026 | NeurIPS | <a id="method-chem-perturbridge"></a>[Chem-PerturBridge: a harmonized compendium of small molecule perturbation transcriptomic effects](https://arxiv.org/abs/2605.31522) · [Code](https://github.com/theislab/Chem-PerturBridge) |
+| 2026 | NeurIPS | <a id="method-cytowave"></a>[CytoWave: Perturbation-Centric Pretraining for Single-Cell Response Prediction](https://arxiv.org/abs/2611.02311) |
+| 2026 | NeurIPS | <a id="method-strand"></a>[STRAND: Sequence-Conditioned Transport for Single-Cell Perturbations](https://arxiv.org/abs/2602.10156) · [Code](https://github.com/mims-harvard/STRAND) |
 | 2026 | Science Advances | [A systematic comparison of single-cell perturbation response prediction models](https://pubmed.ncbi.nlm.nih.gov/42715312/) |
 | 2026 | Scientific Reports | [Benchmarking the prediction of responding cells to perturbations affecting both gene expression and cellular abundance using scRNA sequencing](https://pubmed.ncbi.nlm.nih.gov/42185477/) |
 | 2025 | AISTATS | [Cross-modality Matching and Prediction of Perturbation Responses with Labeled Gromov-Wasserstein Optimal Transport](https://proceedings.mlr.press/v258/ryu25a.html) |

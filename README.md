@@ -4,17 +4,17 @@
 
 <!-- catalog:start -->
 
-A field guide to AI in biology. Explore **65 tasks** across **12 fields**, from protein folding to spatial omics.
+A field guide to AI in biology. Explore **66 tasks** across **12 fields**, from protein folding to spatial omics.
 
-**[760 papers](papers/README.md)** · **[129 data resources](benchmarks/README.md)** · **[66 models](models/README.md)** · **[66 tutorials and tools](tutorials/README.md)** · **[Evaluation guide](benchmarks/evaluation.md)** · **[Contribute](CONTRIBUTE.md)**
+**[1013 papers](papers/README.md)** · **[142 data resources](benchmarks/README.md)** · **[94 models](models/README.md)** · **[75 tutorials and tools](tutorials/README.md)** · **[Evaluation guide](benchmarks/evaluation.md)** · **[Contribute](CONTRIBUTE.md)**
 
 ## Browse by task
 
 | Field | Tasks |
 | --- | --- |
-| **[Molecules](topics/mol/README.md)** | [Molecular representations](topics/mol/README.md#mrepr) · [Property prediction](topics/mol/README.md#property) · [Conformation generation](topics/mol/README.md#conformer) · [Generation and optimization](topics/mol/README.md#molgen) · [Chemical diagram recognition](topics/mol/README.md#ocsr) · [Reaction and retrosynthesis prediction](topics/mol/README.md#reaction) |
+| **[Molecules](topics/mol/README.md)** | [Molecular representations](topics/mol/README.md#mrepr) · [Molecular geometry and electron density](topics/mol/README.md#electron-density) · [Property prediction](topics/mol/README.md#property) · [Conformation generation](topics/mol/README.md#conformer) · [Generation and optimization](topics/mol/README.md#molgen) · [Chemical diagram recognition](topics/mol/README.md#ocsr) · [Reaction and retrosynthesis prediction](topics/mol/README.md#reaction) |
 | **[Proteins](topics/protein/README.md)** | [Protein representation learning](topics/protein/README.md#plm) · [Structure prediction](topics/protein/README.md#structure) · [Function annotation](topics/protein/README.md#function) · [Variant scoring](topics/protein/README.md#mutation) · [Interaction prediction](topics/protein/README.md#ppi) · [Conformational dynamics](topics/protein/README.md#dynamics) |
-| **[DNA and genomics](topics/dna/README.md)** | [Genome language models](topics/dna/README.md#glm) · [Regulatory activity](topics/dna/README.md#regulatory) · [Noncoding variant effects](topics/dna/README.md#variant) · [Expression from sequence](topics/dna/README.md#expression) · [Chromatin contacts](topics/dna/README.md#genome3d) · [Genomic benchmarks](topics/dna/README.md#genomebench) |
+| **[DNA and genomics](topics/dna/README.md)** | [Genome foundation models](topics/dna/README.md#glm) · [Regulatory activity](topics/dna/README.md#regulatory) · [Noncoding variant effects](topics/dna/README.md#variant) · [Expression from sequence](topics/dna/README.md#expression) · [Chromatin contacts](topics/dna/README.md#genome3d) · [Genomic benchmarks](topics/dna/README.md#genomebench) |
 | **[RNA and transcriptomics](topics/rna/README.md)** | [RNA representations](topics/rna/README.md#rlm) · [Secondary structure](topics/rna/README.md#fold) · [Splice prediction](topics/rna/README.md#splice) · [RNA–protein binding](topics/rna/README.md#rbp) · [Noncoding RNA annotation](topics/rna/README.md#ncrna) |
 | **[Single-cell biology](topics/cell/README.md)** | [Cell foundation models](topics/cell/README.md#clm) · [Cell type annotation](topics/cell/README.md#annotation) · [Integration and batch correction](topics/cell/README.md#batch) · [Trajectory inference](topics/cell/README.md#trajectory) · [Perturbation response](topics/cell/README.md#perturb) |
 | **[Drug discovery](topics/drug/README.md)** | [Drug–target interaction](topics/drug/README.md#dti) · [Binding affinity](topics/drug/README.md#affinity) · [Molecular docking](topics/drug/README.md#dock) · [Drug–drug interaction](topics/drug/README.md#ddi) · [Drug repurposing](topics/drug/README.md#repurpose) · [Drug response](topics/drug/README.md#response) · [ADMET](topics/drug/README.md#admet) |
@@ -73,6 +73,8 @@ The [evaluation guide](benchmarks/evaluation.md) walks through five comparisons,
 
 ## Recent updates
 
+- **December 2026** · Added 253 papers across all 12 fields. The [2026 index](papers/2026.md) now covers all 66 tasks, including [molecular geometry and electron density](topics/mol/README.md#electron-density), [cell tracking](topics/image/README.md#tracking) and [disease gene prioritization](topics/network/README.md#gene).
+- **December 2026** · Added 28 [models](models/README.md), 13 [data resources](benchmarks/README.md) and 9 [tools](tutorials/README.md). Use the method names on task pages to find related work across fields.
 - **December 2026** · Added task guides, cross-linked paper and dataset indexes, model access notes and reproducible checks.
 - [Earlier milestones](chapters/README.md#project-history) cover the first molecular, protein and conference collections.
 

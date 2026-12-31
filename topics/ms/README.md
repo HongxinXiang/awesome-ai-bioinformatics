@@ -16,7 +16,7 @@ Test one source of shift at a time, such as new compounds, laboratories or colli
 
 <a id="tasks"></a>
 
-## 5 tasks · 9 data resources · 46 papers
+## 5 tasks · 9 data resources · 63 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -40,8 +40,12 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Analytical Chemistry | <a id="method-fullms2former"></a>[FullMS2Former: A Transformer Model for Near-Complete Prediction of Peptide Tandem Mass Spectra](https://pubmed.ncbi.nlm.nih.gov/42610918/) |
 | 2026 | Analytical Chemistry | [Instrument-Agnostic Machine Learning Framework for Accurate Prediction of Functional Groups from Tandem Mass Spectrometry](https://pubmed.ncbi.nlm.nih.gov/43010533/) |
 | 2026 | Analytical Chemistry | [SPHERE-MS: Hybrid Fragment-Vocabulary Modeling for Accurate and Efficient Tandem Mass Spectra Prediction](https://pubmed.ncbi.nlm.nih.gov/42975177/) |
+| 2026 | Nature Methods | <a id="method-iceberg"></a>**ICEBERG** · [Neural spectral prediction for structure annotation with tandem mass spectrometry](https://pubmed.ncbi.nlm.nih.gov/43161397/) · [Code](https://github.com/coleygroup/ms-pred) |
+| 2026 | NeurIPS | <a id="method-glacier"></a>[GLACIER: Rethinking Mass Spectrum Prediction as an Object Detection Problem](https://arxiv.org/abs/2606.29161) · [Code](https://github.com/coleygroup/ms-pred) |
+| 2026 | NeurIPS | <a id="method-pepspecbench"></a>[PepSpecBench: A Unified Evaluation Benchmark for Peptide Tandem Mass Spectrometry Prediction](https://arxiv.org/abs/2605.01945) · [Code](https://github.com/zwYang2004/PepSpecBench) |
 | 2025 | Annual Review of Analytical Chemistry | [Machine Learning in Small-Molecule Mass Spectrometry](https://pubmed.ncbi.nlm.nih.gov/40014655/) |
 | 2025 | Briefings in Bioinformatics | [SingleFrag: a deep learning tool for MS/MS fragment and spectral prediction and metabolite annotation](https://pubmed.ncbi.nlm.nih.gov/40641047/) |
 | 2025 | Proteomics | [CoSpred: Machine Learning Workflow to Predict Tandem Mass Spectrum in Proteomics](https://pubmed.ncbi.nlm.nih.gov/40583480/) |
@@ -61,9 +65,14 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Hold out compounds and report candidate coverage, top-k accuracy and mass constraints. Distinguish formula from structure identification.
 
+**Related methods**  [ICEBERG](#method-iceberg)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Analytical Chemistry | [MetaboAnnotate: An AI-powered Multiagent Framework for Integrating Annotation Tools for Untargeted Metabolomics](https://pubmed.ncbi.nlm.nih.gov/42708764/) |
+| 2026 | Analytical Chemistry | <a id="method-ms2agent"></a>[MS2Agent: Multi-Agent LLM-Driven Cross-Modal Alignment for Tandem Mass Spectrometry Structural Annotation](https://pubmed.ncbi.nlm.nih.gov/43074621/) |
+| 2026 | ICML | <a id="method-frigid"></a>[FRIGID: Scaling Diffusion-Based Molecular Generation from Mass Spectra at Training and Inference Time](https://proceedings.mlr.press/v306/bohde26a.html) · [Code](https://github.com/coleygroup/FRIGID) |
+| 2026 | Journal of the American Chemical Society | [Agentic AI for Structural Elucidation and Discovery of Drug Metabolites from Mass Spectrometry Data](https://pubmed.ncbi.nlm.nih.gov/43154994/) |
 | 2026 | Journal of the American Society for Mass Spectrometry | [Benchmarking MS/MS Featurization Strategies for Machine Learning-Driven Metabolite Structure Annotation](https://pubmed.ncbi.nlm.nih.gov/42298320/) |
 | 2026 | Methods in Molecular Biology | [Large-Scale Metabolite Annotation in Untargeted Metabolomics Using MetDNA](https://pubmed.ncbi.nlm.nih.gov/42680973/) |
 | 2024 | Analytical Chemistry | [CMSSP: A Contrastive Mass Spectra-Structure Pretraining Model for Metabolite Identification](https://pubmed.ncbi.nlm.nih.gov/39397774/) |
@@ -84,10 +93,17 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Separate replicate spectra and peptide sequences. Report identification yield at a declared false discovery rate or exact peptide accuracy.
 
+**Related methods**  [CasanovoTL](#method-casanovotl) · [PepSpecBench](#method-pepspecbench)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
-| 2026 | Bioinformatics | [Foundation model enables interpretable open and error-tolerant searching for mass spectrometry-based proteomics](https://pubmed.ncbi.nlm.nih.gov/42412798/) |
+| 2026 | Bioinformatics | <a id="method-scopenovo"></a>[ScopeNovo: a de novo peptide sequencing method using spectrum-spectrum similarity to refine the prediction accuracy](https://pubmed.ncbi.nlm.nih.gov/42879704/) · [Code](https://github.com/SoSongzhi/ScopeNovo) |
+| 2026 | ICML | <a id="method-physnovo"></a>**PhysNovo** · [Discrete Diffusion with Physical Mass Constraints for De Novo Peptide Sequencing](https://proceedings.mlr.press/v306/zeyu26a.html) · [Code](https://github.com/WanyuGroup/ICML2026_PhysNovo) |
+| 2026 | ISMB · Bioinformatics | [Foundation model enables interpretable open and error-tolerant searching for mass spectrometry-based proteomics](https://pubmed.ncbi.nlm.nih.gov/42412798/) |
+| 2026 | KDD | <a id="method-memnovo"></a>[MemNovo: Look Back at the Spectrum for Balanced De Novo Peptide Sequencing from Mass Spectrometry](https://doi.org/10.1145/3770855.3818848) · [Code](https://github.com/AIMS-Lab-HKUSTGZ/MemNovo) |
+| 2026 | Nature Biotechnology | <a id="method-rnova"></a>**RNovA** · [Zero-shot de novo peptide sequencing with open posttranslational modification discovery](https://pubmed.ncbi.nlm.nih.gov/42156534/) · [Code](https://github.com/zqq66/RNovA) |
 | 2025 | Food Chemistry | [Deep learning-derived optimal annotation strategies to power the systematic mapping of peptide space](https://pubmed.ncbi.nlm.nih.gov/40639248/) |
+| 2025 | ICLR | <a id="method-searchnovo"></a>[Bridging the Gap between Database Search and De Novo Peptide Sequencing with SearchNovo](https://proceedings.iclr.cc/paper_files/paper/2025/hash/752820c79b4ebb72809014bdfdedd603-Abstract-Conference.html) · [Code](https://github.com/junxia97/SearchNovo) |
 | 2025 | Journal of Proteome Research | [NovoRank: Refinement for De Novo Peptide Sequencing Based on Spectral Clustering and Deep Learning](https://pubmed.ncbi.nlm.nih.gov/39739539/) · [Code](https://github.com/HanyangBISLab/NovoRank) |
 | 2025 | Methods in Molecular Biology | [De Novo Sequencing of Peptides from Tandem Mass Spectra and Applications in Proteogenomics](https://pubmed.ncbi.nlm.nih.gov/39436593/) |
 | 2024 | Bioinformatics | [SpecEncoder: deep metric learning for accurate peptide identification in proteomics](https://pubmed.ncbi.nlm.nih.gov/38940141/) |
@@ -112,6 +128,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Analytica Chimica Acta | [Structure-based prediction of reversed-phase liquid chromatography retention time using machine-learning models built from miniature datasets](https://pubmed.ncbi.nlm.nih.gov/43045376/) |
+| 2026 | Analytical Chemistry | [MS1-Based Chromatographic Alignment Improves Retention Time Prediction for Multiplexed Targeted Proteomics](https://pubmed.ncbi.nlm.nih.gov/43117074/) |
 | 2026 | Analytical Chemistry | [Unified Multitask Modeling for Retention Time Prediction Across Chromatographic Conditions](https://pubmed.ncbi.nlm.nih.gov/41885002/) |
 | 2026 | JCIM | [FastRet: Fast and Simple Retention Time Prediction in Liquid Chromatography](https://pubmed.ncbi.nlm.nih.gov/42670875/) |
 | 2026 | JCIM | [IALA-LNN: Deep Learning for Peptide Retention Time Prediction Based on Improved Artificial Lemming Algorithm-Optimized Liquid Neural Networks](https://pubmed.ncbi.nlm.nih.gov/41701342/) |
@@ -139,6 +157,9 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Analytical Chemistry | <a id="method-csu-ep"></a>[CSU-EP: Contrastive Learning for Unifying Experimental and Predicted EI-MS Spectra](https://pubmed.ncbi.nlm.nih.gov/42473941/) · [Code](https://github.com/tingxiecsu/CSU-EP) |
+| 2026 | Analytical Chemistry | <a id="method-specroformer"></a>[SpecRoFormer: Relative Position-Aware Representation Learning for Small-Molecule MS/MS Spectra](https://pubmed.ncbi.nlm.nih.gov/43046442/) |
+| 2026 | Molecular &amp; Cellular Proteomics | <a id="method-casanovotl"></a>**CasanovoTL** · [Pretrained Spectrum Representations for Diverse Tandem Mass Spectrometry Proteomics Tasks](https://pubmed.ncbi.nlm.nih.gov/42843593/) · [Code](https://github.com/Noble-Lab/casanovo-tl) |
 | 2026 | Nature Biotechnology | **DreaMS** · [Self-supervised learning of molecular representations from millions of tandem mass spectra using DreaMS](https://www.nature.com/articles/s41587-025-02663-3) · [Code](https://github.com/pluskal-lab/DreaMS) |
 | 2026 | Talanta | [MS2-SMILES AlignNet: A cross-modal contrastive learning framework for direct alignment of tandem mass spectra and molecular structures](https://pubmed.ncbi.nlm.nih.gov/42308958/) |
 | 2024 | Analytical Chemistry | [MSBERT: Embedding Tandem Mass Spectra into Chemically Rational Space by Mask Learning and Contrastive Learning](https://pubmed.ncbi.nlm.nih.gov/39397717/) |

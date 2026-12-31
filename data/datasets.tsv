@@ -1,6 +1,7 @@
 task	name	type	url	notes
 mrepr	PubChem	Portal	https://pubchem.ncbi.nlm.nih.gov/	Compound structures and assay records. Compound IDs and substance IDs have different meanings.
 mrepr	ChEMBL	Portal	https://www.ebi.ac.uk/chembl/	Compound–assay measurements. Record release, relation and unit.
+electron-density	EDBench	Benchmark	https://dataverse.harvard.edu/dataverse/EDBench	Electron densities for PCQM4Mv2 molecules. Record the subset and reference calculation. Keep density prediction separate from property prediction.
 property	MoleculeNet	Benchmark	https://deepchem.io/tutorials/an-introduction-to-moleculenet/	Benchmark classification and regression suites. Check the loader version.
 property	PCQM4Mv2	Benchmark	https://ogb.stanford.edu/docs/lsc/pcqm4mv2/	Predict the HOMO–LUMO gap from the molecular graph. Respect the hidden test split.
 property	QM9	Dataset	https://jla-gardner.github.io/load-atoms/datasets/QM9.html	Small molecules and quantum targets. State target units and exclusion list.
@@ -8,6 +9,7 @@ property	ESOL (Delaney)	Dataset	https://deepchem.readthedocs.io/en/latest/api_re
 property	FreeSolv	Dataset	https://github.com/MobleyLab/FreeSolv	Hydration free energies. Experimental values and computed estimates occupy separate fields.
 conformer	GEOM	Dataset	https://github.com/learningmatter-mit/geom	Conformer ensembles. Separate the QM9 and Drugs subsets.
 conformer	QMugs	Dataset	https://www.nature.com/articles/s41597-022-01390-7	Drug-like molecules with conformers and quantum properties.
+conformer	ChEMBL3D	Dataset	https://doi.org/10.1184/R1/31428449	Low-energy conformers. Keep protonation states and stereochemical variants of one parent molecule in the same split.
 molgen	GuacaMol	Benchmark	https://github.com/BenevolentAI/guacamol	Distribution-learning and goal-directed evaluation suites.
 molgen	MOSES	Benchmark	https://github.com/molecularsets/moses	Includes a scaffold test set for molecular generation.
 molgen	ZINC15	Portal	https://zinc15.docking.org/	Purchasable compound catalog. Record tranche and access date.
@@ -21,6 +23,7 @@ structure	RCSB PDB	Portal	https://www.rcsb.org/	Experimental structures. Track r
 structure	AlphaFold DB	Portal	https://alphafold.ebi.ac.uk/	Predicted models with confidence estimates. Separate from experimental labels.
 structure	CATH	Portal	https://www.cathdb.info/	Domain hierarchies for structural generalization.
 structure	SCOPe	Portal	https://scop.berkeley.edu/	Fold, superfamily and family annotations by domain.
+structure	TEDBench	Benchmark	https://github.com/BorgwardtLab/TEDBench	Protein domain fold classification. Check redundancy filters and keep the benchmark split fixed when comparing embeddings.
 function	Gene Ontology	Portal	https://geneontology.org/	Ontology graph and annotations. Pin both releases and evidence codes.
 function	CAFA	Benchmark	https://biofunctionprediction.org/cafa/	Time-delayed function annotation challenge. Keep the edition.
 mutation	ProteinGym	Benchmark	https://proteingym.org/	Assay-level substitution and indel benchmarks. Aggregate within each assay first.
@@ -28,6 +31,7 @@ mutation	MaveDB	Portal	https://www.mavedb.org/	Variant effect score sets with as
 ppi	IntAct	Portal	https://www.ebi.ac.uk/intact/	Curated molecular interactions and experimental evidence.
 dynamics	ATLAS	Portal	https://www.dsimb.inserm.fr/ATLAS/	Molecular dynamics trajectories grouped by protein.
 dynamics	PED	Portal	https://proteinensemble.org/	Ensembles of intrinsically disordered proteins.
+dynamics	ProMiSE	Benchmark	https://github.com/seoklab/promise-bench	Multiple structural states of biological assemblies. Record the state pair and the source of the conformational change.
 glm	NCBI Genome	Portal	https://www.ncbi.nlm.nih.gov/datasets/genome/	Genome assemblies. Keep the assembly accession and patch.
 glm	Ensembl	Portal	https://www.ensembl.org/	Versioned gene models and genomic sequence.
 regulatory	ENCODE	Portal	https://www.encodeproject.org/	Functional genomics assays. Preserve biosample and replicate identifiers.
@@ -40,6 +44,8 @@ expression	eQTL Catalogue	Portal	https://www.ebi.ac.uk/eqtl/	Harmonized eQTL and
 genome3d	4DN Data Portal	Portal	https://data.4dnucleome.org/	Chromatin contact maps and metadata. Select a resolution.
 genomebench	Genomic Benchmarks	Benchmark	https://github.com/ML-Bioinfo-CEITEC/genomic_benchmarks	Fixed genomic sequence classification datasets.
 genomebench	Genome Understanding Evaluation	Benchmark	https://github.com/MAGICS-LAB/DNABERT_2	GUE task definitions and split files distributed with DNABERT-2.
+genomebench	DNA Benchmarks (OpticalDNA collection)	Benchmark	https://huggingface.co/datasets/hxxiang/dna_benchmarks	A collection of existing genomic benchmarks. Cite each source dataset, check its terms and preserve its original splits when using converted files.
+genomebench	GENEB	Benchmark	https://huggingface.co/datasets/darlednik/geneb-tasks	Genomic prediction tasks. Match sequence lengths, splits and downstream probes across encoders.
 rlm	RNAcentral	Portal	https://docs.rnacentral.org/about-rnacentral.html	Noncoding sequences with stable identifiers.
 rlm	Rfam	Portal	https://rfam.org/	RNA family alignments and covariance models.
 fold	UFold evaluation sets	Benchmark	https://github.com/uci-cbcl/UFold	Secondary structure evaluation sets and family splits as distributed by the authors.
@@ -57,10 +63,13 @@ annotation	Tabula Sapiens	Dataset	https://tabula-sapiens-portal.ds.czbiohub.org/
 annotation	Tabula Muris	Dataset	https://tabula-muris.ds.czbiohub.org/	Mouse cell types across organs and technologies.
 batch	scIB	Benchmark	https://github.com/theislab/scib	Integration tasks, metrics and dataset pointers.
 trajectory	dynverse	Benchmark	https://dynverse.org/	Trajectory benchmarks and evaluation framework.
+trajectory	scTimeBench	Benchmark	https://github.com/li-lab-mcgill/scTimeBench	Single-cell time series. Record which collection times the model observes and which it must predict.
 perturb	scPerturb	Portal	https://scperturb.org/	Harmonized perturbation-response datasets. Retain original controls.
 perturb	Norman et al.	Dataset	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344	Single and combined perturbation transcriptomes.
 perturb	sci-Plex collection	Dataset	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944	Chemical perturbation profiles. Check assay subset and dose.
 perturb	LINCS L1000	Dataset	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742	Bulk signatures. Distinguish measured landmarks from inferred genes.
+perturb	Chem-PerturBridge	Dataset	https://huggingface.co/datasets/theislab/chem-perturbridge	Chemical perturbation signatures from different studies. Match cell type, dose and exposure time. Check the access terms of each source.
+perturb	Virtual Cell Challenge 2026	Benchmark	https://arcinstitute.org/news/virtual-cell-challenge-2026	Response prediction in unseen cellular contexts. Use the 2026 evaluation rules when comparing entries.
 dti	BindingDB	Portal	https://www.bindingdb.org/	Protein–ligand binding measurements and references.
 dti	DrugBank	Portal	https://go.drugbank.com/	Drug and target records. Check reuse terms before downloading.
 affinity	Davis	Dataset	https://github.com/hkmztrk/DeepDTA	Kinase binding matrix in DeepDTA. Verify Kd transformation.
@@ -115,16 +124,20 @@ interactome	STRING	Portal	https://string-db.org/	Protein associations. Identify 
 interactome	BioGRID	Portal	https://thebiogrid.org/	Physical and genetic interactions with citations.
 knowledge	OGB BioKG	Benchmark	https://ogb.stanford.edu/docs/linkprop/#ogbl-biokg	Typed biomedical link prediction with fixed negative samples.
 knowledge	DRKG	Dataset	https://github.com/gnn4dr/DRKG	Drug repurposing graph and entity mappings.
+knowledge	Biomedical graph leakage benchmark	Benchmark	https://github.com/galadrielbriere/data_leakage_kge_benchmark	Compare graph embeddings after checking for duplicate edges, inverses and related relations across splits.
 gene	Open Targets	Portal	https://platform.opentargets.org/	Gene–disease evidence. Check source-specific scores.
 gene	Monarch Initiative	Portal	https://monarchinitiative.org/	Cross-species phenotype and disease associations.
 pathway	Reactome	Portal	https://reactome.org/	Curated pathways with a nested hierarchy.
 pathway	MSigDB	Portal	https://www.gsea-msigdb.org/gsea/msigdb/	Gene sets grouped by collection and species.
+pathway	PathwayBench	Benchmark	https://github.com/FADHLyemen/PathwayBench	Pseudobulk pathway scores. Preserve donor groups, gene sets and direction of change.
 nlp	PubMed baseline	Portal	https://pubmed.ncbi.nlm.nih.gov/download/	Annual citation baseline and incremental updates.
 nlp	PMC Open Access Subset	Portal	https://pmc.ncbi.nlm.nih.gov/tools/openftlist/	Full text with article-level reuse terms.
 extract	BC5CDR	Dataset	https://github.com/JHnlp/BioCreative-V-CDR-Corpus	Chemical and disease mentions plus document-level relations.
 extract	BioRED	Dataset	https://github.com/ncbi/BioRED	Multiple biomedical entity and relation types.
 retrieve	BEIR	Benchmark	https://github.com/beir-cellar/beir	Retrieval datasets including biomedical collections.
 retrieve	SciFact	Dataset	https://github.com/allenai/scifact	Claims, evidence spans and abstracts.
+retrieve	R2MED	Benchmark	https://github.com/R2MED/R2MED	Reasoning-based retrieval in medicine. Keep query sets, candidate documents and relevance judgments from the same release.
 qa	BioASQ	Benchmark	https://www.bioasq.org/	Biomedical document retrieval and question answering.
 qa	PubMedQA	Benchmark	https://pubmedqa.github.io/	Questions linked to abstracts. Keep labeled and synthetic examples separate.
 agent	BLADE	Benchmark	https://github.com/behavioral-data/BLADE	General data analysis benchmark. Use it to evaluate analysis choices and reproducibility.
+agent	BioAgent Bench	Benchmark	https://github.com/bioagent-bench/bioagent-bench	Bioinformatics analysis tasks with reference outputs. Record the allowed tools and evaluation scripts.

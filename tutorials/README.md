@@ -54,6 +54,9 @@
 | --- | --- |
 | [RDKit](https://www.rdkit.org/docs/GettingStartedInPython.html) | Inspect parsing failures and compute fingerprints. |
 | [DeepChem](https://deepchem.io/tutorials/) | Load benchmarks and inspect dataset splits. |
+| [BenchMol](https://github.com/HongxinXiang/BenchMol) | Compare molecular features on the same MoleculeNet split using the precomputed Bench3M or Bench4M features. |
+| [FlexMol](https://github.com/Steven51516/FlexMol) | Swap a drug or target encoder while keeping the interaction layer and evaluation split fixed. |
+| [ModuLM](https://github.com/LLzhuoc/ModuLM) | Compare graph and 3D encoders for molecular pairs with a fixed language model. |
 | [Chemprop](https://chemprop.readthedocs.io/) | Fit a message-passing predictor on molecules. |
 | [Therapeutics Data Commons](https://tdcommons.ai/) | Read task definitions and compare benchmark settings. |
 | [Open Babel](https://openbabel.org/docs/) | Check how conversion affects stereochemistry. |
@@ -78,6 +81,9 @@
 | [pysam](https://pysam.readthedocs.io/) | Read indexed alignment and variant files. |
 | [Bioconductor](https://bioconductor.org/learn/) | Understand genomic ranges and expression containers. |
 | [IGV](https://igv.org/) | Visually check loci and signal tracks. |
+| [Genome-Factory](https://github.com/WeiminWu2000/Genome_Factory) | Compare genomic encoders on a shared task and record each tokenizer and context limit. |
+| [GFMBench-API](https://github.com/NVIDIA/GFMBench-api) | Use a common interface for genomic benchmarks and inspect the split and metric for each task. |
+| [RNAcomp2D](https://github.com/sinc-lab/RNAcomp2D) | Compare secondary structure predictions for the same RNA and inspect where the predicted base pairs disagree. |
 
 <a id="learn-cells-and-tissues"></a>
 
@@ -110,6 +116,8 @@
 | [matchms](https://matchms.readthedocs.io/) | Normalize and compare fragmentation spectra. |
 | [Pyteomics](https://pyteomics.readthedocs.io/) | Read proteomics formats with explicit units. |
 | [ProteoWizard](https://proteowizard.sourceforge.io/) | Convert instrument files and keep acquisition metadata. |
+| [Mastodon](https://mastodon.readthedocs.io/en/latest/docs/partA/getting_started.html) | Open a time-lapse image series in Fiji and review cell tracks at divisions. |
+| [ms-pred](https://github.com/coleygroup/ms-pred) | Compare ICEBERG and GLACIER on matched spectra. Check which training library the released weights use. |
 
 <a id="learn-networks-and-literature"></a>
 
@@ -124,6 +132,7 @@
 | [PubTator 3.0](https://www.ncbi.nlm.nih.gov/research/pubtator3/) | Review normalized entities in biomedical text. |
 | [scispaCy](https://allenai.github.io/scispacy/) | Test biomedical named-entity recognition. |
 | [Sentence Transformers](https://sbert.net/) | Implement a dense retrieval baseline. |
+| [BioACE](https://github.com/deepaknlp/BioACE) | Evaluate whether cited articles support individual claims in a biomedical answer. |
 
 <a id="learn-reproducibility"></a>
 

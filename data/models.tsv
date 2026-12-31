@@ -4,6 +4,12 @@ MoLFormer-XL	Linear attention	—	PubChem and ZINC SMILES	https://www.nature.com
 GROVER	Graph Transformer	100M (large)	11M molecules	https://proceedings.neurips.cc/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html	Guide	https://github.com/tencent-ailab/grover
 Uni-Mol	3D Transformer	—	209M molecular conformations	https://openreview.net/forum?id=6K2RM6wVqKu	Collection	https://huggingface.co/dptech/Uni-Mol-Models
 ImageMol	ResNet	—	10M molecular images	https://www.nature.com/articles/s42256-022-00557-6	Guide	https://github.com/HongxinXiang/ImageMol
+CGIP	GIN with graph–image contrastive learning	—	Paired molecular graphs and structure images	https://pubmed.ncbi.nlm.nih.gov/37974508/	Guide	https://github.com/HongxinXiang/CGIP
+IEM (teacher)	Multi-view image encoder	—	Rendered views of 2M molecules for distillation to graph models	https://ijcai.org/proceedings/2024/675	Guide	https://github.com/HongxinXiang/IEM
+VideoMol	ViT-S/16	21.74M	Multiple views of one conformer per molecule from PCQM4Mv2	https://www.nature.com/articles/s41467-024-53742-z	Guide	https://github.com/HongxinXiang/VideoMol
+MaskMol	Vision Transformer	—	Molecular images with masked atoms, bonds and motifs	https://pubmed.ncbi.nlm.nih.gov/40993695/	Guide	https://github.com/ZhixiangCheng/MaskMol
+ReMol	ResNet-18 and Transformer	—	Reactant and product images from USPTO reactions	https://pubmed.ncbi.nlm.nih.gov/41770957/	Guide	https://github.com/ZhixiangCheng/ReMol
+VisionED	ViT-S/16	—	Multi-view electron-density images for organic materials	https://proceedings.mlr.press/v306/cheng26m.html	Guide	https://github.com/ZhixiangCheng/VisionED
 MolCLR	GCN or GIN	—	10M molecular graphs	https://www.nature.com/articles/s42256-022-00447-x	Guide	https://github.com/yuyangw/MolCLR
 GraphMVP	2D and 3D encoders	—	GEOM conformers and graphs	https://openreview.net/forum?id=xQUe1pOKPam	Guide	https://github.com/chao1224/GraphMVP
 MoleculeSTM	Structure–text encoders	—	PubChemSTM	https://www.nature.com/articles/s42256-023-00759-6	Card	https://huggingface.co/chao1224/MoleculeSTM
@@ -64,4 +70,26 @@ DreaMS	Transformer	—	Tandem mass spectra	https://www.nature.com/articles/s4158
 MS2DeepScore	Siamese network	—	Annotated spectral pairs	https://pubmed.ncbi.nlm.nih.gov/34715914/	Guide	https://github.com/matchms/ms2deepscore
 Nicheformer	Transformer	—	Spatial and dissociated cell profiles	https://www.nature.com/articles/s41592-025-02814-z	Card	https://huggingface.co/theislab/Nicheformer
 Evo 2	StripedHyena 2	7B and 40B	Multispecies genomic sequence	https://www.nature.com/articles/s41586-026-10176-5	Guide	https://github.com/arcinstitute/evo2
+OpticalDNA-HG38-2048	Vision–language encoder–decoder	—	Rendered human reference DNA (HG38, 2,048 bp)	https://proceedings.mlr.press/v306/xiang26a.html	Card	https://huggingface.co/hxxiang/opticaldna-hg38-2048
+OpticalDNA-Rice-2048	Vision–language encoder–decoder	—	Rendered rice DNA (NIP-T2T, 2,048 bp)	https://proceedings.mlr.press/v306/xiang26a.html	Card	https://huggingface.co/hxxiang/opticaldna-rice-2048
 ProGen2	Causal Transformer	—	Protein sequences	https://pubmed.ncbi.nlm.nih.gov/37909046/	Guide	https://github.com/salesforce/progen/tree/main/progen2
+ImagePLB-P	Ligand image encoder and protein graph encoder	—	Multi-view ligand images and pocket graphs from protein–ligand trajectories	https://academic.oup.com/bioinformatics/article/41/10/btaf535/8262955	Guide	https://github.com/HongxinXiang/ImagePLB
+FlexRibbon	Joint sequence and structure encoder	—	Experimental structures and AlphaFold 2 predictions	https://proceedings.iclr.cc/paper_files/paper/2026/hash/6b628a3d7cb8055eb6fd2dd48c586347-Abstract-Conference.html	Terms	https://github.com/bjzgcai/FlexRibbon
+TEDlm	Transformer	—	Protein domains from TED	https://pubmed.ncbi.nlm.nih.gov/43204444/	Archive	https://zenodo.org/records/20814105
+SimpleFold	Flow matching with Transformers	—	PDB structures and predicted monomers	https://proceedings.iclr.cc/paper_files/paper/2026/hash/3663ae53ec078860bb0b9c6606e092a0-Abstract-Conference.html	Guide	https://github.com/apple-aiml-research/ml-simplefold/tree/simplefold1
+SimpleFold2-3B	All-atom flow matching with Transformers	3.3B	PDB structures and OpenFold3 monomer predictions	https://arxiv.org/abs/2612.08478	Guide	https://github.com/apple-aiml-research/ml-simplefold
+LDARNet	BiMamba-2 with adaptive tokenization and local attention	110M	Human reference and multispecies genomes	https://proceedings.mlr.press/v306/ledneva26a.html	Guide	https://github.com/darlednik/ICML-LDARNet
+Corgi	Sequence model conditioned on regulator expression	—	Human DNA, regulator expression and functional genomics tracks	https://pubmed.ncbi.nlm.nih.gov/42448699/	Archive	https://zenodo.org/records/18630048
+AlphaGenome 2	Cell-state-conditioned sequence model	—	Human and mouse single-cell atlases and bulk functional genomics	https://doi.org/10.64898/2026.11.11.765857	Terms	https://deepmind.google/science/alphagenome/
+Decima	Sequence-to-expression model	—	Human sequence and single-cell expression profiles	https://pubmed.ncbi.nlm.nih.gov/42185539/	Archive	https://zenodo.org/records/15092691
+HiCFoundation	Self-supervised contact map encoder	—	Hi-C contact maps	https://pubmed.ncbi.nlm.nih.gov/42298067/	Guide	https://github.com/Noble-Lab/HiCFoundation
+structRFM	Structure-guided masked language model	—	RNA sequences paired with secondary structures	https://pubmed.ncbi.nlm.nih.gov/42983082/	Card	https://huggingface.co/heqin-zhu/structRFM
+Orthrus	Contrastive Mamba encoder	—	Mature RNA isoforms and orthologous transcripts	https://pubmed.ncbi.nlm.nih.gov/41998407/	Guide	https://github.com/bowang-lab/Orthrus
+CellMSA	GenePairformer with cross-cell context	—	Single-cell expression profiles	https://arxiv.org/abs/2609.38908	Guide	https://github.com/PharMolix/CellMSA
+ADiT	Atom-level diffusion Transformer	—	Biomolecular structures from the PDB	https://proceedings.iclr.cc/paper_files/paper/2026/hash/5fe1b43c882d746c187456eb4c8cdf52-Abstract-Conference.html	Guide	https://github.com/VectorShi/ADiT
+SpatialFormer	Convolutional network and Transformer	—	Cell pairs from Xenium slides	https://pubmed.ncbi.nlm.nih.gov/42533054/	Guide	https://github.com/TerminatorJ/Spatialformer
+MOJO	Bimodal masked language model	—	Bulk RNA expression and DNA methylation	https://proceedings.mlr.press/v306/gelard26a.html	Guide	https://github.com/instadeepai/multiomics-open-research
+CasanovoTL	Spectrum encoder from a peptide sequencing model	—	Tandem mass spectra of peptides	https://pubmed.ncbi.nlm.nih.gov/42843593/	Guide	https://github.com/Noble-Lab/casanovo-tl
+CellSAM	Cell detector and promptable mask decoder	—	Cell images from multiple microscopy modalities	https://pubmed.ncbi.nlm.nih.gov/41360960/	Terms	https://huggingface.co/vanvalenlab/cellsam
+FluoResFM	Image restoration model with text conditioning	—	Fluorescence microscopy images for denoising, deconvolution and super-resolution	https://pubmed.ncbi.nlm.nih.gov/41807447/	Guide	https://github.com/qiqi-lu/fluoresfm
+GLiNER-BioMed	Span-based entity encoders	—	Biomedical text with model-generated entity labels	https://pubmed.ncbi.nlm.nih.gov/42172599/	Guide	https://github.com/ds4dh/GLiNER-biomed

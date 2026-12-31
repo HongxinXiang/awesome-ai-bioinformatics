@@ -12,15 +12,15 @@ Publication years follow the linked records. Online publication, issue and confe
 
 | Year | Conference | Journal and other | Preprint | Total |
 | --- | --- | --- | --- | --- |
-| [2026](2026.md) | 18 | 125 | 0 | 143 |
-| [2025](2025.md) | 105 | 82 | 0 | 187 |
-| [2024](2024.md) | 67 | 80 | 1 | 148 |
+| [2026](2026.md) | 99 | 273 | 4 | 376 |
+| [2025](2025.md) | 113 | 86 | 1 | 200 |
+| [2024](2024.md) | 69 | 85 | 1 | 155 |
 | [2023](2023.md) | 10 | 69 | 2 | 81 |
 | [Earlier](earlier.md) | 21 | 178 | 2 | 201 |
 
 ## Selected venues
 
-[NeurIPS](../conferences/README.md#venue-neurips) · [ICML](../conferences/README.md#venue-icml) · [ICLR](../conferences/README.md#venue-iclr) · [CVPR](../conferences/README.md#venue-cvpr) · [AAAI](../conferences/README.md#venue-aaai) · [IJCAI](../conferences/README.md#venue-ijcai) · [KDD](../conferences/README.md#venue-kdd) · [RECOMB](../conferences/README.md#venue-recomb) · [ISMB/ECCB · Bioinformatics](../conferences/README.md#venue-ismb-eccb-bioinformatics)
+[NeurIPS](../conferences/README.md#venue-neurips) · [ICML](../conferences/README.md#venue-icml) · [ICLR](../conferences/README.md#venue-iclr) · [CVPR](../conferences/README.md#venue-cvpr) · [AAAI](../conferences/README.md#venue-aaai) · [IJCAI](../conferences/README.md#venue-ijcai) · [KDD](../conferences/README.md#venue-kdd) · [RECOMB](../conferences/README.md#venue-recomb) · [ISMB · Bioinformatics](../conferences/README.md#venue-ismb-bioinformatics) · [ECCB · Bioinformatics](../conferences/README.md#venue-eccb-bioinformatics) · [ISMB/ECCB · Bioinformatics](../conferences/README.md#venue-ismb-eccb-bioinformatics)
 
 [Nature](../journals/README.md#venue-nature) · [Science](../journals/README.md#venue-science) · [Cell](../journals/README.md#venue-cell) · [Nature Methods](../journals/README.md#venue-nature-methods) · [Nature Biotechnology](../journals/README.md#venue-nature-biotechnology) · [Nature Machine Intelligence](../journals/README.md#venue-nature-machine-intelligence) · [Bioinformatics](../journals/README.md#venue-bioinformatics)
 
@@ -30,6 +30,11 @@ These records are labeled by server. Some may have a later journal or conference
 
 | Year | Task | Manuscript |
 | --- | --- | --- |
+| 2026 | [Research assistants](../topics/llm/README.md#agent) | [BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?](https://arxiv.org/abs/2612.30162) |
+| 2026 | [Structure prediction](../topics/protein/README.md#structure) | [SimpleFold2: Efficient Biomolecular Co-folding with Transformers](https://arxiv.org/abs/2612.08478) · [Code](https://github.com/apple-aiml-research/ml-simplefold) |
+| 2026 | [Regulatory activity](../topics/dna/README.md#regulatory) | [AlphaGenome 2 predicts regulatory activity and variant effects across cell states](https://doi.org/10.64898/2026.11.11.765857) · [API client](https://github.com/google-deepmind/alphagenome) |
+| 2026 | [Noncoding variant effects](../topics/dna/README.md#variant) | [AlphaGenome Atlas: in silico mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants](https://pubmed.ncbi.nlm.nih.gov/42779988/) · [API client](https://github.com/google-deepmind/alphagenome) |
+| 2025 | [Binding affinity](../topics/drug/README.md#affinity) | [Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction](https://pubmed.ncbi.nlm.nih.gov/40667369/) · [Code](https://github.com/jwohlwend/boltz) |
 | 2024 | [Biomedical pretraining](../topics/llm/README.md#nlp) | [BioMedLM: A 2.7B Parameter Language Model Trained On Biomedical Text](https://arxiv.org/abs/2403.18421) · [Code](https://github.com/stanford-crfm/BioMedLM) |
 | 2023 | [Protein representation learning](../topics/protein/README.md#plm) | [Ankh: Optimized Protein Language Model Unlocks General-Purpose Modelling](https://arxiv.org/abs/2301.06568) · [Code](https://github.com/agemagician/Ankh) |
 | 2023 | [Computational pathology](../topics/image/README.md#pathology) | [Scaling Self-Supervised Learning for Histopathology with Masked Image Modeling](https://doi.org/10.1101/2023.07.21.23292757) · [Code](https://github.com/owkin/HistoSSLscaling) |

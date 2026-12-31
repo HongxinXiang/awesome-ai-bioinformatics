@@ -10,7 +10,9 @@ This index includes foundation models and transferable pretrained encoders. Each
 
 Compare models on the same input span, labels and splits. The linked checkpoint may be one of several releases described by a paper. The paper year may differ from a checkpoint release date.
 
-[Molecules](#mol) · [Proteins](#protein) · [DNA and genomics](#dna) · [RNA and transcriptomics](#rna) · [Single-cell biology](#cell) · [Spatial omics](#spatial) · [Mass spectrometry](#ms) · [Biomedical imaging](#image) · [Biomedical language models and agents](#llm)
+The AlphaGenome 2 link provides the official API client. See the linked terms for access. The original AlphaGenome weights have a separate release.
+
+[Molecules](#mol) · [Proteins](#protein) · [DNA and genomics](#dna) · [RNA and transcriptomics](#rna) · [Single-cell biology](#cell) · [Drug discovery](#drug) · [Spatial omics](#spatial) · [Multi-omics](#multi) · [Mass spectrometry](#ms) · [Biomedical imaging](#image) · [Biomedical language models and agents](#llm)
 
 <a id="mol"></a>
 
@@ -18,11 +20,17 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [ReMol](../topics/mol/README.md#method-remol) | ResNet-18 and Transformer | — | Reactant and product images from USPTO reactions | [IEEE JBHI 2026](https://pubmed.ncbi.nlm.nih.gov/41770957/) · [Code](https://github.com/ZhixiangCheng/ReMol) | [Guide](https://github.com/ZhixiangCheng/ReMol) |
+| [VisionED](../topics/mol/README.md#method-visioned) | ViT-S/16 | — | Multi-view electron-density images for organic materials | [ICML 2026](https://proceedings.mlr.press/v306/cheng26m.html) · [Code](https://github.com/ZhixiangCheng/VisionED) | [Guide](https://github.com/ZhixiangCheng/VisionED) |
+| [MaskMol](../topics/mol/README.md#method-maskmol) | Vision Transformer | — | Molecular images with masked atoms, bonds and motifs | [BMC Biology 2025](https://pubmed.ncbi.nlm.nih.gov/40993695/) · [Code](https://github.com/ZhixiangCheng/MaskMol) | [Guide](https://github.com/ZhixiangCheng/MaskMol) |
+| [IEM (teacher)](../topics/mol/README.md#method-iem) | Multi-view image encoder | — | Rendered views of 2M molecules for distillation to graph models | [IJCAI 2024](https://ijcai.org/proceedings/2024/675) · [Code](https://github.com/HongxinXiang/IEM) | [Guide](https://github.com/HongxinXiang/IEM) |
+| [VideoMol](../topics/mol/README.md#method-videomol) | ViT-S/16 | 21.74M | Multiple views of one conformer per molecule from PCQM4Mv2 | [Nature Communications 2024](https://www.nature.com/articles/s41467-024-53742-z) · [Code](https://github.com/HongxinXiang/VideoMol) | [Guide](https://github.com/HongxinXiang/VideoMol) |
+| [CGIP](../topics/mol/README.md#method-cgip) | GIN with graph–image contrastive learning | — | Paired molecular graphs and structure images | [Briefings in Bioinformatics 2023](https://pubmed.ncbi.nlm.nih.gov/37974508/) · [Code](https://github.com/HongxinXiang/CGIP) | [Guide](https://github.com/HongxinXiang/CGIP) |
 | [MoleculeSTM](../topics/mol/README.md#mrepr) | Structure–text encoders | — | PubChemSTM | [Nature Machine Intelligence 2023](https://www.nature.com/articles/s42256-023-00759-6) · [Code](https://github.com/chao1224/MoleculeSTM) | [Card](https://huggingface.co/chao1224/MoleculeSTM) |
 | [Uni-Mol](../topics/mol/README.md#mrepr) | 3D Transformer | — | 209M molecular conformations | [ICLR 2023](https://openreview.net/forum?id=6K2RM6wVqKu) · [Code](https://github.com/deepmodeling/Uni-Mol) | [Collection](https://huggingface.co/dptech/Uni-Mol-Models) |
 | [ChemBERTa-2](../topics/mol/README.md#mrepr) | RoBERTa | — | 77M PubChem SMILES | [arXiv 2022](https://arxiv.org/abs/2209.01712) · [Code](https://github.com/seyonechithrananda/bert-loves-chemistry) | [Card](https://huggingface.co/DeepChem/ChemBERTa-77M-MLM) |
 | [GraphMVP](../topics/mol/README.md#mrepr) | 2D and 3D encoders | — | GEOM conformers and graphs | [ICLR 2022](https://openreview.net/forum?id=xQUe1pOKPam) · [Code](https://github.com/chao1224/GraphMVP) | [Guide](https://github.com/chao1224/GraphMVP) |
-| [ImageMol](../topics/mol/README.md#property) | ResNet | — | 10M molecular images | [Nature Machine Intelligence 2022](https://www.nature.com/articles/s42256-022-00557-6) · [Code](https://github.com/HongxinXiang/ImageMol) | [Guide](https://github.com/HongxinXiang/ImageMol) |
+| [ImageMol](../topics/mol/README.md#method-imagemol) | ResNet | — | 10M molecular images | [Nature Machine Intelligence 2022](https://www.nature.com/articles/s42256-022-00557-6) · [Code](https://github.com/HongxinXiang/ImageMol) | [Guide](https://github.com/HongxinXiang/ImageMol) |
 | [MolCLR](../topics/mol/README.md#property) | GCN or GIN | — | 10M molecular graphs | [Nature Machine Intelligence 2022](https://www.nature.com/articles/s42256-022-00447-x) · [Code](https://github.com/yuyangw/MolCLR) | [Guide](https://github.com/yuyangw/MolCLR) |
 | [MoLFormer-XL](../topics/mol/README.md#mrepr) | Linear attention | — | PubChem and ZINC SMILES | [Nature Machine Intelligence 2022](https://www.nature.com/articles/s42256-022-00580-7) · [Code](https://github.com/IBM-Labs/molformer) | [Card](https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct) |
 | [MolT5](../topics/mol/README.md#mrepr) | T5 | 220M (base) | C4 text and ZINC strings | [EMNLP 2022](https://aclanthology.org/2022.emnlp-main.26/) · [Code](https://github.com/blender-nlp/MolT5) | [Card](https://huggingface.co/laituan245/molt5-base) |
@@ -34,6 +42,10 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [FlexRibbon](../topics/protein/README.md#method-flexribbon) | Joint sequence and structure encoder | — | Experimental structures and AlphaFold 2 predictions | [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6b628a3d7cb8055eb6fd2dd48c586347-Abstract-Conference.html) · [Code](https://github.com/bjzgcai/FlexRibbon) | [Terms](https://github.com/bjzgcai/FlexRibbon) |
+| [SimpleFold](../topics/protein/README.md#method-simplefold) | Flow matching with Transformers | — | PDB structures and predicted monomers | [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3663ae53ec078860bb0b9c6606e092a0-Abstract-Conference.html) · [Code](https://github.com/apple-aiml-research/ml-simplefold/tree/simplefold1) | [Guide](https://github.com/apple-aiml-research/ml-simplefold/tree/simplefold1) |
+| [SimpleFold2-3B](../topics/protein/README.md#method-simplefold2) | All-atom flow matching with Transformers | 3.3B | PDB structures and OpenFold3 monomer predictions | [arXiv 2026](https://arxiv.org/abs/2612.08478) · [Code](https://github.com/apple-aiml-research/ml-simplefold) | [Guide](https://github.com/apple-aiml-research/ml-simplefold) |
+| [TEDlm](../topics/protein/README.md#method-tedlm) | Transformer | — | Protein domains from TED | [Bioinformatics 2026](https://pubmed.ncbi.nlm.nih.gov/43204444/) · [Code](https://github.com/psipred/tedlm) | [Archive](https://zenodo.org/records/20814105) |
 | [SaProt](../topics/protein/README.md#plm) | Structure-aware Transformer | 650M | Amino acid and Foldseek tokens | [ICLR 2024](https://openreview.net/forum?id=6MRm3G4NiU) · [Code](https://github.com/westlake-repl/SaProt) | [Card](https://huggingface.co/westlake-repl/SaProt_650M_AF2) |
 | [Ankh](../topics/protein/README.md#plm) | Encoder–decoder | — | UniRef50 | [arXiv 2023](https://arxiv.org/abs/2301.06568) · [Code](https://github.com/agemagician/Ankh) | [Card](https://huggingface.co/ElnaggarLab/ankh-base) |
 | [ESM-2](../topics/protein/README.md#plm) | Transformer | 650M example | UniRef clusters | [Science 2023](https://pubmed.ncbi.nlm.nih.gov/36927031/) · [Code](https://github.com/facebookresearch/esm) | [Card](https://huggingface.co/facebook/esm2_t33_650M_UR50D) |
@@ -53,7 +65,14 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
 | [AlphaGenome](../topics/dna/README.md#variant) | Multiscale sequence model | — | Human and mouse functional assays | [Nature 2026](https://pubmed.ncbi.nlm.nih.gov/41606153/) · [Code](https://github.com/google-deepmind/alphagenome_research) | [Terms](https://huggingface.co/google/alphagenome-fold-1) |
+| [AlphaGenome 2](../topics/dna/README.md#method-alphagenome-2) | Cell-state-conditioned sequence model | — | Human and mouse single-cell atlases and bulk functional genomics | [bioRxiv 2026](https://doi.org/10.64898/2026.11.11.765857) · [API client](https://github.com/google-deepmind/alphagenome) | [Terms](https://deepmind.google/science/alphagenome/) |
+| [Corgi](../topics/dna/README.md#method-corgi) | Sequence model conditioned on regulator expression | — | Human DNA, regulator expression and functional genomics tracks | [Nature Communications 2026](https://pubmed.ncbi.nlm.nih.gov/42448699/) · [Code](https://github.com/ekinda/corgi) | [Archive](https://zenodo.org/records/18630048) |
+| [Decima](../topics/dna/README.md#method-decima) | Sequence-to-expression model | — | Human sequence and single-cell expression profiles | [Nature Methods 2026](https://pubmed.ncbi.nlm.nih.gov/42185539/) · [Code](https://github.com/Genentech/decima) | [Archive](https://zenodo.org/records/15092691) |
 | [Evo 2](../topics/dna/README.md#glm) | StripedHyena 2 | 7B and 40B | Multispecies genomic sequence | [Nature 2026](https://www.nature.com/articles/s41586-026-10176-5) · [Code](https://github.com/arcinstitute/evo2) | [Guide](https://github.com/arcinstitute/evo2) |
+| [HiCFoundation](../topics/dna/README.md#method-hicfoundation) | Self-supervised contact map encoder | — | Hi-C contact maps | [Nature Methods 2026](https://pubmed.ncbi.nlm.nih.gov/42298067/) · [Code](https://github.com/Noble-Lab/HiCFoundation) | [Guide](https://github.com/Noble-Lab/HiCFoundation) |
+| [LDARNet](../topics/dna/README.md#method-ldarnet) | BiMamba-2 with adaptive tokenization and local attention | 110M | Human reference and multispecies genomes | [ICML 2026](https://proceedings.mlr.press/v306/ledneva26a.html) · [Code](https://github.com/darlednik/ICML-LDARNet) | [Guide](https://github.com/darlednik/ICML-LDARNet) |
+| [OpticalDNA-HG38-2048](../topics/dna/README.md#method-opticaldna) | Vision–language encoder–decoder | — | Rendered human reference DNA (HG38, 2,048 bp) | [ICML 2026](https://proceedings.mlr.press/v306/xiang26a.html) · [Code](https://github.com/HongxinXiang/OpticalDNA) | [Card](https://huggingface.co/hxxiang/opticaldna-hg38-2048) |
+| [OpticalDNA-Rice-2048](../topics/dna/README.md#method-opticaldna) | Vision–language encoder–decoder | — | Rendered rice DNA (NIP-T2T, 2,048 bp) | [ICML 2026](https://proceedings.mlr.press/v306/xiang26a.html) · [Code](https://github.com/HongxinXiang/OpticalDNA) | [Card](https://huggingface.co/hxxiang/opticaldna-rice-2048) |
 | [DNABERT-S](../topics/dna/README.md#glm) | Contrastive encoder | — | Multispecies genomic segments | [Bioinformatics 2025](https://pubmed.ncbi.nlm.nih.gov/40662791/) · [Code](https://github.com/MAGICS-LAB/DNABERT_S) | [Card](https://huggingface.co/zhihan1996/DNABERT-S) |
 | [GENA-LM](../topics/dna/README.md#glm) | BPE Transformer | — | Human and multispecies DNA | [Nucleic Acids Research 2025](https://pubmed.ncbi.nlm.nih.gov/39817513/) · [Code](https://github.com/AIRI-Institute/GENA_LM) | [Card](https://huggingface.co/AIRI-Institute/gena-lm-bert-base) |
 | [Nucleotide Transformer](../topics/dna/README.md#glm) | Transformer | 500M (v2) | Multispecies genomes | [Nature Methods 2025](https://pubmed.ncbi.nlm.nih.gov/39609566/) · [Code](https://github.com/instadeepai/nucleotide-transformer) | [Card](https://huggingface.co/InstaDeepAI/nucleotide-transformer-v2-500m-multi-species) |
@@ -70,6 +89,8 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [Orthrus](../topics/rna/README.md#method-orthrus) | Contrastive Mamba encoder | — | Mature RNA isoforms and orthologous transcripts | [Nature Methods 2026](https://pubmed.ncbi.nlm.nih.gov/41998407/) · [Code](https://github.com/bowang-lab/Orthrus) | [Guide](https://github.com/bowang-lab/Orthrus) |
+| [structRFM](../topics/rna/README.md#method-structrfm) | Structure-guided masked language model | — | RNA sequences paired with secondary structures | [Nature 2026](https://pubmed.ncbi.nlm.nih.gov/42983082/) · [Code](https://github.com/heqin-zhu/structRFM) | [Card](https://huggingface.co/heqin-zhu/structRFM) |
 | [RiNALMo](../topics/rna/README.md#rlm) | Transformer | 650M (giga) | 36M noncoding RNAs | [Nature Communications 2025](https://pubmed.ncbi.nlm.nih.gov/40593636/) · [Code](https://github.com/lbcb-sci/RiNALMo) | [Archive](https://zenodo.org/records/15043668) |
 | [RNA-MSM](../topics/rna/README.md#rlm) | MSA Transformer | — | RNA alignments | [Nucleic Acids Research 2024](https://pubmed.ncbi.nlm.nih.gov/37941140/) · [Code](https://github.com/yikunpku/RNA-MSM) | [Guide](https://github.com/yikunpku/RNA-MSM) |
 | [RNAErnie](../topics/rna/README.md#rlm) | Motif-aware Transformer | — | Noncoding RNA families | [Nature Machine Intelligence 2024](https://www.nature.com/articles/s42256-024-00836-4) · [Code](https://github.com/CatIIIIIIII/RNAErnie) | [Guide](https://github.com/CatIIIIIIII/RNAErnie) |
@@ -83,6 +104,7 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [CellMSA](../topics/cell/README.md#method-cellmsa) | GenePairformer with cross-cell context | — | Single-cell expression profiles | [NeurIPS 2026](https://arxiv.org/abs/2609.38908) · [Code](https://github.com/PharMolix/CellMSA) | [Guide](https://github.com/PharMolix/CellMSA) |
 | [TranscriptFormer](../topics/cell/README.md#clm) | Autoregressive Transformer | — | Cross-species transcriptomes | [Science 2026](https://pubmed.ncbi.nlm.nih.gov/42096520/) · [Code](https://github.com/czi-ai/TranscriptFormer) | [Guide](https://github.com/czi-ai/TranscriptFormer) |
 | [UCE](../topics/cell/README.md#clm) | Transformer | — | Multispecies single-cell atlases | [Nature 2026](https://www.nature.com/articles/s41586-026-10689-z) · [Code](https://github.com/snap-stanford/UCE) | [Guide](https://github.com/snap-stanford/UCE) |
 | [GenePT](../topics/cell/README.md#clm) | Text-derived embeddings | — | Gene summaries | [Nature Biomedical Engineering 2025](https://www.nature.com/articles/s41551-024-01284-6) · [Code](https://github.com/yiqunchen/GenePT) | [Embeddings](https://zenodo.org/records/10833191) |
@@ -94,13 +116,31 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 | [Geneformer](../topics/cell/README.md#clm) | Rank-value Transformer | — | Human transcriptomes (original release) | [Nature 2023](https://pubmed.ncbi.nlm.nih.gov/37258680/) | [Card](https://huggingface.co/ctheodoris/Geneformer) |
 | [scBERT](../topics/cell/README.md#clm) | Performer | — | Human single-cell expression | [Nature Machine Intelligence 2022](https://www.nature.com/articles/s42256-022-00534-z) · [Code](https://github.com/TencentAILabHealthcare/scBERT) | [Guide](https://github.com/TencentAILabHealthcare/scBERT) |
 
+<a id="drug"></a>
+
+## Drug discovery
+
+| Model | Architecture | Parameters | Training data | Paper and code | Access |
+| --- | --- | --- | --- | --- | --- |
+| [ADiT](../topics/drug/README.md#method-adit) | Atom-level diffusion Transformer | — | Biomolecular structures from the PDB | [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5fe1b43c882d746c187456eb4c8cdf52-Abstract-Conference.html) · [Code](https://github.com/VectorShi/ADiT) | [Guide](https://github.com/VectorShi/ADiT) |
+| [ImagePLB-P](../topics/drug/README.md#method-imageplb) | Ligand image encoder and protein graph encoder | — | Multi-view ligand images and pocket graphs from protein–ligand trajectories | [Bioinformatics 2025](https://academic.oup.com/bioinformatics/article/41/10/btaf535/8262955) · [Code](https://github.com/HongxinXiang/ImagePLB) | [Guide](https://github.com/HongxinXiang/ImagePLB) |
+
 <a id="spatial"></a>
 
 ## Spatial omics
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [SpatialFormer](../topics/spatial/README.md#method-spatialformer) | Convolutional network and Transformer | — | Cell pairs from Xenium slides | [Nature Computational Science 2026](https://pubmed.ncbi.nlm.nih.gov/42533054/) · [Code](https://github.com/TerminatorJ/Spatialformer) | [Guide](https://github.com/TerminatorJ/Spatialformer) |
 | [Nicheformer](../topics/spatial/README.md#domain) | Transformer | — | Spatial and dissociated cell profiles | [Nature Methods 2025](https://www.nature.com/articles/s41592-025-02814-z) · [Code](https://github.com/theislab/nicheformer) | [Card](https://huggingface.co/theislab/Nicheformer) |
+
+<a id="multi"></a>
+
+## Multi-omics
+
+| Model | Architecture | Parameters | Training data | Paper and code | Access |
+| --- | --- | --- | --- | --- | --- |
+| [MOJO](../topics/multi/README.md#method-mojo) | Bimodal masked language model | — | Bulk RNA expression and DNA methylation | [ICML 2026](https://proceedings.mlr.press/v306/gelard26a.html) · [Code](https://github.com/instadeepai/multiomics-open-research) | [Guide](https://github.com/instadeepai/multiomics-open-research) |
 
 <a id="ms"></a>
 
@@ -108,6 +148,7 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [CasanovoTL](../topics/ms/README.md#method-casanovotl) | Spectrum encoder from a peptide sequencing model | — | Tandem mass spectra of peptides | [Molecular &amp; Cellular Proteomics 2026](https://pubmed.ncbi.nlm.nih.gov/42843593/) · [Code](https://github.com/Noble-Lab/casanovo-tl) | [Guide](https://github.com/Noble-Lab/casanovo-tl) |
 | [DreaMS](../topics/ms/README.md#msrep) | Transformer | — | Tandem mass spectra | [Nature Biotechnology 2026](https://www.nature.com/articles/s41587-025-02663-3) · [Code](https://github.com/pluskal-lab/DreaMS) | [Card](https://huggingface.co/roman-bushuiev/DreaMS) |
 | [MS2DeepScore](../topics/ms/README.md#msrep) | Siamese network | — | Annotated spectral pairs | [Journal of Cheminformatics 2021](https://pubmed.ncbi.nlm.nih.gov/34715914/) · [Code](https://github.com/matchms/ms2deepscore) | [Guide](https://github.com/matchms/ms2deepscore) |
 
@@ -117,6 +158,8 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [FluoResFM](../topics/image/README.md#method-fluoresfm) | Image restoration model with text conditioning | — | Fluorescence microscopy images for denoising, deconvolution and super-resolution | [Nature Communications 2026](https://pubmed.ncbi.nlm.nih.gov/41807447/) · [Code](https://github.com/qiqi-lu/fluoresfm) | [Guide](https://github.com/qiqi-lu/fluoresfm) |
+| [CellSAM](../topics/image/README.md#method-cellsam) | Cell detector and promptable mask decoder | — | Cell images from multiple microscopy modalities | [Nature Methods 2025](https://pubmed.ncbi.nlm.nih.gov/41360960/) · [Code](https://github.com/vanvalenlab/cellSAM) | [Terms](https://huggingface.co/vanvalenlab/cellsam) |
 | [CONCH](../topics/image/README.md#pathology) | Image–text encoder | — | Histology image–caption pairs | [Nature Medicine 2024](https://www.nature.com/articles/s41591-024-02856-4) · [Code](https://github.com/mahmoodlab/CONCH) | [Terms](https://huggingface.co/MahmoodLab/CONCH) |
 | [Prov-GigaPath](../topics/image/README.md#pathology) | Tile and slide encoders | — | Whole slides and image tiles | [Nature 2024](https://pubmed.ncbi.nlm.nih.gov/38778098/) · [Code](https://github.com/prov-gigapath/prov-gigapath) | [Terms](https://huggingface.co/prov-gigapath/prov-gigapath) |
 | [UNI](../topics/image/README.md#pathology) | ViT-L | 307M | Histology patches | [Nature Medicine 2024](https://www.nature.com/articles/s41591-024-02857-3) · [Code](https://github.com/mahmoodlab/UNI) | [Terms](https://huggingface.co/MahmoodLab/UNI) |
@@ -130,6 +173,7 @@ Compare models on the same input span, labels and splits. The linked checkpoint 
 
 | Model | Architecture | Parameters | Training data | Paper and code | Access |
 | --- | --- | --- | --- | --- | --- |
+| [GLiNER-BioMed](../topics/llm/README.md#method-gliner-biomed) | Span-based entity encoders | — | Biomedical text with model-generated entity labels | [Bioinformatics 2026](https://pubmed.ncbi.nlm.nih.gov/42172599/) · [Code](https://github.com/ds4dh/GLiNER-biomed) | [Guide](https://github.com/ds4dh/GLiNER-biomed) |
 | [BiomedCLIP](../topics/llm/README.md#nlp) | Image–text encoder | — | PMC figure–caption pairs | [NEJM AI 2025](https://pubmed.ncbi.nlm.nih.gov/42932457/) | [Card](https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224) |
 | [BioMedLM](../topics/llm/README.md#nlp) | Causal Transformer | 2.7B | PubMed abstracts and full text | [arXiv 2024](https://arxiv.org/abs/2403.18421) · [Code](https://github.com/stanford-crfm/BioMedLM) | [Card](https://huggingface.co/stanford-crfm/BioMedLM) |
 | [MedCPT](../topics/llm/README.md#retrieve) | Dual encoder and reranker | — | PubMed query and click data | [Bioinformatics 2023](https://pubmed.ncbi.nlm.nih.gov/37930897/) · [Code](https://github.com/ncbi/MedCPT) | [Card](https://huggingface.co/ncbi/MedCPT-Query-Encoder) |

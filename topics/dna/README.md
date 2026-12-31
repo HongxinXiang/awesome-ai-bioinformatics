@@ -16,11 +16,11 @@ For variant scoring, predict both alleles in matched windows. For long-range reg
 
 <a id="tasks"></a>
 
-## 6 tasks · 12 data resources · 63 papers
+## 6 tasks · 14 data resources · 86 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
-| [Genome language models](#glm) | DNA window → contextual base or region vectors |
+| [Genome foundation models](#glm) | DNA sequence or rendered bases → base or region embeddings |
 | [Regulatory activity](#regulatory) | DNA sequence and optional cell context → regulatory signal |
 | [Noncoding variant effects](#variant) | Matched reference and alternate sequence → change in activity |
 | [Expression from sequence](#expression) | Sequence around a transcription start site → transcript abundance |
@@ -31,21 +31,30 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 <a id="glm"></a>
 
-## Genome language models
+<a id="genome-language-models"></a>
+
+## Genome foundation models
 
 **Data**  [NCBI Genome](https://www.ncbi.nlm.nih.gov/datasets/genome/) · [Ensembl](https://www.ensembl.org/)
 
-**Methods**  k-mer baseline, sequence Transformer or state space model.
+**Methods**  Compare k-mers, sequence Transformers, state space models and vision–language encoders on the same DNA windows.
 
-**Evaluation**  Hold out chromosomes with overlap buffers. Compare the same nucleotide span and report token count, strand handling and pooling.
+**Evaluation**  Hold out chromosomes with overlap buffers. Match the input span in bases. Report token or patch counts, strand handling and pooling.
 
 [Compare pretrained models and access options](../../models/README.md#dna)
+
+**Related methods**  [GENEB](#method-geneb)
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Briefings in Bioinformatics | [Probing genomic language models: Nucleotide Generative Pretrained Transformer and the role of pretraining in learned representations](https://pubmed.ncbi.nlm.nih.gov/41632593/) |
 | 2026 | ICLR | [PatchDNA: A Flexible and Biologically-Informed Alternative to Tokenization for DNA](https://proceedings.iclr.cc/paper_files/paper/2026/hash/96ca792fddef7c1e3366c405022463cb-Abstract-Conference.html) |
+| 2026 | ICML | <a id="method-dnahnet"></a>[dnaHNet: A Scalable and Hierarchical Foundation Model for Genomic Sequence Learning](https://proceedings.mlr.press/v306/shah26b.html) |
+| 2026 | ICML | <a id="method-ldarnet"></a>[LDARNet: DNA Adaptive Representation Network with Learnable Tokenization for Genomic Modeling](https://proceedings.mlr.press/v306/ledneva26a.html) · [Code](https://github.com/darlednik/ICML-LDARNet) |
+| 2026 | ICML | [Predicting evolutionary rate as a pretraining task improves genome language model representations](https://proceedings.mlr.press/v306/consens26a.html) · [Code](https://github.com/microsoft/gamba) |
+| 2026 | ICML | <a id="method-opticaldna"></a>**OpticalDNA** · [Rethinking Genomic Modeling Through Optical Character Recognition](https://proceedings.mlr.press/v306/xiang26a.html) · [Code](https://github.com/HongxinXiang/OpticalDNA) |
 | 2026 | Nature | **Evo 2** · [Genome modelling and design across all domains of life with Evo 2](https://www.nature.com/articles/s41586-026-10176-5) · [Code](https://github.com/arcinstitute/evo2) |
+| 2026 | Nature Communications | <a id="method-succeed"></a>**SUCCEED** · [Large-scale data-driven pre-trained DNA models enhance performance across diverse genomics tasks](https://pubmed.ncbi.nlm.nih.gov/42135287/) · [Code](https://github.com/bioczsun/SUCCEED) |
 | 2026 | Nucleic Acids Research | [A foundation model for nucleotide sequences](https://pubmed.ncbi.nlm.nih.gov/41854075/) |
 | 2025 | Bioinformatics | **DNABERT-S** · [DNABERT-S: pioneering species differentiation with species-aware DNA embeddings](https://pubmed.ncbi.nlm.nih.gov/40662791/) · [Code](https://github.com/MAGICS-LAB/DNABERT_S) |
 | 2025 | ICLR | [Bio-xLSTM: Generative modeling, representation and in-context learning of biological and chemical sequences](https://proceedings.iclr.cc/paper_files/paper/2025/hash/60cefc59610f8f59ea10099f99a36726-Abstract-Conference.html) |
@@ -83,8 +92,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 [Compare pretrained models and access options](../../models/README.md#dna)
 
+**Related methods**  [SUCCEED](#method-succeed) · [UniLoopNet](#method-uniloopnet)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Advanced Science | <a id="method-xchrom"></a>[XChrom: A Cross-Cell Chromatin Accessibility Prediction Model Integrating Genomic Sequence and Cellular Context](https://pubmed.ncbi.nlm.nih.gov/42949763/) · [Code](https://github.com/Miaoyuanyuan777/XChrom) |
+| 2026 | Bioinformatics | <a id="method-dnabert-enhancer"></a>**DNABERT-Enhancer** · [Genomic language model for predicting enhancers and their allele-specific activity in the human genome](https://pubmed.ncbi.nlm.nih.gov/42723633/) · [Code](https://github.com/DavuluriLab/DNABERT-Enhancer) |
+| 2026 | bioRxiv | <a id="method-alphagenome-2"></a>[AlphaGenome 2 predicts regulatory activity and variant effects across cell states](https://doi.org/10.64898/2026.11.11.765857) · [API client](https://github.com/google-deepmind/alphagenome) |
+| 2026 | Nature Communications | <a id="method-corgi"></a>**Corgi** · [Context-aware sequence-to-function model of human gene regulation](https://pubmed.ncbi.nlm.nih.gov/42448699/) · [Code](https://github.com/ekinda/corgi) |
+| 2026 | NeurIPS | <a id="method-muss"></a>[MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation](https://arxiv.org/abs/2611.08086) · [Code](https://github.com/Lotfollahi-lab/MUSS_neurips26) |
 | 2025 | Methods in Molecular Biology | [Prediction of Enhancer-Gene Interactions Using Chromatin-Conformation Capture and Epigenome Data Using STARE](https://pubmed.ncbi.nlm.nih.gov/39283462/) |
 | 2025 | NeurIPS | [ChromFound: Towards A Universal Foundation Model for Single-Cell Chromatin Accessibiltiy Data](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6f4c216895c2c424ee328fcdde9cc314-Abstract-Conference.html) |
 | 2023 | Briefings in Bioinformatics | [HEAP: a task adaptive-based explainable deep learning framework for enhancer activity prediction](https://pubmed.ncbi.nlm.nih.gov/37539835/) |
@@ -109,10 +125,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 [Compare pretrained models and access options](../../models/README.md#dna)
 
+**Related methods**  [AlphaGenome 2](#method-alphagenome-2) · [DNABERT-Enhancer](#method-dnabert-enhancer)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | medRxiv | <a id="method-alphagenome-atlas"></a>[AlphaGenome Atlas: in silico mutagenesis of the entire human genome improves prioritization and interpretation of non-coding variants](https://pubmed.ncbi.nlm.nih.gov/42779988/) · [API client](https://github.com/google-deepmind/alphagenome) |
 | 2026 | Nature | **AlphaGenome** · [Advancing regulatory variant effect prediction with AlphaGenome](https://pubmed.ncbi.nlm.nih.gov/41606153/) · [Code](https://github.com/google-deepmind/alphagenome_research) |
+| 2026 | Nature Genetics | [A framework for genome-wide characterization of DNA methylation and variant effect prediction](https://pubmed.ncbi.nlm.nih.gov/42977821/) |
 | 2026 | Nature Genetics | [Decoding common and rare noncoding variant effects across cellular and developmental contexts](https://pubmed.ncbi.nlm.nih.gov/42298188/) |
+| 2026 | Nature Genetics | [Leveraging genomic deep learning models for the prediction of noncoding variant effects](https://pubmed.ncbi.nlm.nih.gov/42907525/) |
 | 2025 | Nature Computational Science | [Predicting the regulatory impacts of noncoding variants on gene expression through epigenomic integration across tissues and single-cell landscapes](https://pubmed.ncbi.nlm.nih.gov/41006627/) |
 | 2024 | Annual Review of Genomics and Human Genetics | [Deep Learning Sequence Models for Transcriptional Regulation](https://pubmed.ncbi.nlm.nih.gov/38594933/) |
 | 2023 | Annual Review of Biomedical Data Science | [Toward Identification of Functional Sequences and Variants in Noncoding DNA](https://pubmed.ncbi.nlm.nih.gov/37262323/) |
@@ -132,9 +153,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Distinguish held-out genes from held-out donors. Compute gene-wise and donor-wise correlations separately and name the transform.
 
+[Compare pretrained models and access options](../../models/README.md#dna)
+
+**Related methods**  [Corgi](#method-corgi) · [MUSS](#method-muss)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Genome Biology | [Deep-learning prediction of gene expression from personal genomes](https://pubmed.ncbi.nlm.nih.gov/41495833/) |
 | 2026 | Nature Communications | [EPInformer: scalable and integrative prediction of gene expression from promoter-enhancer sequences with multimodal epigenomic profiles](https://pubmed.ncbi.nlm.nih.gov/41832145/) |
+| 2026 | Nature Methods | <a id="method-decima"></a>**Decima** · [Decoding sequence determinants of gene expression in diverse cellular and disease states](https://pubmed.ncbi.nlm.nih.gov/42185539/) · [Code](https://github.com/Genentech/decima) |
 | 2025 | Nature Reviews Genetics | [Predicting gene expression from DNA sequence using deep learning models](https://pubmed.ncbi.nlm.nih.gov/40360798/) |
 | 2024 | HGG Advances | [Enhancing personalized gene expression prediction from DNA sequences using genomic foundation models](https://pubmed.ncbi.nlm.nih.gov/39205391/) |
 | 2020 | Cell Reports | [Predicting mRNA Abundance Directly from Genomic Sequence Using Deep Convolutional Neural Networks](https://pubmed.ncbi.nlm.nih.gov/32433972/) |
@@ -152,11 +179,17 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Hold out chromosomes. Compare the same resolution and normalization, stratify correlations by genomic separation and mask unmappable bins.
 
+[Compare pretrained models and access options](../../models/README.md#dna)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
-| 2026 | Bioinformatics | [Chiron3D: an interpretable deep learning framework for understanding the DNA code of chromatin looping](https://pubmed.ncbi.nlm.nih.gov/42635245/) |
+| 2026 | ECCB · Bioinformatics | [Chiron3D: an interpretable deep learning framework for understanding the DNA code of chromatin looping](https://pubmed.ncbi.nlm.nih.gov/42635245/) |
 | 2026 | IEEE TCBB | [GAT-HiC: Efficient Reconstruction of 3D Chromosome Structure via Residual Graph Attention Neural Networks](https://pubmed.ncbi.nlm.nih.gov/41247902/) |
+| 2026 | Nature Communications | <a id="method-hi-compass"></a>[Hi-Compass: a depth-aware deep learning framework for predicting cell-type-specific 3D genome organization from single-cell to spatial resolution](https://pubmed.ncbi.nlm.nih.gov/41980945/) · [Code](https://github.com/EndeavourSyc/Hi-Compass) |
+| 2026 | Nature Methods | <a id="method-hicfoundation"></a>**HiCFoundation** · [A generalizable Hi-C foundation model for chromatin architecture, single-cell and multiomics analysis across species](https://pubmed.ncbi.nlm.nih.gov/42298067/) · [Code](https://github.com/Noble-Lab/HiCFoundation) |
 | 2026 | Nucleic Acids Research | [Deciphering the 3D genome organization across species from Hi-C data](https://pubmed.ncbi.nlm.nih.gov/41556344/) |
+| 2026 | Nucleic Acids Research | <a id="method-universalepi"></a>[UniversalEPI: robust prediction of cell type-specific and differential chromatin interactions from DNA sequence and chromatin accessibility](https://pubmed.ncbi.nlm.nih.gov/42165138/) · [Code](https://github.com/BoevaLab/UniversalEPI) |
+| 2026 | PLOS Computational Biology | <a id="method-uniloopnet"></a>**UniLoopNet** · [An extensible deep learning framework for multi-type chromatin interaction prediction through hierarchical adaptation strategies](https://pubmed.ncbi.nlm.nih.gov/42945383/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [Unicorn: enhancing single-cell Hi-C data with blind super-resolution for 3D genome structure reconstruction](https://doi.org/10.1093/bioinformatics/btaf177) |
 | 2024 | BMC Genomics | [HiCDiffusion - diffusion-enhanced, transformer-based prediction of chromatin interactions from DNA sequences](https://pubmed.ncbi.nlm.nih.gov/39407104/) |
 | 2023 | Nucleic Acids Research | [A generalizable framework to comprehensively predict epigenome, chromatin organization, and transcriptome](https://pubmed.ncbi.nlm.nih.gov/37224527/) |
@@ -170,17 +203,23 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Genomic benchmarks
 
-**Data**  [Genomic Benchmarks](https://github.com/ML-Bioinfo-CEITEC/genomic_benchmarks) · [Genome Understanding Evaluation](https://github.com/MAGICS-LAB/DNABERT_2)
+**Data**  [Genomic Benchmarks](https://github.com/ML-Bioinfo-CEITEC/genomic_benchmarks) · [Genome Understanding Evaluation](https://github.com/MAGICS-LAB/DNABERT_2) · [DNA Benchmarks (OpticalDNA collection)](https://huggingface.co/datasets/hxxiang/dna_benchmarks) · [GENEB](https://huggingface.co/datasets/darlednik/geneb-tasks)
 
 **Methods**  One frozen probe per task and a sequence-only baseline.
 
 **Evaluation**  Preserve source partitions, Ns and sequence length. Audit homologous windows, report per-task metrics and disclose aggregation weights.
 
+**Related methods**  [OpticalDNA](#method-opticaldna)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | BioData Mining | [Benchmarking genomic foundation models for binary classification of gene fusion breakpoints from DNA sequences](https://pubmed.ncbi.nlm.nih.gov/41943075/) |
+| 2026 | Bioinformatics | <a id="method-gfmbench-api"></a>[GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models](https://pubmed.ncbi.nlm.nih.gov/43150555/) · [Code](https://github.com/NVIDIA/GFMBench-api) |
 | 2026 | Genome Biology | [Benchmarking DNA foundation models for zero-shot variant effect prediction shows the importance of context, training, and architecture](https://pubmed.ncbi.nlm.nih.gov/43015900/) |
+| 2026 | Genome Research | [Pretraining context length yields task- and architecture-dependent effects in genomic foundation models](https://pubmed.ncbi.nlm.nih.gov/43172875/) |
 | 2026 | ICLR | [Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b09bb02b90584e2be94ff3ae09289bc-Abstract-Conference.html) |
+| 2026 | ICML | <a id="method-geneb"></a>[GENEB: Why Genomic Models Are Hard to Compare](https://proceedings.mlr.press/v306/ledneva26b.html) · [Code](https://github.com/darlednik/GENEB) |
+| 2026 | ICML | <a id="method-genome-factory"></a>[Genome-Factory: A Library for Tuning, Deploying, and Interpreting Genomic Foundation Models](https://proceedings.mlr.press/v306/wu26aw.html) · [Code](https://github.com/WeiminWu2000/Genome_Factory) |
 | 2025 | Computational and Structural Biotechnology Journal | [Benchmarking DNA large language models on quadruplexes](https://pubmed.ncbi.nlm.nih.gov/40160857/) |
 | 2025 | Nature Communications | [Benchmarking DNA foundation models for genomic and genetic tasks](https://pubmed.ncbi.nlm.nih.gov/41315262/) |
 | 2024 | ICLR | [BEND: Benchmarking DNA Language Models on Biologically Meaningful Tasks](https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html) |

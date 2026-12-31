@@ -6,65 +6,81 @@
 
 **Original lists** · [NeurIPS 2022](NeurIPS-2022.md) · [ICLR 2023](ICLR-2023.md)
 
-**Full programs and proceedings** · [KDD](https://www.kdd.org/kdd2025/research-track-papers-2/) · [ISMB/ECCB](https://academic.oup.com/bioinformatics/issue/41/Supplement_1) · [RECOMB](https://recomb.org/recomb2025/accepted_papers.html)
+**Full programs and proceedings** · [KDD](https://www.kdd.org/kdd2025/research-track-papers-2/) · [ISMB/ECCB 2025](https://academic.oup.com/bioinformatics/issue/41/Supplement_1) · [ISMB 2026](https://academic.oup.com/bioinformatics/issue/42/Supplement_1) · [ECCB 2026](https://academic.oup.com/bioinformatics/issue/42/Supplement_2) · [RECOMB](https://recomb.org/recomb2025/accepted_papers.html)
 
 Follow a year to read the papers for that venue. Parentheses show the number of indexed records.
 
 <a id="venue-neurips"></a>
 
-**NeurIPS** · [2025 (33)](../papers/2025.md#venue-neurips) · [2024 (28)](../papers/2024.md#venue-neurips) · [2023 (4)](../papers/2023.md#venue-neurips) · [Earlier (5)](../papers/earlier.md#venue-neurips)
-
-<a id="venue-iclr"></a>
-
-**ICLR** · [2026 (16)](../papers/2026.md#venue-iclr) · [2025 (12)](../papers/2025.md#venue-iclr) · [2024 (4)](../papers/2024.md#venue-iclr) · [2023 (3)](../papers/2023.md#venue-iclr) · [Earlier (3)](../papers/earlier.md#venue-iclr)
+**NeurIPS** · [2026 (17)](../papers/2026.md#venue-neurips) · [2025 (36)](../papers/2025.md#venue-neurips) · [2024 (29)](../papers/2024.md#venue-neurips) · [2023 (4)](../papers/2023.md#venue-neurips) · [Earlier (5)](../papers/earlier.md#venue-neurips)
 
 <a id="venue-icml"></a>
 
-**ICML** · [2025 (14)](../papers/2025.md#venue-icml) · [2024 (15)](../papers/2024.md#venue-icml) · [2023 (1)](../papers/2023.md#venue-icml) · [Earlier (2)](../papers/earlier.md#venue-icml)
+**ICML** · [2026 (32)](../papers/2026.md#venue-icml) · [2025 (14)](../papers/2025.md#venue-icml) · [2024 (15)](../papers/2024.md#venue-icml) · [2023 (1)](../papers/2023.md#venue-icml) · [Earlier (2)](../papers/earlier.md#venue-icml)
+
+<a id="venue-iclr"></a>
+
+**ICLR** · [2026 (21)](../papers/2026.md#venue-iclr) · [2025 (14)](../papers/2025.md#venue-iclr) · [2024 (4)](../papers/2024.md#venue-iclr) · [2023 (3)](../papers/2023.md#venue-iclr) · [Earlier (3)](../papers/earlier.md#venue-iclr)
 
 <a id="venue-ismb-eccb-bioinformatics"></a>
 
 **ISMB/ECCB · Bioinformatics** · [2025 (19)](../papers/2025.md#venue-ismb-eccb-bioinformatics)
 
+<a id="venue-ijcai"></a>
+
+**IJCAI** · [2026 (6)](../papers/2026.md#venue-ijcai) · [2025 (4)](../papers/2025.md#venue-ijcai) · [2024 (2)](../papers/2024.md#venue-ijcai)
+
+<a id="venue-bionlp"></a>
+
+**BioNLP** · [2026 (5)](../papers/2026.md#venue-bionlp) · [2025 (1)](../papers/2025.md#venue-bionlp) · [2024 (4)](../papers/2024.md#venue-bionlp) · [Earlier (1)](../papers/earlier.md#venue-bionlp)
+
 <a id="venue-recomb"></a>
 
 **RECOMB** · [2025 (8)](../papers/2025.md#venue-recomb)
 
-<a id="venue-bionlp"></a>
+<a id="venue-kdd"></a>
 
-**BioNLP** · [2026 (1)](../papers/2026.md#venue-bionlp) · [2025 (1)](../papers/2025.md#venue-bionlp) · [2024 (4)](../papers/2024.md#venue-bionlp) · [Earlier (1)](../papers/earlier.md#venue-bionlp)
+**KDD** · [2026 (2)](../papers/2026.md#venue-kdd) · [2025 (5)](../papers/2025.md#venue-kdd)
+
+<a id="venue-cvpr"></a>
+
+**CVPR** · [2026 (3)](../papers/2026.md#venue-cvpr) · [2024 (3)](../papers/2024.md#venue-cvpr)
 
 <a id="venue-emnlp"></a>
 
-**EMNLP** · [2024 (2)](../papers/2024.md#venue-emnlp) · [2023 (1)](../papers/2023.md#venue-emnlp) · [Earlier (2)](../papers/earlier.md#venue-emnlp)
+**EMNLP** · [2026 (1)](../papers/2026.md#venue-emnlp) · [2024 (2)](../papers/2024.md#venue-emnlp) · [2023 (1)](../papers/2023.md#venue-emnlp) · [Earlier (2)](../papers/earlier.md#venue-emnlp)
 
-<a id="venue-kdd"></a>
+<a id="venue-eccb-bioinformatics"></a>
 
-**KDD** · [2025 (5)](../papers/2025.md#venue-kdd)
+**ECCB · Bioinformatics** · [2026 (4)](../papers/2026.md#venue-eccb-bioinformatics)
 
 <a id="venue-findings-of-emnlp"></a>
 
 **Findings of EMNLP** · [2025 (2)](../papers/2025.md#venue-findings-of-emnlp) · [2024 (2)](../papers/2024.md#venue-findings-of-emnlp)
 
+<a id="venue-acl"></a>
+
+**ACL** · [2026 (1)](../papers/2026.md#venue-acl) · [2025 (1)](../papers/2025.md#venue-acl) · [Earlier (1)](../papers/earlier.md#venue-acl)
+
 <a id="venue-aistats"></a>
 
 **AISTATS** · [2025 (3)](../papers/2025.md#venue-aistats)
 
-<a id="venue-cvpr"></a>
+<a id="venue-findings-of-acl"></a>
 
-**CVPR** · [2024 (3)](../papers/2024.md#venue-cvpr)
+**Findings of ACL** · [2026 (2)](../papers/2026.md#venue-findings-of-acl) · [2025 (1)](../papers/2025.md#venue-findings-of-acl)
 
 <a id="venue-lrec"></a>
 
 **LREC** · [2026 (1)](../papers/2026.md#venue-lrec) · [2024 (2)](../papers/2024.md#venue-lrec)
 
+<a id="venue-psb"></a>
+
+**PSB** · [2026 (2)](../papers/2026.md#venue-psb) · [2024 (1)](../papers/2024.md#venue-psb)
+
 <a id="venue-aaai"></a>
 
 **AAAI** · [2025 (1)](../papers/2025.md#venue-aaai) · [2024 (1)](../papers/2024.md#venue-aaai)
-
-<a id="venue-acl"></a>
-
-**ACL** · [2025 (1)](../papers/2025.md#venue-acl) · [Earlier (1)](../papers/earlier.md#venue-acl)
 
 <a id="venue-clinicalnlp"></a>
 
@@ -74,9 +90,9 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **EMNLP-IJCNLP** · [Earlier (2)](../papers/earlier.md#venue-emnlp-ijcnlp)
 
-<a id="venue-ijcai"></a>
+<a id="venue-ismb-bioinformatics"></a>
 
-**IJCAI** · [2025 (1)](../papers/2025.md#venue-ijcai) · [2024 (1)](../papers/2024.md#venue-ijcai)
+**ISMB · Bioinformatics** · [2026 (2)](../papers/2026.md#venue-ismb-bioinformatics)
 
 <a id="venue-naacl"></a>
 
@@ -114,10 +130,6 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 
 **EMBC** · [Earlier (1)](../papers/earlier.md#venue-embc)
 
-<a id="venue-findings-of-acl"></a>
-
-**Findings of ACL** · [2025 (1)](../papers/2025.md#venue-findings-of-acl)
-
 <a id="venue-miccai"></a>
 
 **MICCAI** · [Earlier (1)](../papers/earlier.md#venue-miccai)
@@ -125,7 +137,3 @@ Follow a year to read the papers for that venue. Parentheses show the number of 
 <a id="venue-neurips-workshop"></a>
 
 **NeurIPS Workshop** · [Earlier (1)](../papers/earlier.md#venue-neurips-workshop)
-
-<a id="venue-psb"></a>
-
-**PSB** · [2024 (1)](../papers/2024.md#venue-psb)

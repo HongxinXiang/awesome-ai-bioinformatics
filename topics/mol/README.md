@@ -16,11 +16,12 @@ Compare a representation on property prediction, then examine what changes when 
 
 <a id="tasks"></a>
 
-## 6 tasks · 16 data resources · 104 papers
+## 7 tasks · 18 data resources · 143 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
-| [Molecular representations](#mrepr) | Molecular string, graph or image → transferable vector |
+| [Molecular representations](#mrepr) | Molecular strings, graphs, images or videos → transferable features |
+| [Molecular geometry and electron density](#electron-density) | Atomic coordinates → electron density or density-informed features |
 | [Property prediction](#property) | Structure → assay label or continuous property |
 | [Conformation generation](#conformer) | One molecular graph → a set of 3D conformations |
 | [Generation and optimization](#molgen) | Reference set or constraints → candidate molecular graphs |
@@ -37,32 +38,46 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Data**  [PubChem](https://pubchem.ncbi.nlm.nih.gov/) · [ChEMBL](https://www.ebi.ac.uk/chembl/)
 
-**Methods**  Fingerprint plus linear probe, then a frozen neural encoder.
+**Methods**  Compare fingerprints with frozen encoders using the same probe. Distinguish multiple views of one conformer from a trajectory.
 
-**Evaluation**  Hold out scaffolds and deduplicate parent compounds before rendering other views. Compare identical probes.
+**Evaluation**  Hold out scaffolds and deduplicate parent compounds before rendering other views. For pairs, report whether one or both molecules are unseen.
 
 [Compare pretrained models and access options](../../models/README.md#mol)
 
+**Related methods**  [ImageMol](#method-imagemol)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | BMC Biology | <a id="method-itmol"></a>[ITMol: a molecular image-text foundation model bridging the semantic gap for property prediction and retrieval](https://pubmed.ncbi.nlm.nih.gov/42152064/) · [Code](https://doi.org/10.5281/zenodo.19608516) |
 | 2026 | Communications Chemistry | [Geo-Hete-HyperGNN as a prior-free molecular hypergraph representation learning strategy](https://pubmed.ncbi.nlm.nih.gov/43167336/) |
+| 2026 | ICML | [Learning the Neighborhood: Contrast-Free Multimodal Self-Supervised Molecular Graph Pretraining](https://proceedings.mlr.press/v306/ariguib26a.html) · [Code](https://github.com/ariguiba/C-FREE) |
+| 2026 | IEEE JBHI | <a id="method-remol"></a>[ReMol: A Chemical Reaction Knowledge-Guided Self-Supervised Molecular Image Representation Learning Framework](https://pubmed.ncbi.nlm.nih.gov/41770957/) · [Code](https://github.com/ZhixiangCheng/ReMol) |
+| 2026 | IEEE TPAMI | [Unified Relational Graph Learning for Molecular Representation under Property Cliffs](https://pubmed.ncbi.nlm.nih.gov/43192027/) |
+| 2026 | IEEE Transactions on Neural Networks and Learning Systems | <a id="method-galformer"></a>**Galformer** · [Geometry-Aware Line Graph Transformer Pretraining for Molecular Property Prediction](https://pubmed.ncbi.nlm.nih.gov/42275349/) · [Code](https://github.com/peizhenbai/Galformer) |
 | 2026 | Molecular Diversity | [CBInformax: bioactivity-aware self-supervised molecular representation learning for molecular property and drug-drug interaction prediction](https://pubmed.ncbi.nlm.nih.gov/42545448/) |
+| 2025 | ICLR | <a id="method-igib-ise"></a>**IGIB-ISE** · [Iterative Substructure Extraction for Molecular Relational Learning with Interactive Graph Information Bottleneck](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9f989633ffbd47a83caddacad0f0261f-Abstract-Conference.html) · [Code](https://github.com/congcijueqi/IGIB-ISE_m) |
 | 2025 | ICLR | [Self-Supervised Diffusion Models for Electron-Aware Molecular Representation Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a8f2713b5c6bdcd3d264f1aa9b9c6f03-Abstract-Conference.html) |
 | 2025 | ICML | [Beyond Atoms: Enhancing Molecular Pretrained Representations with 3D Space Modeling](https://proceedings.mlr.press/v267/lu25e.html) |
 | 2025 | IEEE JBHI | [Self-Supervised Molecular Representation Learning With Topology and Geometry](https://pubmed.ncbi.nlm.nih.gov/39401116/) |
+| 2025 | IJCAI | <a id="method-do-colm"></a>[DO-CoLM: Dynamic 3D Conformation Relationships Capture with Self-Adaptive Ordering Molecular Relational Modeling in Language Models](https://ijcai.org/proceedings/2025/546) |
+| 2025 | Information Fusion | <a id="method-gapcl"></a>**GapCL** · [Adaptive symmetry-based adversarial perturbation augmentation for molecular graph representations with dual-fusion attention information](https://www.sciencedirect.com/science/article/pii/S1566253525001356) · [Code](https://github.com/stjin-XMU/GapCL) |
 | 2025 | KDD | [Advancing Molecular Graph-Text Pre-training via Fine-grained Alignment](https://doi.org/10.1145/3711896.3736834) |
 | 2025 | KDD | [GNN-SKAN: Advancing Molecular Representation Learning with SwallowKAN](https://doi.org/10.1145/3711896.3736984) |
 | 2025 | KDD | [Incorporating Retrieval-based Causal Learning with Information Bottlenecks for Interpretable Molecular Graph Learning](https://doi.org/10.1145/3711896.3737009) |
 | 2025 | NeurIPS | [3D-GSRD: 3D Molecular Graph Auto-Encoder with Selective Re-mask Decoding](https://proceedings.neurips.cc/paper_files/paper/2025/hash/35ee921eb17e9b4c3e73b6e2ae0d55ba-Abstract-Conference.html) |
+| 2025 | NeurIPS | <a id="method-modulm"></a>[ModuLM: Enabling Modular and Multimodal Molecular Relational Learning with Large Language Models](https://papers.neurips.cc/paper_files/paper/2025/hash/9d71f47d4f1d240b02bb173936e5bf01-Abstract-Datasets_and_Benchmarks_Track.html) · [Code](https://github.com/LLzhuoc/ModuLM) |
 | 2025 | NeurIPS | [TRIDENT: Tri-Modal Molecular Representation Learning with Taxonomic Annotations and Local Correspondence](https://proceedings.neurips.cc/paper_files/paper/2025/hash/fec8e70600149b3c496e94d1f76ee0a7-Abstract-Conference.html) · [Code](https://github.com/uta-smile/TRIDENT) |
 | 2024 | Bioinformatics | [MolLM: a unified language model for integrating biomedical text with 2D and 3D molecular representations](https://pubmed.ncbi.nlm.nih.gov/38940177/) |
 | 2024 | ICML | [Generalist Equivariant Transformer Towards 3D Molecular Interaction Learning](https://proceedings.mlr.press/v235/kong24b.html) |
 | 2024 | ICML | [GeoMFormer: A General Architecture for Geometric Molecular Representation Learning](https://proceedings.mlr.press/v235/chen24ac.html) |
 | 2024 | ICML | [Mol-AE: Auto-Encoder Based Molecular Representation Learning With 3D Cloze Test Objective](https://proceedings.mlr.press/v235/yang24al.html) |
 | 2024 | ICML | [Representing Molecules as Random Walks Over Interpretable Grammars](https://proceedings.mlr.press/v235/sun24c.html) |
+| 2024 | IJCAI | <a id="method-iem"></a>**IEM** · [An Image-enhanced Molecular Graph Representation Learning Framework](https://ijcai.org/proceedings/2024/675) · [Code](https://github.com/HongxinXiang/IEM) |
+| 2024 | Nature Communications | <a id="method-videomol"></a>**VideoMol** · [A molecular video-derived foundation model for scientific drug discovery](https://www.nature.com/articles/s41467-024-53742-z) · [Code](https://github.com/HongxinXiang/VideoMol) |
 | 2024 | NeurIPS | [A probability contrastive learning framework for 3D molecular representation learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6adaf0cbeba11705d4ea67a62044f63d-Abstract-Conference.html) |
+| 2024 | NeurIPS | <a id="method-flexmol"></a>[FlexMol: A Flexible Toolkit for Benchmarking Molecular Relational Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/3e560698f840bceef29e9566b9bd7312-Abstract-Datasets_and_Benchmarks_Track.html) · [Code](https://github.com/Steven51516/FlexMol) |
 | 2024 | NeurIPS | [SubgDiff: A Subgraph Diffusion Model to Improve Molecular Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/3477ca0ce484aa2fa42c1361ab601c25-Abstract-Conference.html) |
-| 2023 | Briefings in Bioinformatics | [Chemical structure-aware molecular image representation learning](https://pubmed.ncbi.nlm.nih.gov/37974508/) |
+| 2023 | Briefings in Bioinformatics | <a id="method-cgip"></a>**CGIP** · [Chemical structure-aware molecular image representation learning](https://pubmed.ncbi.nlm.nih.gov/37974508/) · [Code](https://github.com/HongxinXiang/CGIP) |
 | 2023 | ICLR | **Uni-Mol** · [Uni-Mol: A Universal 3D Molecular Representation Learning Framework](https://openreview.net/forum?id=6K2RM6wVqKu) · [Code](https://github.com/deepmodeling/Uni-Mol) |
 | 2023 | Nature Machine Intelligence | **MoleculeSTM** · [Multi-modal molecule structure–text model for text-based retrieval and editing](https://www.nature.com/articles/s42256-023-00759-6) · [Code](https://github.com/chao1224/MoleculeSTM) |
 | 2023 | NeurIPS | [Learning Invariant Molecular Representation in Latent Discrete Space](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f780a86b7145988ac219d49d8e37a58f-Abstract.html) |
@@ -73,6 +88,30 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | 2022 | Nature Machine Intelligence | **MoLFormer-XL** · [Large-scale chemical language representations capture molecular structure and properties](https://www.nature.com/articles/s42256-022-00580-7) · [Code](https://github.com/IBM-Labs/molformer) |
 | 2022 | Scientific Data | [GEOM, energy-annotated molecular conformations for property prediction and molecular generation](https://pubmed.ncbi.nlm.nih.gov/35449137/) · [Code](https://github.com/learningmatter-mit/geom) |
 | 2020 | NeurIPS | **GROVER** · [Self-Supervised Graph Transformer on Large-Scale Molecular Data](https://proceedings.neurips.cc/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html) · [Code](https://github.com/tencent-ailab/grover) |
+
+[Back to tasks](#tasks) · [Data notes](../../benchmarks/README.md#mol)
+
+<a id="electron-density"></a>
+
+## Molecular geometry and electron density
+
+**Data**  [EDBench](https://dataverse.harvard.edu/dataverse/EDBench)
+
+**Methods**  Predict density from coordinates or use density as an input to a property model. Compare against geometry alone on the same molecules.
+
+**Evaluation**  Group conformers by molecule. Compare densities on a shared grid with a consistent reference calculation. Normalize integrated absolute error by electron count. Report property errors in the original units.
+
+[Compare pretrained models and access options](../../models/README.md#mol)
+
+| Year | Venue | Selected papers |
+| --- | --- | --- |
+| 2026 | ICLR | <a id="method-boa"></a>**BOA** · [A Function-Centric Graph Neural Network Approach for Predicting Electron Densities](https://proceedings.iclr.cc/paper_files/paper/2026/hash/718573eff1cb169316783d3e08514b5b-Abstract-Conference.html) · [Code](https://github.com/sciai-lab/boa) |
+| 2026 | ICML | <a id="method-visioned"></a>**VisionED** · [Physics-Informed Pre-training on Efficient Electron-Density Images for Organic Material Property Prediction](https://proceedings.mlr.press/v306/cheng26m.html) · [Code](https://github.com/ZhixiangCheng/VisionED) |
+| 2026 | Journal of Chemical Theory and Computation | <a id="method-adaptivenet"></a>[AdaptiveNet: Accurate Electron Density Prediction with Adaptive Global Charge Equilibration for Accelerating Large-Scale DFT Calculations](https://pubmed.ncbi.nlm.nih.gov/43125322/) |
+| 2026 | Journal of Chemical Theory and Computation | <a id="method-deephartree"></a>[DeepHartree: A Poisson-Coupled Neural Field for One-Shot Density Functional Theory](https://pubmed.ncbi.nlm.nih.gov/43006956/) |
+| 2026 | NeurIPS | <a id="method-pi-edg"></a>[PI-EDG: Physics-Informed Full-Space Electron Density Generation from Molecular Geometry](https://neurips.cc/virtual/2026/loc/sydney/poster/148293) · [Code](https://github.com/jiahangshen/PI-EDG) |
+| 2025 | IJCAI | <a id="method-edg"></a>**EDG** · [Electron Density-enhanced Molecular Geometry Learning](https://ijcai.org/proceedings/2025/872) · [Code](https://github.com/HongxinXiang/EDG) |
+| 2025 | NeurIPS | <a id="method-edbench"></a>[EDBench: Large-Scale Electron Density Data for Molecular Modeling](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d412ba5c76774f921762644e82515da3-Abstract-Datasets_and_Benchmarks_Track.html) · [Code](https://github.com/HongxinXiang/EDBench) |
 
 [Back to tasks](#tasks) · [Data notes](../../benchmarks/README.md#mol)
 
@@ -88,28 +127,36 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 [Compare pretrained models and access options](../../models/README.md#mol)
 
+**Related methods**  [Galformer](#method-galformer) · [ITMol](#method-itmol) · [VideoMol](#method-videomol) · [VisionED](#method-visioned)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | ICLR | [Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e5419147e53eba322cf12aff266a66f2-Abstract-Conference.html) |
-| 2026 | ICLR | [I2Mole: Interaction-aware Invariant Molecular Learning For Generalizable Property Prediction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/03e04426e80332d1d99f023aa493df04-Abstract-Conference.html) |
+| 2026 | ICLR | <a id="method-i2mole"></a>[I2Mole: Interaction-aware Invariant Molecular Learning For Generalizable Property Prediction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/03e04426e80332d1d99f023aa493df04-Abstract-Conference.html) |
 | 2026 | ICLR | [Take Note: Your Molecular Dataset Is Probably Aligned](https://proceedings.iclr.cc/paper_files/paper/2026/hash/783b0aae591adfccad4a325abdd00807-Abstract-Conference.html) |
+| 2026 | ICML | <a id="method-recog"></a>[ReCoG: Relational and Compact Context Graph Learning for Few-shot Molecular Property Prediction](https://proceedings.mlr.press/v306/wang26li.html) · [Code](https://github.com/Vencent-Won/ReCoG-main) |
 | 2026 | IEEE JBHI | [Bond-Aware Molecular Graph Learning With Multi-Graph Interleaved Message Passing](https://pubmed.ncbi.nlm.nih.gov/41774625/) |
+| 2026 | JCIM | [Structure Prototype Learning for Federated Molecular Property Prediction under Scaffold Heterogeneity](https://pubmed.ncbi.nlm.nih.gov/43001919/) |
+| 2026 | JCIM | [Toward Imbalanced Molecular Property Regression: A Benchmark Study and Interval-Aware Mixture of Experts](https://pubmed.ncbi.nlm.nih.gov/42734549/) |
 | 2026 | JCIM | [When Do Simple Models Win? Machine Learning Architectures for UV Absorption Prediction](https://pubmed.ncbi.nlm.nih.gov/42734517/) |
 | 2026 | Journal of the American Chemical Society | [FragNet: A Graph Neural Network for Molecular Property Prediction with Four Levels of Interpretability](https://pubmed.ncbi.nlm.nih.gov/41738545/) |
 | 2026 | Neural Networks | [Consistency-regularized graph neural networks for molecular property prediction](https://pubmed.ncbi.nlm.nih.gov/41056596/) |
+| 2025 | BMC Biology | <a id="method-maskmol"></a>[MaskMol: knowledge-guided molecular image pre-training framework for activity cliffs with pixel masking](https://pubmed.ncbi.nlm.nih.gov/40993695/) · [Code](https://github.com/ZhixiangCheng/MaskMol) |
 | 2025 | ICLR | [Curriculum-aware Training for Discriminating Molecular Property Prediction Models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/285cf10c8c6153d66b8cd6a3ab0d69ce-Abstract-Conference.html) |
 | 2025 | ICML | [MIPT: Multilevel Informed Prompt Tuning for Robust Molecular Property Prediction](https://proceedings.mlr.press/v267/chen25cu.html) |
 | 2025 | IJCAI | [MTPNet: Multi-Grained Target Perception for Unified Activity Cliff Prediction](https://ijcai.org/proceedings/2025/860) |
 | 2025 | ISMB/ECCB · Bioinformatics | [Efficient 3D kernels for molecular property prediction](https://doi.org/10.1093/bioinformatics/btaf208) |
 | 2025 | Journal of Pharmaceutical Analysis | [Fingerprint-enhanced hierarchical molecular graph neural networks for property prediction](https://pubmed.ncbi.nlm.nih.gov/40657476/) |
+| 2024 | Briefings in Bioinformatics | <a id="method-apn"></a>**APN** · [Attribute-guided prototype network for few-shot molecular property prediction](https://pubmed.ncbi.nlm.nih.gov/39133096/) · [Code](https://github.com/hou29/few-shot-MPP) |
 | 2024 | ICML | [Structure-Aware E(3)-Invariant Molecular Conformer Aggregation Networks](https://proceedings.mlr.press/v235/nguyen24g.html) |
 | 2024 | ICML | [Triplet Interaction Improves Graph Transformers: Accurate Molecular Graph Learning with Triplet Graph Transformers](https://proceedings.mlr.press/v235/hussain24a.html) |
+| 2024 | IEEE JBHI | <a id="method-ismol"></a>**ISMol** · [Dual-View Learning Based on Images and Sequences for Molecular Property Prediction](https://pubmed.ncbi.nlm.nih.gov/38153823/) · [Code](https://github.com/Mrzhang1999/ISMol) |
 | 2024 | Journal of Cheminformatics | [MolPROP: Molecular Property prediction with multimodal language and graph fusion](https://pubmed.ncbi.nlm.nih.gov/38778388/) |
 | 2024 | NeurIPS | [Instructor-inspired Machine Learning for Robust Molecular Property Prediction](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d2c50c5b2e3fcb33e8554d44b84eb52f-Abstract-Conference.html) |
 | 2024 | NeurIPS | [Pin-Tuning: Parameter-Efficient In-Context Tuning for Few-Shot Molecular Property Prediction](https://proceedings.neurips.cc/paper_files/paper/2024/hash/82a9fb94035dad3ec007de4ad13c6748-Abstract-Conference.html) |
 | 2023 | Nature Communications | [A systematic study of key elements underlying molecular property prediction](https://pubmed.ncbi.nlm.nih.gov/37833262/) |
 | 2023 | Neural Networks | [Few-shot Molecular Property Prediction via Hierarchically Structured Learning on Relation Graphs](https://pubmed.ncbi.nlm.nih.gov/37037059/) |
-| 2022 | Nature Machine Intelligence | **ImageMol** · [Accurate prediction of molecular properties and drug targets using a self-supervised image representation learning framework](https://www.nature.com/articles/s42256-022-00557-6) · [Code](https://github.com/HongxinXiang/ImageMol) |
+| 2022 | Nature Machine Intelligence | <a id="method-imagemol"></a>**ImageMol** · [Accurate prediction of molecular properties and drug targets using a self-supervised image representation learning framework](https://www.nature.com/articles/s42256-022-00557-6) · [Code](https://github.com/HongxinXiang/ImageMol) |
 | 2022 | Nature Machine Intelligence | **MolCLR** · [Molecular contrastive learning of representations via graph neural networks](https://www.nature.com/articles/s42256-022-00447-x) · [Code](https://github.com/yuyangw/MolCLR) |
 | 2020 | Drug Discovery Today. Technologies | [A compact review of molecular property prediction with graph neural networks](https://pubmed.ncbi.nlm.nih.gov/34895648/) |
 | 2020 | NeurIPS Workshop | [ChemBERTa: Large-Scale Self-Supervised Pretraining for Molecular Property Prediction](https://arxiv.org/abs/2010.09885) · [Code](https://github.com/seyonechithrananda/bert-loves-chemistry) |
@@ -121,7 +168,7 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Conformation generation
 
-**Data**  [GEOM](https://github.com/learningmatter-mit/geom) · [QMugs](https://www.nature.com/articles/s41597-022-01390-7)
+**Data**  [GEOM](https://github.com/learningmatter-mit/geom) · [QMugs](https://www.nature.com/articles/s41597-022-01390-7) · [ChEMBL3D](https://doi.org/10.1184/R1/31428449)
 
 **Methods**  Distance geometry, torsional diffusion or equivariant flow.
 
@@ -131,6 +178,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | --- | --- | --- |
 | 2026 | ICLR | [FACET: A Fragment-Aware Conformer Ensemble Transformer](https://proceedings.iclr.cc/paper_files/paper/2026/hash/74a43cca51015f8fbf91f0154f13bfa1-Abstract-Conference.html) |
 | 2026 | JCIM | [Time-Aware Bidirectional Interactive Field Diffusion for Molecular Conformation Generation](https://pubmed.ncbi.nlm.nih.gov/43188797/) |
+| 2026 | Nature Computational Science | <a id="method-loqi"></a>**LoQI** · [Scalable low-energy molecular conformer generation with quantum mechanical accuracy](https://pubmed.ncbi.nlm.nih.gov/43193621/) · [Code](https://github.com/isayevlab/LoQI) |
+| 2026 | The Journal of Physical Chemistry Letters | [Chemistry-Enhanced Diffusion-Based Framework for Small-to-Large Molecular Conformation Generation](https://pubmed.ncbi.nlm.nih.gov/42050963/) |
 | 2025 | ICML | [Efficient Molecular Conformer Generation with SO(3)-Averaged Flow Matching and Reflow](https://proceedings.mlr.press/v267/cao25b.html) |
 | 2025 | NeurIPS | [Sampling 3D Molecular Conformers with Diffusion Transformers](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f6fbaf131fa71b036d7b8c49379f3af4-Abstract-Conference.html) |
 | 2024 | Briefings in Bioinformatics | [GADIFF: a transferable graph attention diffusion model for generating molecular conformations](https://pubmed.ncbi.nlm.nih.gov/39737569/) |
@@ -161,6 +210,10 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | ICML | [Scaling the Prior: Size-Consistent Geometric Diffusion for 3D Molecular Generation](https://proceedings.mlr.press/v306/gao26v.html) · [Code](https://github.com/wenhangao21/ICML26-StP) |
+| 2026 | ICML | <a id="method-vecmol"></a>[VecMol: Vector-Field Representations for 3D Molecule Generation](https://proceedings.mlr.press/v306/hua26a.html) · [Code](https://github.com/MuLabPKU/VecMol) |
+| 2026 | JCIM | [Breaking Equivariance in Autoregressive 3D Molecule Generation](https://pubmed.ncbi.nlm.nih.gov/43165245/) |
+| 2026 | Neural Networks | <a id="method-molsnap"></a>[MolSnap: Snap-fast molecular generation with latent variational mean flow](https://pubmed.ncbi.nlm.nih.gov/43103062/) · [Code](https://github.com/Atik-Ahamed/MolSnap) |
 | 2025 | AISTATS | [MING: A Functional Approach to Learning Molecular Generative Models](https://proceedings.mlr.press/v258/nguyen25c.html) |
 | 2025 | AISTATS | [SemlaFlow – Efficient 3D Molecular Generation with Latent Attention and Equivariant Flow Matching](https://proceedings.mlr.press/v258/irwin25a.html) |
 | 2025 | Briefings in Bioinformatics | [MolEM: a unified generative framework for molecular graphs and sequential orders](https://pubmed.ncbi.nlm.nih.gov/40163755/) |
@@ -171,6 +224,7 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | 2025 | NeurIPS | [DMol: A Highly Efficient and Chemical Motif-Preserving Molecule Generation Platform](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e70caa88a65dd6cbc227f66e58211f18-Abstract-Conference.html) |
 | 2025 | NeurIPS | [Manipulating 3D Molecules in a Fixed-Dimensional E(3)-Equivariant Latent Space](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d4c9ec18537298f5b0ef9413cc92f728-Abstract-Conference.html) |
 | 2025 | PLOS ONE | [MG-DIFF: A novel molecular graph diffusion model for molecular generation and optimization](https://pubmed.ncbi.nlm.nih.gov/41100545/) |
+| 2024 | Journal of Cheminformatics | <a id="method-genippi"></a>**GENiPPI** · [Interface-aware molecular generative framework for protein–protein interaction modulators](https://pubmed.ncbi.nlm.nih.gov/39707457/) · [Code](https://github.com/AspirinCode/GENiPPI) |
 | 2024 | NeurIPS | [Equivariant Neural Diffusion for Molecule Generation](https://proceedings.neurips.cc/paper_files/paper/2024/hash/587b3f360588143a751c37fcb3b5db7f-Abstract-Conference.html) |
 | 2024 | NeurIPS | [Graph Diffusion Transformers for Multi-Conditional Molecular Generation](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0f6931a9e339a012a9909306d7c758b4-Abstract-Conference.html) |
 | 2023 | IEEE Transactions on Neural Networks and Learning Systems | [Graph Polish: A Novel Graph Generation Paradigm for Molecular Optimization](https://pubmed.ncbi.nlm.nih.gov/34520363/) |
@@ -193,6 +247,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | --- | --- | --- |
 | 2026 | JCIM | [Bridging the Markush Gap in Optical Chemical Structure Recognition via a CLIP-Derived Visual Backbone and Synthetic Data Generation](https://pubmed.ncbi.nlm.nih.gov/42929585/) |
 | 2026 | Journal of Cheminformatics | [COMO: closed-loop optical molecule recognition with minimum risk training](https://pubmed.ncbi.nlm.nih.gov/43216936/) |
+| 2026 | Journal of Cheminformatics | <a id="method-i2m"></a>[I2M: a box-based detection framework for molecular structure recognition from images](https://pubmed.ncbi.nlm.nih.gov/43086966/) |
+| 2026 | Journal of Cheminformatics | <a id="method-markits"></a>[MarkitS: an image-to-SMILES parsing workflow for Markush structures](https://pubmed.ncbi.nlm.nih.gov/43114510/) |
 | 2024 | JCIM | [Image2InChI: Automated Molecular Optical Image Recognition](https://pubmed.ncbi.nlm.nih.gov/38359459/) |
 | 2023 | Computers in Biology and Medicine | [OCMR: A comprehensive framework for optical chemical molecular recognition](https://pubmed.ncbi.nlm.nih.gov/37393787/) |
 | 2020 | JCIM | [ChemGrapher: Optical Graph Recognition of Chemical Compounds by Deep Learning](https://pubmed.ncbi.nlm.nih.gov/32924466/) |
@@ -213,7 +269,12 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Chemistry – A European Journal | [Integrating Mechanistic Knowledge into Machine Learning Enables Improved Reaction Prediction in Low-Data Regimes](https://pubmed.ncbi.nlm.nih.gov/42775655/) |
+| 2026 | ICML | [When Single Answer Is Not Enough: Rethinking Single-Step Retrosynthesis Benchmarks for LLMs](https://proceedings.mlr.press/v306/zagribelnyy26a.html) · [Code](https://github.com/insilicomedicine/ChemCensor) |
+| 2026 | IJCAI | <a id="method-agentretro"></a>[AgentRetro: Agent-Enhanced Molecular Spectral Domain Generalization Framework for Retrosynthesis Prediction Under Mixed OOD Shifts](https://ijcai.org/proceedings/2026/39) · [Code](https://github.com/jiahangshen/IJCAI26-AgentRetro) |
+| 2026 | Journal of Bioinformatics and Computational Biology | <a id="method-deepcrpy"></a>[DeepCRPY: A transformer-based model for accurate prediction of chemical reactions and yields](https://pubmed.ncbi.nlm.nih.gov/43154601/) |
 | 2026 | Nature | [Chemist-aligned retrosynthesis by ensembling diverse inductive bias models](https://pubmed.ncbi.nlm.nih.gov/42767646/) |
+| 2025 | IJCAI | <a id="method-chemdual"></a>**ChemDual** · [Enhancing Chemical Reaction and Retrosynthesis Prediction with Large Language Model and Dual-task Learning](https://ijcai.org/proceedings/2025/840) · [Code](https://github.com/JacklinGroup/ChemDual) |
 | 2025 | JACS Au | [HiCLR: Knowledge-Induced Hierarchical Contrastive Learning with Retrosynthesis Prediction Yields a Reaction Foundation Model](https://pubmed.ncbi.nlm.nih.gov/40747039/) |
 | 2025 | Journal of Cheminformatics | [ReactionT5: a pre-trained transformer model for accurate chemical reaction prediction with limited data](https://pubmed.ncbi.nlm.nih.gov/40830907/) |
 | 2024 | IEEE/ACM TCBB | [CTsynther: Contrastive Transformer Model for End-to-End Retrosynthesis Prediction](https://pubmed.ncbi.nlm.nih.gov/39240741/) |
@@ -225,6 +286,6 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | 2020 | JCIM | [Bayesian Algorithm for Retrosynthesis](https://pubmed.ncbi.nlm.nih.gov/32975943/) |
 | 2020 | JCIM | [Predicting Retrosynthetic Reactions Using Self-Corrected Transformer Neural Networks](https://pubmed.ncbi.nlm.nih.gov/31825611/) |
 | 2019 | ACS Central Science | [Molecular Transformer: A Model for Uncertainty-Calibrated Chemical Reaction Prediction](https://pubmed.ncbi.nlm.nih.gov/31572784/) |
-| 2017 | Chemistry | [Neural-Symbolic Machine Learning for Retrosynthesis and Reaction Prediction](https://pubmed.ncbi.nlm.nih.gov/28134452/) |
+| 2017 | Chemistry – A European Journal | [Neural-Symbolic Machine Learning for Retrosynthesis and Reaction Prediction](https://pubmed.ncbi.nlm.nih.gov/28134452/) |
 
 [Back to tasks](#tasks) · [Data notes](../../benchmarks/README.md#mol)

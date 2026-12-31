@@ -19,6 +19,9 @@ Machine learning	PyTorch tutorials	https://pytorch.org/tutorials/	Start with dat
 Machine learning	Diffusion models at CVPR 2022	https://cvpr2022-tutorial-diffusion-models.github.io/	Study diffusion objectives and sampling.
 Molecules and drugs	RDKit	https://www.rdkit.org/docs/GettingStartedInPython.html	Inspect parsing failures and compute fingerprints.
 Molecules and drugs	DeepChem	https://deepchem.io/tutorials/	Load benchmarks and inspect dataset splits.
+Molecules and drugs	BenchMol	https://github.com/HongxinXiang/BenchMol	Compare molecular features on the same MoleculeNet split using the precomputed Bench3M or Bench4M features.
+Molecules and drugs	FlexMol	https://github.com/Steven51516/FlexMol	Swap a drug or target encoder while keeping the interaction layer and evaluation split fixed.
+Molecules and drugs	ModuLM	https://github.com/LLzhuoc/ModuLM	Compare graph and 3D encoders for molecular pairs with a fixed language model.
 Molecules and drugs	Chemprop	https://chemprop.readthedocs.io/	Fit a message-passing predictor on molecules.
 Molecules and drugs	Therapeutics Data Commons	https://tdcommons.ai/	Read task definitions and compare benchmark settings.
 Molecules and drugs	Open Babel	https://openbabel.org/docs/	Check how conversion affects stereochemistry.
@@ -36,6 +39,9 @@ Structure and sequence	BEDTools	https://bedtools.readthedocs.io/	Audit interval 
 Structure and sequence	pysam	https://pysam.readthedocs.io/	Read indexed alignment and variant files.
 Structure and sequence	Bioconductor	https://bioconductor.org/learn/	Understand genomic ranges and expression containers.
 Structure and sequence	IGV	https://igv.org/	Visually check loci and signal tracks.
+Structure and sequence	Genome-Factory	https://github.com/WeiminWu2000/Genome_Factory	Compare genomic encoders on a shared task and record each tokenizer and context limit.
+Structure and sequence	GFMBench-API	https://github.com/NVIDIA/GFMBench-api	Use a common interface for genomic benchmarks and inspect the split and metric for each task.
+Structure and sequence	RNAcomp2D	https://github.com/sinc-lab/RNAcomp2D	Compare secondary structure predictions for the same RNA and inspect where the predicted base pairs disagree.
 Cells and tissues	Single-cell best practices	https://www.sc-best-practices.org/	Read the data quality and integration chapters.
 Cells and tissues	Orchestrating Single-Cell Analysis	https://bioconductor.org/books/release/OSCA/	Follow a complete analysis in R.
 Cells and tissues	Scanpy	https://scanpy.readthedocs.io/	Inspect raw counts, normalized values and neighbors.
@@ -54,6 +60,8 @@ Imaging and spectra	OpenMS	https://openms.de/	Explore chromatography and mass sp
 Imaging and spectra	matchms	https://matchms.readthedocs.io/	Normalize and compare fragmentation spectra.
 Imaging and spectra	Pyteomics	https://pyteomics.readthedocs.io/	Read proteomics formats with explicit units.
 Imaging and spectra	ProteoWizard	https://proteowizard.sourceforge.io/	Convert instrument files and keep acquisition metadata.
+Imaging and spectra	Mastodon	https://mastodon.readthedocs.io/en/latest/docs/partA/getting_started.html	Open a time-lapse image series in Fiji and review cell tracks at divisions.
+Imaging and spectra	ms-pred	https://github.com/coleygroup/ms-pred	Compare ICEBERG and GLACIER on matched spectra. Check which training library the released weights use.
 Networks and literature	NetworkX	https://networkx.org/	Test graph baselines on a small subgraph.
 Networks and literature	Cytoscape	https://cytoscape.org/	Inspect networks and overlay evidence types.
 Networks and literature	GSEApy	https://gseapy.readthedocs.io/	Run enrichment with a declared gene universe.
@@ -61,6 +69,7 @@ Networks and literature	Europe PMC	https://europepmc.org/	Look up publications, 
 Networks and literature	PubTator 3.0	https://www.ncbi.nlm.nih.gov/research/pubtator3/	Review normalized entities in biomedical text.
 Networks and literature	scispaCy	https://allenai.github.io/scispacy/	Test biomedical named-entity recognition.
 Networks and literature	Sentence Transformers	https://sbert.net/	Implement a dense retrieval baseline.
+Networks and literature	BioACE	https://github.com/deepaknlp/BioACE	Evaluate whether cited articles support individual claims in a biomedical answer.
 Reproducibility	Snakemake	https://snakemake.readthedocs.io/	Declare analysis inputs, outputs and dependencies.
 Reproducibility	Nextflow	https://www.nextflow.io/docs/latest/	Define portable processes and capture versions.
 Reproducibility	FAIR principles	https://www.go-fair.org/fair-principles/	Review how others can identify and reuse data.

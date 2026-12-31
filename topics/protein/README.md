@@ -16,7 +16,7 @@ Repeat the comparison at lower sequence identity and report function, fold and m
 
 <a id="tasks"></a>
 
-## 6 tasks · 13 data resources · 88 papers
+## 6 tasks · 15 data resources · 114 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -43,11 +43,19 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 [Compare pretrained models and access options](../../models/README.md#protein)
 
+**Related methods**  [TEDBench](#method-tedbench)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-tedlm"></a>[TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://pubmed.ncbi.nlm.nih.gov/43204444/) · [Code](https://github.com/psipred/tedlm) |
 | 2026 | Biotechnology Advances | [Interpreting embeddings from genome and protein language models](https://pubmed.ncbi.nlm.nih.gov/42252067/) |
+| 2026 | ICLR | <a id="method-flexribbon"></a>[FlexRibbon: Joint Sequence and Structure Pretraining for Protein Modeling](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6b628a3d7cb8055eb6fd2dd48c586347-Abstract-Conference.html) · [Code](https://github.com/bjzgcai/FlexRibbon) |
 | 2026 | ICLR | [Reverse Distillation: Consistently Scaling Protein Language Model Representations](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a6856f0d57f95e78911d7eb6580d174a-Abstract-Conference.html) |
+| 2026 | ICML | [Protein Circuit Tracing via Cross-layer Transcoders](https://proceedings.mlr.press/v306/tsui26a.html) · [Code](https://github.com/amirgroup-codes/ProtoMech) |
 | 2026 | Journal of Proteome Research | [Protein Language Models: Applications and Perspectives](https://pubmed.ncbi.nlm.nih.gov/41452662/) |
+| 2026 | Nature Methods | <a id="method-proteinmoe"></a>**ProteinMoE** · [Mixture of experts enables efficient, effective and interpretable protein representation](https://pubmed.ncbi.nlm.nih.gov/43193632/) |
+| 2026 | Nature Methods | [Quantifying uncertainty in protein representations across models and tasks](https://pubmed.ncbi.nlm.nih.gov/41922570/) |
+| 2026 | NeurIPS | <a id="method-lemon-zest"></a>[LEMON-ZEST: Evolution-Informed Tokenization for Efficient Protein Language Modeling](https://arxiv.org/abs/2609.37675) |
 | 2025 | Bioinformatics | [Endowing protein language models with structural knowledge](https://pubmed.ncbi.nlm.nih.gov/41159381/) |
 | 2025 | ICML | [Elucidating the Design Space of Multimodal Protein Language Models](https://proceedings.mlr.press/v267/hsieh25a.html) |
 | 2025 | ICML | [Retrieval-Augmented Language Model for Knowledge-aware Protein Encoding](https://proceedings.mlr.press/v267/zhang25cz.html) |
@@ -79,14 +87,26 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Structure prediction
 
-**Data**  [RCSB PDB](https://www.rcsb.org/) · [AlphaFold DB](https://alphafold.ebi.ac.uk/) · [CATH](https://www.cathdb.info/) · [SCOPe](https://scop.berkeley.edu/)
+**Data**  [RCSB PDB](https://www.rcsb.org/) · [AlphaFold DB](https://alphafold.ebi.ac.uk/) · [CATH](https://www.cathdb.info/) · [SCOPe](https://scop.berkeley.edu/) · [TEDBench](https://github.com/BorgwardtLab/TEDBench)
 
 **Methods**  Template baseline, end-to-end folding or fold classifier.
 
 **Evaluation**  Use a release cutoff for structures and templates. Score coordinates with lDDT or TM-score and folds with split-specific accuracy.
 
+[Compare pretrained models and access options](../../models/README.md#protein)
+
+**Related methods**  [IDPFold2](#method-idpfold2) · [ProMiSE](#method-promise)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | arXiv | <a id="method-simplefold2"></a>[SimpleFold2: Efficient Biomolecular Co-folding with Transformers](https://arxiv.org/abs/2612.08478) · [Code](https://github.com/apple-aiml-research/ml-simplefold) |
+| 2026 | ICLR | <a id="method-simplefold"></a>[SimpleFold: Folding Proteins is Simpler than You Think](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3663ae53ec078860bb0b9c6606e092a0-Abstract-Conference.html) · [Code](https://github.com/apple-aiml-research/ml-simplefold/tree/simplefold1) |
+| 2026 | ICML | <a id="method-tedbench"></a>**TEDBench** · [Protein Fold Classification at Scale: Benchmarking and Pretraining](https://proceedings.mlr.press/v306/chen26db.html) · [Code](https://github.com/BorgwardtLab/TEDBench) |
+| 2026 | Nature Methods | [A fully automated benchmarking suite to compare macromolecular complexes](https://pubmed.ncbi.nlm.nih.gov/41429982/) |
+| 2026 | Nature Methods | <a id="method-boltz-1"></a>[Boltz-1: democratizing biomolecular interaction modeling](https://www.nature.com/articles/s41592-026-03389-z) · [Code](https://github.com/jwohlwend/boltz) |
+| 2026 | Protein Science | <a id="method-cerebra"></a>[Cerebra: A computationally efficient framework for accurate protein structure prediction](https://pubmed.ncbi.nlm.nih.gov/43032921/) · [Code](https://github.com/Gonglab-THU/Cerebra) |
+| 2026 | Protein Science | [ConforFold recovers alternative protein conformations beyond MSA subsampling](https://pubmed.ncbi.nlm.nih.gov/41954434/) · [Code](https://github.com/strauchlab/ConforFold) |
+| 2026 | Proteins | [AlphaFold3 at CASP16](https://pubmed.ncbi.nlm.nih.gov/40851426/) |
 | 2025 | NeurIPS | [PSBench: a large-scale benchmark for estimating the accuracy of protein complex structural models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c846260c298d8f1f3d50c101627d932-Abstract-Datasets_and_Benchmarks_Track.html) |
 | 2025 | RECOMB | [Active Learning for Protein Structure Prediction](https://doi.org/10.1007/978-3-031-90252-9_2) |
 | 2024 | Nature | [Accurate structure prediction of biomolecular interactions with AlphaFold 3](https://pubmed.ncbi.nlm.nih.gov/38718835/) · [Code](https://github.com/google-deepmind/alphafold3) |
@@ -111,10 +131,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Separate homologs or use a time cutoff. Report protein-centric Fmax and AUPR per GO branch with a frozen ontology.
 
+**Related methods**  [TEDlm](#method-tedlm)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Cell Systems | [Context-informed subgraph foundation models enable interpretable protein-function prediction](https://pubmed.ncbi.nlm.nih.gov/41861813/) |
+| 2026 | Genomics, Proteomics &amp; Bioinformatics | <a id="method-starfunc"></a>[StarFunc: Fusing Template-based and Deep Learning Approaches for Accurate Protein Function Prediction](https://pubmed.ncbi.nlm.nih.gov/41942113/) |
 | 2026 | ICLR | [VenusX: Unlocking Fine-Grained Functional Understanding of Proteins](https://proceedings.iclr.cc/paper_files/paper/2026/hash/49c1879ae366644ce2c17fb39ddea982-Abstract-Conference.html) |
+| 2026 | IEEE JBHI | <a id="method-dpgok"></a>[DPGOK: A Deep Learning-Based Method for Protein Function Prediction by Fusing GO Knowledge With Protein Features](https://pubmed.ncbi.nlm.nih.gov/41129441/) |
+| 2026 | PSB | [LLM Agent Based Protein Function Prediction](https://pubmed.ncbi.nlm.nih.gov/41758164/) · [Code](https://github.com/bio-ontology-research-group/go-agent) |
 | 2025 | IEEE TCBB | [TRGOA: Topological-Aware Residue-Gene Ontology Attention Network for Protein Function Prediction](https://pubmed.ncbi.nlm.nih.gov/40811386/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [GOAnnotator: accurate protein function annotation using automatically retrieved literature](https://doi.org/10.1093/bioinformatics/btaf199) |
 | 2025 | Methods in Molecular Biology | [Integrating Gene Ontology Relationships for Protein Function Prediction Using PFresGO](https://pubmed.ncbi.nlm.nih.gov/40728613/) · [Code](https://github.com/BioColLab/PFresGO) |
@@ -148,7 +173,10 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Bioinformatics | [Evolutionary profiles for protein fitness prediction](https://pubmed.ncbi.nlm.nih.gov/42475522/) |
+| 2026 | ICML | <a id="method-flip2"></a>[FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications](https://proceedings.mlr.press/v306/didi26a.html) |
 | 2026 | Interdisciplinary Sciences, Computational Life Sciences | [EMMVEP: An Ensemble Method for Protein Missense Variant Effect Prediction Based on Multi-Source Feature Fusion](https://pubmed.ncbi.nlm.nih.gov/41758278/) |
+| 2026 | Molecular Systems Biology | <a id="method-esmrank"></a>[ESMRank: learning-to-rank prediction of missense variant effects from deep mutational scanning data](https://pubmed.ncbi.nlm.nih.gov/42966765/) · [Code](https://github.com/gambalab/ESMRank) |
+| 2026 | Nature Computational Science | [Understanding language model scaling for protein fitness prediction](https://pubmed.ncbi.nlm.nih.gov/42443524/) |
 | 2025 | Human Genetics | [Structure-informed protein language models are robust predictors for variant effects](https://pubmed.ncbi.nlm.nih.gov/39117802/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [CATH-ddG: towards robust mutation effect prediction on protein–protein interactions out of CATH homologous superfamily](https://doi.org/10.1093/bioinformatics/btaf228) |
 | 2025 | KDD | [Energy-Based Models for Predicting Mutational Effects on Proteins](https://doi.org/10.1145/3711896.3736931) |
@@ -174,6 +202,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Cell | [Expanding the scope of protein language modeling to protein-protein interactions with MSA Pairformer](https://pubmed.ncbi.nlm.nih.gov/42480528/) |
+| 2026 | ICML | <a id="method-l3-ppi"></a>**L3-PPI** · [Learning the Interaction Prior for Protein-Protein Interaction Prediction: A Model-Agnostic Approach](https://proceedings.mlr.press/v306/gao26ap.html) |
+| 2026 | PLOS Computational Biology | <a id="method-handshake"></a>[Handshake: Partner-specific protein-protein binding site prediction at scale using ProstT5 and cross-chain attention](https://pubmed.ncbi.nlm.nih.gov/43024684/) |
 | 2024 | IEEE JBHI | [CollaPPI: A Collaborative Learning Framework for Predicting Protein-Protein Interactions](https://pubmed.ncbi.nlm.nih.gov/38466584/) |
 | 2023 | IEEE Transactions on Nanobioscience | [DensePPI: A Novel Image-Based Deep Learning Method for Prediction of Protein-Protein Interactions](https://pubmed.ncbi.nlm.nih.gov/37028059/) · [Code](https://github.com/Aanzil/DensePPI) |
 | 2023 | IEEE/ACM TCBB | [DeepSG2PPI: A Protein-Protein Interaction Prediction Method Based on Deep Learning](https://pubmed.ncbi.nlm.nih.gov/37079417/) |
@@ -186,7 +216,7 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Conformational dynamics
 
-**Data**  [ATLAS](https://www.dsimb.inserm.fr/ATLAS/) · [PED](https://proteinensemble.org/)
+**Data**  [ATLAS](https://www.dsimb.inserm.fr/ATLAS/) · [PED](https://proteinensemble.org/) · [ProMiSE](https://github.com/seoklab/promise-bench)
 
 **Methods**  Normal modes, trajectory models or ensemble predictors.
 
@@ -197,6 +227,10 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | 2026 | Bioinformatics | [Learning protein representations with conformational dynamics](https://pubmed.ncbi.nlm.nih.gov/42085496/) · [Code](https://github.com/kalifadan/DynamicsPLM) |
 | 2026 | Current Opinion in Structural Biology | [From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics](https://pubmed.ncbi.nlm.nih.gov/43044348/) |
 | 2026 | Current Opinion in Structural Biology | [The landscape of machine learning approaches for modeling protein conformational ensembles](https://pubmed.ncbi.nlm.nih.gov/41924827/) |
+| 2026 | ICML | <a id="method-biodynaspec"></a>[BioDynaSpec: Harmonic-Guided Spatio-Spectral Autoregressive Diffusion for Protein Dynamics Generation](https://proceedings.mlr.press/v306/lin26x.html) · [Code](https://github.com/Linmj-Judy/BioDynaSpec) |
+| 2026 | ICML | <a id="method-promise"></a>[ProMiSE: Protein Multi-State Evaluation Benchmark in Biological Contexts](https://proceedings.mlr.press/v306/ku26a.html) · [Code](https://github.com/seoklab/promise-bench) |
+| 2026 | Nature | <a id="method-idpfold2"></a>**IDPFold2** · [Conformational ensemble prediction for multidomain proteins and complexes](https://pubmed.ncbi.nlm.nih.gov/43199585/) · [Code](https://github.com/Junjie-Zhu/IDPFold2) |
+| 2026 | Nature Communications | <a id="method-esmdynamic"></a>[ESMDynamic: Fast and accurate prediction of protein dynamic contact maps from single sequences](https://pubmed.ncbi.nlm.nih.gov/42711316/) · [Code](https://github.com/ShuklaGroup/esmdynamic) |
 | 2026 | Science Advances | [Fast sampling of protein conformational dynamics](https://pubmed.ncbi.nlm.nih.gov/41894491/) |
 | 2025 | Current Opinion in Structural Biology | [Generation of protein dynamics by machine learning](https://pubmed.ncbi.nlm.nih.gov/40633127/) |
 | 2025 | ICML | [Boosting Protein Graph Representations through Static-Dynamic Fusion](https://proceedings.mlr.press/v267/guo25b.html) |

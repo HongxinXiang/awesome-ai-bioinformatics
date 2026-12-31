@@ -4,6 +4,7 @@ import csv
 from pathlib import Path
 import re
 from types import SimpleNamespace
+from unicodedata import normalize
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,6 +14,7 @@ SCHEMA = {
     "routes": "domain input prediction holdout",
     "tasks": "id domain task input_output methods evaluation",
     "papers": "task year venue title url code",
+    "methods": "name paper related_task",
     "datasets": "task name type url notes",
     "models": "name architecture parameters training paper access weights",
     "resources": "group name url use",
@@ -27,6 +29,13 @@ def require(ok, message):
 
 def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def method_id(name):
+    """Stable anchor independent of a paper's title or year."""
+    key = slug(normalize("NFKC", name))
+    require(key, f"Empty method anchor: {name}")
+    return "method-" + key
 
 
 def web_url(url):
@@ -76,6 +85,7 @@ def load(root=ROOT):
     db.dom = keyed(db.topics, "id", "domain")
     db.task = keyed(db.tasks, "id", "task")
     db.ref = keyed(db.papers, "url", "paper URL")
+    db.method_by_paper = keyed(db.methods, "paper", "method paper")
     db.route = keyed(db.routes, "domain", "landscape row")
     db.venue = keyed(db.venues, "name", "venue")
     require(set(db.route) == set(db.dom), "Routes and topics must agree")
@@ -89,6 +99,17 @@ def load(root=ROOT):
         require(r.group in {"Conference", "Preprint"}, f"Unknown venue type: {r.group}")
     for r in db.papers + db.datasets:
         require(r.task in db.task, f"Unknown task: {r.task}")
+    anchors = set()
+    for m in db.methods:
+        require(m.paper in db.ref, f"Unlinked method: {m.name}")
+        key = method_id(m.name)
+        require(key not in anchors, f"Duplicate method anchor: {key}")
+        anchors.add(key)
+        if m.related_task != DASH:
+            require(m.related_task in db.task, f"Unknown related task: {m.related_task}")
+            require(m.related_task != db.ref[m.paper].task, f"Repeated task for {m.name}")
+    db.related = grouped((m for m in db.methods if m.related_task != DASH),
+                         lambda m: m.related_task)
     for r in db.datasets:
         require(r.type in {"Dataset", "Portal", "Benchmark"}, f"Unknown data type: {r.type}")
     for m in db.models:

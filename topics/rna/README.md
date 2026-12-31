@@ -16,7 +16,7 @@ Use family holdouts for folding and gene holdouts for splicing. Report what happ
 
 <a id="tasks"></a>
 
-## 5 tasks · 11 data resources · 53 papers
+## 5 tasks · 11 data resources · 68 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -40,8 +40,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 [Compare pretrained models and access options](../../models/README.md#rna)
 
+**Related methods**  [LUNA-FM](#method-luna-fm)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Briefings in Bioinformatics | [Zero-shot benchmarking of RNA language models in structural, functional, and evolutionary learning](https://pubmed.ncbi.nlm.nih.gov/41789565/) |
+| 2026 | ICML | <a id="method-ribosphere"></a>[RiboSphere: Learning Unified and Efficient Representations of RNA Structures](https://proceedings.mlr.press/v306/zhang26h.html) · [Code](https://github.com/Zhangz312/RiboSphere) |
+| 2026 | ICML | [Understanding Transfer Learning of RNA Foundation Models on Downstream Tasks](https://proceedings.mlr.press/v306/li26if.html) |
+| 2026 | Nature | <a id="method-structrfm"></a>**structRFM** · [An open structure-guided RNA foundation model for generalizable prediction](https://pubmed.ncbi.nlm.nih.gov/42983082/) · [Code](https://github.com/heqin-zhu/structRFM) |
+| 2026 | Nature Methods | <a id="method-orthrus"></a>[Orthrus: toward evolutionary and functional RNA foundation models](https://pubmed.ncbi.nlm.nih.gov/41998407/) · [Code](https://github.com/bowang-lab/Orthrus) |
 | 2026 | RNA Biology | [AI foundation models for RNA biology](https://pubmed.ncbi.nlm.nih.gov/41873866/) |
 | 2025 | Briefings in Bioinformatics | [Comprehensive benchmarking of large language models for RNA secondary structure prediction](https://pubmed.ncbi.nlm.nih.gov/40205851/) |
 | 2025 | Cell Systems | [ProtRNA: A protein-derived RNA language model by cross-modality transfer learning](https://pubmed.ncbi.nlm.nih.gov/40848715/) |
@@ -66,10 +73,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Split by family. Report base-pair precision, recall and F1, including tolerance and pseudoknot policy.
 
+**Related methods**  [structRFM](#method-structrfm)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-rnacomp2d"></a>[RNAcomp2D: a web tool to execute multiple methods and visually compare predictions of RNA secondary structure](https://pubmed.ncbi.nlm.nih.gov/43062134/) · [Code](https://github.com/sinc-lab/RNAcomp2D) |
 | 2026 | ICLR | [NC-Bench and NCfold: A Benchmark and Closed-Loop Framework for RNA Non-Canonical Base-Pair Prediction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/dbdc7a9779ce0278c6e43b62c7e97759-Abstract-Conference.html) |
+| 2026 | IEEE TCBB | <a id="method-rpcfold"></a>[Rpcfold: Residual Parallel Convolutional Neural Network to Decipher RNA Folding From RNA Sequence](https://pubmed.ncbi.nlm.nih.gov/43117878/) · [Code](https://github.com/sharma-nandita/rpcFold) |
 | 2026 | Nucleic Acids Research | [Limits of deep-learning-based RNA prediction methods](https://pubmed.ncbi.nlm.nih.gov/42635124/) |
+| 2026 | Nucleic Acids Research | <a id="method-ufold-x"></a>[UFold-X: an enhanced Dual &amp; Dynamic U-Mamba model for long-range RNA secondary structure prediction](https://pubmed.ncbi.nlm.nih.gov/42728800/) · [Code](https://github.com/AI4Bread/UFold-X) |
 | 2026 | RNA | [Improving RNA secondary structure prediction through expanded training data](https://pubmed.ncbi.nlm.nih.gov/42680564/) |
 | 2025 | Bioinformatics | [TVAE-RNA: ensemble-based RNA secondary structure prediction via transformer variational autoencoders](https://pubmed.ncbi.nlm.nih.gov/40981507/) |
 | 2025 | ICLR | [DEPfold: RNA Secondary Structure Prediction as Dependency Parsing](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1ad84bf5a6711cb9541c8976617cc00f-Abstract-Conference.html) |
@@ -97,6 +109,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | eLife | [Generative modeling for RNA splicing prediction and design](https://pubmed.ncbi.nlm.nih.gov/42213808/) |
+| 2026 | Nature Computational Science | <a id="method-helix"></a>[HELIX: a scalable model for predicting context-dependent regulation of RNA splicing and isoform usage](https://pubmed.ncbi.nlm.nih.gov/42156927/) · [Code](https://github.com/gyjames/HELIX) |
 | 2026 | Nucleic Acids Research | [SpliceSelectNet: a hierarchical Transformer-based deep learning model for splice site prediction](https://pubmed.ncbi.nlm.nih.gov/42328788/) |
 | 2026 | Plant Communications | [UniSplicer: A deep-learning framework for accurate splice-site prediction and splice-altering mutation detection across diverse taxa](https://pubmed.ncbi.nlm.nih.gov/41476368/) |
 | 2024 | Briefings in Bioinformatics | **SpliceBERT** · [Self-supervised learning on millions of primary RNA sequences from 72 vertebrates improves sequence-based RNA splicing prediction](https://pubmed.ncbi.nlm.nih.gov/38605640/) · [Code](https://github.com/biomed-AI/SpliceBERT) |
@@ -119,7 +133,9 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-rpcontact"></a>[RPcontact: improving RNA-protein contact prediction using language models](https://pubmed.ncbi.nlm.nih.gov/43168461/) · [Code](https://github.com/JulseJiang/RPcontact) |
 | 2026 | IEEE TCBB | [GMC-Bind: A Multimodal Framework for RNA-Protein Binding Site Prediction With Bidirectional Cross-Attentional Fusion](https://pubmed.ncbi.nlm.nih.gov/42235009/) |
+| 2026 | International Journal of Biological Macromolecules | <a id="method-circgmst"></a>**circGMST** · [Prediction of circular RNA-RNA binding protein binding sites based on structural feature and dynamic feature screening](https://pubmed.ncbi.nlm.nih.gov/42235771/) · [Code](https://github.com/gyj9811/circGMST) |
 | 2025 | Analytical Biochemistry | [PreRBP: Interpretable deep learning for RNA-protein binding site prediction with attention mechanism](https://pubmed.ncbi.nlm.nih.gov/40914406/) |
 | 2025 | BMC Biology | [RBPsuite 2.0: an updated RNA-protein binding site prediction suite with high coverage on species and proteins based on deep learning](https://pubmed.ncbi.nlm.nih.gov/40069726/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [Precise prediction of hotspot residues in protein–RNA complexes using graph attention networks and pretrained protein language models](https://doi.org/10.1093/bioinformatics/btaf197) |
@@ -146,8 +162,11 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Genome Biology | [Benchmarking reveals the superiority of nucleic acid foundation models in predicting lncRNA coding potential](https://pubmed.ncbi.nlm.nih.gov/42243956/) |
+| 2026 | JCIM | <a id="method-ncproformer"></a>[ncProFormer: A CNN-enhanced Transformer for ncRNA Coding-Potential Prediction](https://pubmed.ncbi.nlm.nih.gov/41830618/) |
 | 2026 | NAR Genomics and Bioinformatics | [FLYNC: a machine-learning-driven framework for discovering long noncoding RNAs in Drosophila melanogaster](https://pubmed.ncbi.nlm.nih.gov/41551930/) |
 | 2026 | RNA Biology | [HyLnc: a hybrid deep learning and feature-based approach for long non-coding RNA prediction](https://pubmed.ncbi.nlm.nih.gov/42716909/) |
+| 2026 | RNA Biology | <a id="method-luna-fm"></a>[LUNA-FM: a subword foundation model for long non-coding RNAs for functional inference](https://pubmed.ncbi.nlm.nih.gov/43023405/) |
 | 2025 | BMC Biology | [An ensemble deep learning framework for multi-class LncRNA subcellular localization with innovative encoding strategy](https://pubmed.ncbi.nlm.nih.gov/39984880/) |
 | 2022 | Scientific Reports | [LncDC: a machine learning-based tool for long non-coding RNA detection from RNA-Seq data](https://pubmed.ncbi.nlm.nih.gov/36351980/) · [Code](https://github.com/lim74/LncDC) |
 | 2021 | Briefings in Bioinformatics | [A systematic evaluation of the computational tools for lncRNA identification](https://pubmed.ncbi.nlm.nih.gov/34368833/) |

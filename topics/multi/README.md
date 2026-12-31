@@ -16,7 +16,7 @@ Separate joint embedding, matching and prediction. In prediction, hide the targe
 
 <a id="tasks"></a>
 
-## 5 tasks · 8 data resources · 42 papers
+## 5 tasks · 8 data resources · 60 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -40,10 +40,20 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Group by specimen. Check held-out reconstruction per assay and stability of shared factors across seeds.
 
+[Compare pretrained models and access options](../../models/README.md#multi)
+
+**Related methods**  [JASMINE](#method-jasmine) · [THREADS](../image/README.md#method-threads)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Advances in Experimental Medicine and Biology | [Multi-omics Data Integration](https://pubmed.ncbi.nlm.nih.gov/42071151/) |
+| 2026 | Briefings in Bioinformatics | [GLAlign integrates single-cell multi-omics data via global manifold and local marker gene alignment](https://pubmed.ncbi.nlm.nih.gov/43021602/) · [Code](https://github.com/Bateer-Bio/GLAlign) |
+| 2026 | Cell Reports Methods | <a id="method-multivib"></a>[multiVIB: A unified probabilistic contrastive learning framework for atlas-scale integration of single-cell multi-omics data](https://pubmed.ncbi.nlm.nih.gov/43020067/) · [Code](https://github.com/broadinstitute/multiVIB) |
+| 2026 | ICML | <a id="method-mojo"></a>**MOJO** · [Bimodal masked language modeling for bulk RNA-seq and DNA methylation representation learning](https://proceedings.mlr.press/v306/gelard26a.html) · [Code](https://github.com/instadeepai/multiomics-open-research) |
 | 2026 | IEEE TPAMI | [Graph-Embedded Deep Generative Clustering for Single-Cell Multi-Omics Data Integration](https://pubmed.ncbi.nlm.nih.gov/41734125/) |
+| 2026 | Nature Computational Science | <a id="method-apollo"></a>**APOLLO** · [Partially shared multi-modal embedding learns holistic representation of cell state](https://pubmed.ncbi.nlm.nih.gov/41741805/) |
+| 2026 | Nature Genetics | <a id="method-coral"></a>[Multiscale multimodal integration of spatial omics through a deep generative model with CORAL](https://pubmed.ncbi.nlm.nih.gov/42988898/) |
+| 2026 | NeurIPS | <a id="method-pm1"></a>[PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale](https://arxiv.org/abs/2612.12226) |
 | 2026 | STAR Protocols | [Protocol for integrating and interpreting multi-omics data combining unsupervised and supervised data integrating approaches](https://pubmed.ncbi.nlm.nih.gov/42065969/) |
 | 2025 | Bioinformatics | [CrossAttOmics: multiomics data integration with cross-attention](https://pubmed.ncbi.nlm.nih.gov/40358524/) |
 | 2025 | Bioinformatics | [Multi-omics single-cell data alignment and integration with enhanced contrastive learning and differential attention mechanism](https://pubmed.ncbi.nlm.nih.gov/40795161/) |
@@ -69,8 +79,11 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Genome Medicine | [Aligned cross-modal integration and regulatory heterogeneity characterization of single-cell multiomic data with deep contrastive learning](https://pubmed.ncbi.nlm.nih.gov/41588477/) |
+| 2026 | Genome Research | <a id="method-scbond"></a>[High-fidelity bidirectional translation between single-cell transcriptomes and DNA methylomes with scBOND](https://pubmed.ncbi.nlm.nih.gov/41887797/) · [Code](https://github.com/BioX-NKU/scBOND) |
 | 2026 | ICLR | [CDBridge: A Cross-omics Post-training Bridge Strategy for Context-aware Biological Modeling](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f949c1f490beb42124a267b7476cd353-Abstract-Conference.html) |
+| 2026 | ICML | <a id="method-scchord"></a>[scChord: A Probabilistic Manifold Rectification Framework for RNA-to-Protein Translation](https://proceedings.mlr.press/v306/zhang26bz.html) · [Code](https://github.com/Jave-Zhang/scChord) |
 | 2026 | IEEE TCBB | [scCMIA: Mutual Information-Guided Decoupled Learning for Robust Single-Cell Cross-Modal Integration](https://pubmed.ncbi.nlm.nih.gov/42678848/) |
+| 2026 | Nature Genetics | <a id="method-step"></a>[Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP](https://pubmed.ncbi.nlm.nih.gov/43126901/) · [Code](https://github.com/childishHU/STEP) |
 | 2024 | Genes | [CrossMP: Enabling Cross-Modality Translation between Single-Cell RNA-Seq and Single-Cell ATAC-Seq through Web-Based Portal](https://pubmed.ncbi.nlm.nih.gov/39062661/) |
 | 2021 | PNAS | [BABEL enables cross-modality translation between multiomic profiles at single-cell resolution](https://pubmed.ncbi.nlm.nih.gov/33827925/) · [Code](https://github.com/wukevin/babel) |
 
@@ -86,8 +99,13 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Fit preprocessing in the discovery cohort. Evaluate cluster stability and transfer on an independent cohort with comparable endpoints.
 
+**Related methods**  [MOJO](#method-mojo)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | <a id="method-cmgl"></a>[CMGL: confidence-guided multi-omics graph learning for cancer subtype classification](https://pubmed.ncbi.nlm.nih.gov/42865021/) |
+| 2026 | Bioinformatics | <a id="method-seomlr"></a>[SeOMLR: one-step multi-view latent representation with self-weighted ensemble learning for multi-omics cancer subtyping](https://pubmed.ncbi.nlm.nih.gov/41787970/) |
+| 2026 | IEEE JBHI | <a id="method-sacr-dca"></a>**SACR-DCA** · [Structure-Aware Consensus Representation Learning With Dual-Channel Attention for Multi-Omics Cancer Subtype Clustering](https://pubmed.ncbi.nlm.nih.gov/41468344/) |
 | 2025 | Methods | [Multi-Omics clustering by integrating clinical features from large language model](https://pubmed.ncbi.nlm.nih.gov/40180255/) |
 | 2024 | Briefings in Bioinformatics | [PartIES: a disease subtyping framework with Partition-level Integration using diffusion-Enhanced Similarities from multi-omics Data](https://pubmed.ncbi.nlm.nih.gov/39584699/) |
 | 2024 | Interdisciplinary Sciences, Computational Life Sciences | [A Contrastive-Learning-Based Deep Neural Network for Cancer Subtyping by Integrating Multi-Omics Data](https://pubmed.ncbi.nlm.nih.gov/39230797/) |
@@ -110,10 +128,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  State which pairs are visible during fitting. Use held-out matching rank and biological label conservation across donors.
 
+**Related methods**  [scBOND](#method-scbond)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | ICLR | [PETRI: Learning Unified Cell Embeddings from Unpaired Modalities via Early-Fusion Joint Reconstruction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f52329d64e0a0110408c6717e333c0b1-Abstract-Conference.html) |
+| 2026 | IJCAI | <a id="method-ilr-smo"></a>[ILR-SMO: Iterative Latent Refinement for Robust Spatial Multi-Omics Integration](https://ijcai.org/proceedings/2026/582) |
 | 2026 | Journal of Biomedical Informatics | [scCLIP: A contrastive masked-reconstruction framework for paired single-cell multi-omics integration](https://pubmed.ncbi.nlm.nih.gov/42419494/) |
+| 2026 | Nature Cell Biology | [The dual-enhanced graph learning framework DePass allows paired data integration in single-cell and spatial multiomics](https://pubmed.ncbi.nlm.nih.gov/42786276/) |
+| 2026 | Nature Communications | <a id="method-scpmmi"></a>**scPMMI** · [Building a pre-trained model for single-cell multi-omics analysis beyond highly variable feature selection](https://pubmed.ncbi.nlm.nih.gov/43145057/) |
 | 2025 | Bioinformatics | [Guided co-clustering transfer across unpaired and paired single-cell multi-omics data](https://pubmed.ncbi.nlm.nih.gov/41325188/) |
 | 2025 | NeurIPS | [scMRDR: A scalable and flexible framework for unpaired single-cell multi-omics data integration](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e34d214dfb5b80212ac1b565aa41af55-Abstract-Conference.html) |
 | 2024 | NeurIPS | [Semi-supervised Knowledge Transfer Across Multi-omic Single-cell Data](https://proceedings.neurips.cc/paper_files/paper/2024/hash/47f30d67bce3e9824928267e9355420f-Abstract-Conference.html) |
@@ -137,9 +160,14 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Mask entire views before fitting. Report per-view error for random dropout and cohort-specific missingness separately.
 
+**Related methods**  [GBD-DRP](../drug/README.md#method-gbd-drp)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | BMC Bioinformatics | <a id="method-multihive"></a>[multiHIVE: hierarchical multimodal deep generative modeling for single-cell multiomics](https://pubmed.ncbi.nlm.nih.gov/43133208/) · [Code](https://github.com/Zafar-Lab/multiHIVE) |
+| 2026 | Cell Reports Methods | [Spatial multi-omics imputation and embedding with SpaMIE](https://pubmed.ncbi.nlm.nih.gov/42140182/) |
 | 2026 | Nature Genetics | [Mosaic integration of spatial multi-omics with SpaMosaic](https://pubmed.ncbi.nlm.nih.gov/42032296/) |
+| 2026 | npj Systems Biology and Applications | <a id="method-jasmine"></a>**JASMINE** · [A powerful representation learning method for enhanced analysis of incomplete multi-omics data](https://pubmed.ncbi.nlm.nih.gov/42277071/) · [Code](https://github.com/jballard28/JASMINE) |
 | 2025 | Journal of Agricultural, Biological, and Environmental Statistics | [Multi-omics Integrative Analysis for Incomplete Data Using Weighted p-Value Adjustment Approaches](https://pubmed.ncbi.nlm.nih.gov/40689041/) |
 | 2023 | Briefings in Bioinformatics | [Multi-omics regulatory network inference in the presence of missing data](https://pubmed.ncbi.nlm.nih.gov/37670505/) |
 | 2022 | PNAS | [Robust probabilistic modeling for single-cell multimodal mosaic integration and imputation via scVAEIT](https://pubmed.ncbi.nlm.nih.gov/36459654/) |

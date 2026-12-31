@@ -4,7 +4,7 @@
 
 [Home](../README.md) · [Evaluation examples](evaluation.md) · [Download TSV](../data/datasets.tsv)
 
-Browse 33 datasets, 31 benchmarks and 65 portals. A portal can host many studies. Record the release, accession and access terms for the subset you use.
+Browse 35 datasets, 42 benchmarks and 65 portals. A portal can host many studies. Record the release, accession and access terms for the subset you use.
 
 Each task links to its suggested split, metrics and papers. Only the source documentation defines the official benchmark protocol.
 
@@ -18,6 +18,7 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | --- | --- | --- | --- |
 | [PubChem](https://pubchem.ncbi.nlm.nih.gov/) | Portal | [Molecular representations](../topics/mol/README.md#mrepr) | Compound structures and assay records. Compound IDs and substance IDs have different meanings. |
 | [ChEMBL](https://www.ebi.ac.uk/chembl/) | Portal | [Molecular representations](../topics/mol/README.md#mrepr) | Compound–assay measurements. Record release, relation and unit. |
+| [EDBench](https://dataverse.harvard.edu/dataverse/EDBench) | Benchmark | [Molecular geometry and electron density](../topics/mol/README.md#electron-density) | Electron densities for PCQM4Mv2 molecules. Record the subset and reference calculation. Keep density prediction separate from property prediction. |
 | [MoleculeNet](https://deepchem.io/tutorials/an-introduction-to-moleculenet/) | Benchmark | [Property prediction](../topics/mol/README.md#property) | Benchmark classification and regression suites. Check the loader version. |
 | [PCQM4Mv2](https://ogb.stanford.edu/docs/lsc/pcqm4mv2/) | Benchmark | [Property prediction](../topics/mol/README.md#property) | Predict the HOMO–LUMO gap from the molecular graph. Respect the hidden test split. |
 | [QM9](https://jla-gardner.github.io/load-atoms/datasets/QM9.html) | Dataset | [Property prediction](../topics/mol/README.md#property) | Small molecules and quantum targets. State target units and exclusion list. |
@@ -25,6 +26,7 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | [FreeSolv](https://github.com/MobleyLab/FreeSolv) | Dataset | [Property prediction](../topics/mol/README.md#property) | Hydration free energies. Experimental values and computed estimates occupy separate fields. |
 | [GEOM](https://github.com/learningmatter-mit/geom) | Dataset | [Conformation generation](../topics/mol/README.md#conformer) | Conformer ensembles. Separate the QM9 and Drugs subsets. |
 | [QMugs](https://www.nature.com/articles/s41597-022-01390-7) | Dataset | [Conformation generation](../topics/mol/README.md#conformer) | Drug-like molecules with conformers and quantum properties. |
+| [ChEMBL3D](https://doi.org/10.1184/R1/31428449) | Dataset | [Conformation generation](../topics/mol/README.md#conformer) | Low-energy conformers. Keep protonation states and stereochemical variants of one parent molecule in the same split. |
 | [GuacaMol](https://github.com/BenevolentAI/guacamol) | Benchmark | [Generation and optimization](../topics/mol/README.md#molgen) | Distribution-learning and goal-directed evaluation suites. |
 | [MOSES](https://github.com/molecularsets/moses) | Benchmark | [Generation and optimization](../topics/mol/README.md#molgen) | Includes a scaffold test set for molecular generation. |
 | [ZINC15](https://zinc15.docking.org/) | Portal | [Generation and optimization](../topics/mol/README.md#molgen) | Purchasable compound catalog. Record tranche and access date. |
@@ -45,6 +47,7 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | [AlphaFold DB](https://alphafold.ebi.ac.uk/) | Portal | [Structure prediction](../topics/protein/README.md#structure) | Predicted models with confidence estimates. Separate from experimental labels. |
 | [CATH](https://www.cathdb.info/) | Portal | [Structure prediction](../topics/protein/README.md#structure) | Domain hierarchies for structural generalization. |
 | [SCOPe](https://scop.berkeley.edu/) | Portal | [Structure prediction](../topics/protein/README.md#structure) | Fold, superfamily and family annotations by domain. |
+| [TEDBench](https://github.com/BorgwardtLab/TEDBench) | Benchmark | [Structure prediction](../topics/protein/README.md#structure) | Protein domain fold classification. Check redundancy filters and keep the benchmark split fixed when comparing embeddings. |
 | [Gene Ontology](https://geneontology.org/) | Portal | [Function annotation](../topics/protein/README.md#function) | Ontology graph and annotations. Pin both releases and evidence codes. |
 | [CAFA](https://biofunctionprediction.org/cafa/) | Benchmark | [Function annotation](../topics/protein/README.md#function) | Time-delayed function annotation challenge. Keep the edition. |
 | [ProteinGym](https://proteingym.org/) | Benchmark | [Variant scoring](../topics/protein/README.md#mutation) | Assay-level substitution and indel benchmarks. Aggregate within each assay first. |
@@ -52,6 +55,7 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | [IntAct](https://www.ebi.ac.uk/intact/) | Portal | [Interaction prediction](../topics/protein/README.md#ppi) | Curated molecular interactions and experimental evidence. |
 | [ATLAS](https://www.dsimb.inserm.fr/ATLAS/) | Portal | [Conformational dynamics](../topics/protein/README.md#dynamics) | Molecular dynamics trajectories grouped by protein. |
 | [PED](https://proteinensemble.org/) | Portal | [Conformational dynamics](../topics/protein/README.md#dynamics) | Ensembles of intrinsically disordered proteins. |
+| [ProMiSE](https://github.com/seoklab/promise-bench) | Benchmark | [Conformational dynamics](../topics/protein/README.md#dynamics) | Multiple structural states of biological assemblies. Record the state pair and the source of the conformational change. |
 
 <a id="dna"></a>
 
@@ -59,8 +63,8 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 
 | Resource | Type | Task | What to check |
 | --- | --- | --- | --- |
-| [NCBI Genome](https://www.ncbi.nlm.nih.gov/datasets/genome/) | Portal | [Genome language models](../topics/dna/README.md#glm) | Genome assemblies. Keep the assembly accession and patch. |
-| [Ensembl](https://www.ensembl.org/) | Portal | [Genome language models](../topics/dna/README.md#glm) | Versioned gene models and genomic sequence. |
+| [NCBI Genome](https://www.ncbi.nlm.nih.gov/datasets/genome/) | Portal | [Genome foundation models](../topics/dna/README.md#glm) | Genome assemblies. Keep the assembly accession and patch. |
+| [Ensembl](https://www.ensembl.org/) | Portal | [Genome foundation models](../topics/dna/README.md#glm) | Versioned gene models and genomic sequence. |
 | [ENCODE](https://www.encodeproject.org/) | Portal | [Regulatory activity](../topics/dna/README.md#regulatory) | Functional genomics assays. Preserve biosample and replicate identifiers. |
 | [FANTOM5](https://fantom.gsc.riken.jp/5/) | Portal | [Regulatory activity](../topics/dna/README.md#regulatory) | CAGE profiles for promoters and enhancers. |
 | [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) | Portal | [Noncoding variant effects](../topics/dna/README.md#variant) | Variant assertions with review status. Separate conflicting labels. |
@@ -71,6 +75,8 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | [4DN Data Portal](https://data.4dnucleome.org/) | Portal | [Chromatin contacts](../topics/dna/README.md#genome3d) | Chromatin contact maps and metadata. Select a resolution. |
 | [Genomic Benchmarks](https://github.com/ML-Bioinfo-CEITEC/genomic_benchmarks) | Benchmark | [Genomic benchmarks](../topics/dna/README.md#genomebench) | Fixed genomic sequence classification datasets. |
 | [Genome Understanding Evaluation](https://github.com/MAGICS-LAB/DNABERT_2) | Benchmark | [Genomic benchmarks](../topics/dna/README.md#genomebench) | GUE task definitions and split files distributed with DNABERT-2. |
+| [DNA Benchmarks (OpticalDNA collection)](https://huggingface.co/datasets/hxxiang/dna_benchmarks) | Benchmark | [Genomic benchmarks](../topics/dna/README.md#genomebench) | A collection of existing genomic benchmarks. Cite each source dataset, check its terms and preserve its original splits when using converted files. |
+| [GENEB](https://huggingface.co/datasets/darlednik/geneb-tasks) | Benchmark | [Genomic benchmarks](../topics/dna/README.md#genomebench) | Genomic prediction tasks. Match sequence lengths, splits and downstream probes across encoders. |
 
 <a id="rna"></a>
 
@@ -102,10 +108,13 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | [Tabula Muris](https://tabula-muris.ds.czbiohub.org/) | Dataset | [Cell type annotation](../topics/cell/README.md#annotation) | Mouse cell types across organs and technologies. |
 | [scIB](https://github.com/theislab/scib) | Benchmark | [Integration and batch correction](../topics/cell/README.md#batch) | Integration tasks, metrics and dataset pointers. |
 | [dynverse](https://dynverse.org/) | Benchmark | [Trajectory inference](../topics/cell/README.md#trajectory) | Trajectory benchmarks and evaluation framework. |
+| [scTimeBench](https://github.com/li-lab-mcgill/scTimeBench) | Benchmark | [Trajectory inference](../topics/cell/README.md#trajectory) | Single-cell time series. Record which collection times the model observes and which it must predict. |
 | [scPerturb](https://scperturb.org/) | Portal | [Perturbation response](../topics/cell/README.md#perturb) | Harmonized perturbation-response datasets. Retain original controls. |
 | [Norman et al.](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344) | Dataset | [Perturbation response](../topics/cell/README.md#perturb) | Single and combined perturbation transcriptomes. |
 | [sci-Plex collection](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944) | Dataset | [Perturbation response](../topics/cell/README.md#perturb) | Chemical perturbation profiles. Check assay subset and dose. |
 | [LINCS L1000](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92742) | Dataset | [Perturbation response](../topics/cell/README.md#perturb) | Bulk signatures. Distinguish measured landmarks from inferred genes. |
+| [Chem-PerturBridge](https://huggingface.co/datasets/theislab/chem-perturbridge) | Dataset | [Perturbation response](../topics/cell/README.md#perturb) | Chemical perturbation signatures from different studies. Match cell type, dose and exposure time. Check the access terms of each source. |
+| [Virtual Cell Challenge 2026](https://arcinstitute.org/news/virtual-cell-challenge-2026) | Benchmark | [Perturbation response](../topics/cell/README.md#perturb) | Response prediction in unseen cellular contexts. Use the 2026 evaluation rules when comparing entries. |
 
 <a id="drug"></a>
 
@@ -202,10 +211,12 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | [BioGRID](https://thebiogrid.org/) | Portal | [Protein networks](../topics/network/README.md#interactome) | Physical and genetic interactions with citations. |
 | [OGB BioKG](https://ogb.stanford.edu/docs/linkprop/#ogbl-biokg) | Benchmark | [Knowledge graphs](../topics/network/README.md#knowledge) | Typed biomedical link prediction with fixed negative samples. |
 | [DRKG](https://github.com/gnn4dr/DRKG) | Dataset | [Knowledge graphs](../topics/network/README.md#knowledge) | Drug repurposing graph and entity mappings. |
+| [Biomedical graph leakage benchmark](https://github.com/galadrielbriere/data_leakage_kge_benchmark) | Benchmark | [Knowledge graphs](../topics/network/README.md#knowledge) | Compare graph embeddings after checking for duplicate edges, inverses and related relations across splits. |
 | [Open Targets](https://platform.opentargets.org/) | Portal | [Disease gene prioritization](../topics/network/README.md#gene) | Gene–disease evidence. Check source-specific scores. |
 | [Monarch Initiative](https://monarchinitiative.org/) | Portal | [Disease gene prioritization](../topics/network/README.md#gene) | Cross-species phenotype and disease associations. |
 | [Reactome](https://reactome.org/) | Portal | [Pathway inference](../topics/network/README.md#pathway) | Curated pathways with a nested hierarchy. |
 | [MSigDB](https://www.gsea-msigdb.org/gsea/msigdb/) | Portal | [Pathway inference](../topics/network/README.md#pathway) | Gene sets grouped by collection and species. |
+| [PathwayBench](https://github.com/FADHLyemen/PathwayBench) | Benchmark | [Pathway inference](../topics/network/README.md#pathway) | Pseudobulk pathway scores. Preserve donor groups, gene sets and direction of change. |
 
 <a id="llm"></a>
 
@@ -219,6 +230,8 @@ Each task links to its suggested split, metrics and papers. Only the source docu
 | [BioRED](https://github.com/ncbi/BioRED) | Dataset | [Entity and relation extraction](../topics/llm/README.md#extract) | Multiple biomedical entity and relation types. |
 | [BEIR](https://github.com/beir-cellar/beir) | Benchmark | [Literature retrieval](../topics/llm/README.md#retrieve) | Retrieval datasets including biomedical collections. |
 | [SciFact](https://github.com/allenai/scifact) | Dataset | [Literature retrieval](../topics/llm/README.md#retrieve) | Claims, evidence spans and abstracts. |
+| [R2MED](https://github.com/R2MED/R2MED) | Benchmark | [Literature retrieval](../topics/llm/README.md#retrieve) | Reasoning-based retrieval in medicine. Keep query sets, candidate documents and relevance judgments from the same release. |
 | [BioASQ](https://www.bioasq.org/) | Benchmark | [Question answering](../topics/llm/README.md#qa) | Biomedical document retrieval and question answering. |
 | [PubMedQA](https://pubmedqa.github.io/) | Benchmark | [Question answering](../topics/llm/README.md#qa) | Questions linked to abstracts. Keep labeled and synthetic examples separate. |
 | [BLADE](https://github.com/behavioral-data/BLADE) | Benchmark | [Research assistants](../topics/llm/README.md#agent) | General data analysis benchmark. Use it to evaluate analysis choices and reproducibility. |
+| [BioAgent Bench](https://github.com/bioagent-bench/bioagent-bench) | Benchmark | [Research assistants](../topics/llm/README.md#agent) | Bioinformatics analysis tasks with reference outputs. Record the allowed tools and evaluation scripts. |

@@ -9,7 +9,7 @@ from xml.etree import ElementTree
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import build
-from catalog import ROOT, load
+from catalog import DASH, ROOT, load, method_id
 import check_links
 
 
@@ -38,11 +38,80 @@ class CatalogTests(unittest.TestCase):
                 self.assertIn(label, self.outputs[f"topics/{d}/README.md"])
                 self.assertIn(label, self.outputs[f"papers/{year}.md"])
 
+    def test_publication_buckets_use_venue(self):
+        # Conference records may link to an open manuscript on a preprint server.
+        preprints = self.outputs["papers/README.md"].split("## Preprints", 1)[1]
+        for p in self.db.papers:
+            entry = self.db.venue.get(p.venue)
+            is_preprint = entry is not None and entry.group == "Preprint"
+            with self.subTest(paper=p.url):
+                self.assertEqual(build.ref(p) in preprints, is_preprint)
+                if is_preprint:
+                    self.assertIn(build.paper_label(self.db, p), preprints)
+                    continue
+                index = "conferences" if entry else "journals"
+                self.assertIn(build.anchor("venue-" + build.slug(p.venue)),
+                              self.outputs[f"{index}/README.md"])
+
+    def test_separate_2026_proceedings_and_software_labels(self):
+        page = self.outputs["papers/2026.md"]
+        for meeting, issue in [("ISMB", 1), ("ECCB", 2)]:
+            venue = meeting + " · Bioinformatics"
+            section = page.split("## " + venue + "\n", 1)[1].split("\n## ", 1)[0]
+            self.assertIn("bioinformatics/issue/42/Supplement_" + str(issue), section)
+            self.assertEqual(self.db.venue[venue].group, "Conference")
+        self.assertIn("[API client](https://github.com/google-deepmind/alphagenome)", page)
+        self.assertIn("[Evaluation code](https://github.com/ArcInstitute/cell-eval2)", page)
+        self.assertIn(build.anchor("venue-chemistry"), self.outputs["journals/README.md"])
+
     def test_every_model_and_dataset_is_rendered(self):
         for m in self.db.models:
             self.assertIn(build.link(m.access, m.weights), self.outputs["models/README.md"])
         for d in self.db.datasets:
             self.assertIn(build.link(d.name, d.url), self.outputs["benchmarks/README.md"])
+
+    def test_method_names_and_links(self):
+        for m in self.db.methods:
+            paper = self.db.ref[m.paper]
+            task = self.db.task[paper.task]
+            topic = self.outputs[f"topics/{task.domain}/README.md"]
+            year = paper.year if int(paper.year) >= 2023 else "earlier"
+            with self.subTest(method=m.name):
+                target = build.anchor(method_id(m.name))
+                self.assertEqual(topic.count(target), 1)
+                for page in [topic, self.outputs[f"papers/{year}.md"]]:
+                    rows = [r for r in page.splitlines() if build.ref(paper) in r]
+                    self.assertEqual(len(rows), 1)
+                    self.assertIn(build.text(m.name).casefold(), rows[0].casefold())
+                if m.related_task != DASH:
+                    related = self.db.task[m.related_task]
+                    other = self.outputs[f"topics/{related.domain}/README.md"]
+                    link = build.link(m.name, build.paper_target(self.db, m.paper, related.domain))
+                    self.assertIn(link, other)
+
+    def test_method_metadata_is_validated(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            shutil.copytree(ROOT / "data", root / "data")
+            path = root / "data/methods.tsv"
+            header = path.read_text(encoding="utf-8").splitlines()[0]
+            a, b = self.db.papers[:2]
+            for rows, message in [
+                (["Unlinked\thttps://example.org/missing\t—"], "Unlinked method"),
+                ([f"Method\t{a.url}\tmissing-task"], "Unknown related task"),
+                ([f"Method\t{a.url}\t{a.task}"], "Repeated task"),
+                ([f"A B\t{a.url}\t—", f"A-B\t{b.url}\t—"], "Duplicate method anchor"),
+            ]:
+                with self.subTest(error=message):
+                    path.write_text("\n".join([header, *rows]) + "\n", encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, message):
+                        load(root)
+
+    def test_genome_heading_keeps_old_links(self):
+        page = self.outputs["topics/dna/README.md"]
+        self.assertIn("## Genome foundation models", page)
+        for key in ("glm", "genome-language-models"):
+            self.assertEqual(page.count(build.anchor(key)), 1)
 
     def test_landscape(self):
         image = ElementTree.fromstring(self.outputs["asset/landscape.svg"])

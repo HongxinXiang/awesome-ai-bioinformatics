@@ -16,7 +16,7 @@ Compare a simple morphology or pooled tile baseline against a pretrained encoder
 
 <a id="tasks"></a>
 
-## 5 tasks · 8 data resources · 49 papers
+## 5 tasks · 8 data resources · 65 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -38,12 +38,18 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Split acquisitions before cropping. Match instances at declared IoU thresholds. Report object F1 separately from pixel overlap.
 
+[Compare pretrained models and access options](../../models/README.md#image)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Biotechnology Letters | [Practical image- and workflow-dependent limits to automated cell counting](https://pubmed.ncbi.nlm.nih.gov/43130828/) |
+| 2026 | Briefings in Bioinformatics | <a id="method-halo"></a>[Halo: a pretrained model for whole-cell segmentation from nuclei images in spatial transcriptomics](https://pubmed.ncbi.nlm.nih.gov/42752546/) |
 | 2026 | Computer Methods and Programs in Biomedicine | [Cell segmentation in microscopy images using a SAM-based U-Net architecture and a novel dataset](https://pubmed.ncbi.nlm.nih.gov/42224852/) |
+| 2026 | Computer Methods and Programs in Biomedicine | <a id="method-cellvit"></a>[CellViT++: Energy-efficient and adaptive cell segmentation and classification using foundation models](https://pubmed.ncbi.nlm.nih.gov/41576779/) · [Code](https://github.com/TIO-IKIM/CellViT-plus-plus) |
+| 2026 | ICML | <a id="method-sprout"></a>**SPROUT** · [Supervise Less, See More: Training-free Nuclear Instance Segmentation with Prototype-Guided Prompting](https://proceedings.mlr.press/v306/zhang26ey.html) · [Code](https://github.com/Y-Research-SBU/SPROUT) |
 | 2026 | Journal of Imaging | [Microscopy Cell Segmentation: Review and Benchmarking of Task-Specific and Foundation Models](https://pubmed.ncbi.nlm.nih.gov/42506143/) |
 | 2025 | Nature Methods | [Cellpose3: one-click image restoration for improved cellular segmentation](https://pubmed.ncbi.nlm.nih.gov/39939718/) · [Code](https://github.com/MouseLand/cellpose) |
+| 2025 | Nature Methods | <a id="method-cellsam"></a>[CellSAM: a foundation model for cell segmentation](https://pubmed.ncbi.nlm.nih.gov/41360960/) · [Code](https://github.com/vanvalenlab/cellSAM) |
 | 2023 | IEEE Transactions on Medical Imaging | [Domain Adapted Multitask Learning for Segmenting Amoeboid Cells in Microscopy](https://pubmed.ncbi.nlm.nih.gov/36044485/) |
 | 2022 | Nature Methods | [Cellpose 2.0: how to train your own model](https://pubmed.ncbi.nlm.nih.gov/36344832/) · [Code](https://github.com/MouseLand/cellpose) |
 | 2021 | EMBC | [An Effective Deep Learning Framework for Cell Segmentation in Microscopy Images](https://pubmed.ncbi.nlm.nih.gov/34891922/) |
@@ -63,9 +69,11 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | CVPR | [Intervention-Aware Multiscale Representation Learning from Imaging Phenomics and Perturbation Transcriptomics](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Intervention-Aware_Multiscale_Representation_Learning_from_Imaging_Phenomics_and_Perturbation_Transcriptomics_CVPR_2026_paper.pdf) |
 | 2026 | International Journal of Molecular Sciences | [Retrieval-Based Evaluation of Cell Painting Feature Spaces Reveals Differences in the Preservation of Biologically Meaningful Phenotypic Similarity](https://pubmed.ncbi.nlm.nih.gov/42450000/) |
 | 2026 | Methods in Molecular Biology | [Analyzing Cell Painting PLUS Data Using Cell Profiler and KNIME Analytics Platform](https://pubmed.ncbi.nlm.nih.gov/41479047/) |
 | 2026 | Methods in Molecular Biology | [Morphological Data Analysis: From Descriptor Development to Predictive Modeling](https://pubmed.ncbi.nlm.nih.gov/41479052/) |
+| 2026 | Nature Methods | [Advancing morphological profiling with self-supervised learning through comparative insights into representation learning of cellular perturbations](https://pubmed.ncbi.nlm.nih.gov/42957788/) |
 | 2025 | CVPR Workshops | [CellRep: A Multichannel Image Representation Learning Model](https://openaccess.thecvf.com/content/CVPR2025W/CVDD/papers/Phillips_CellRep_A_Multichannel_Image_Representation_Learning_Model_CVPRW_2025_paper.pdf) |
 | 2024 | Nature Methods | [Cell Painting Gallery: an open resource for image-based profiling](https://pubmed.ncbi.nlm.nih.gov/39223397/) |
 | 2019 | Methods in Molecular Biology | [The Cell Painting Assay as a Screening Tool for the Discovery of Bioactivities in New Chemical Matter](https://pubmed.ncbi.nlm.nih.gov/30519943/) |
@@ -85,10 +93,15 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 [Compare pretrained models and access options](../../models/README.md#image)
 
+**Related methods**  [CELLO](../spatial/README.md#method-cello) · [PAST](../spatial/README.md#method-past)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Bioengineering | [Pathology Foundation Models: Evolution, Current Landscape, Challenges and Opportunities from a Technical and Clinical Perspective](https://pubmed.ncbi.nlm.nih.gov/42194333/) |
+| 2026 | CVPR | <a id="method-toposlide"></a>[TopoSlide: Topologically-Informed Histopathology Whole Slide Image Representation Learning](https://openaccess.thecvf.com/content/CVPR2026/papers/Abousamra_TopoSlide_Topologically-Informed_Histopathology_Whole_Slide_Image_Representation_Learning_CVPR_2026_paper.pdf) · [Code](https://github.com/plevritis-lab/TopoSlide) |
 | 2026 | ICLR | [Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8ac50fd0a4eeeb1f077b17bb7c5353c3-Abstract-Conference.html) |
+| 2026 | Nature Cancer | <a id="method-threads"></a>**THREADS** · [A multimodal foundation model for molecular and morphologic data in oncology](https://pubmed.ncbi.nlm.nih.gov/43064800/) |
+| 2026 | Nature Communications | [A benchmark study of vision and pathology foundation models for computational pathology](https://pubmed.ncbi.nlm.nih.gov/42642435/) |
 | 2025 | Computers in Biology and Medicine | [Tissue concepts: Supervised foundation models in computational pathology](https://pubmed.ncbi.nlm.nih.gov/39793348/) |
 | 2025 | ICLR | [A Multiscale Frequency Domain Causal Framework for Enhanced Pathological Analysis](https://proceedings.iclr.cc/paper_files/paper/2025/hash/22a94399f08a058383e9ef7516ed103f-Abstract-Conference.html) |
 | 2025 | ICLR | [PathGen-1.6M: 1.6 Million Pathology Image-text Pairs Generation through Multi-agent Collaboration](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ebf8764ecf0688cdd9fe1e5a9c525d0d-Abstract-Conference.html) |
@@ -120,6 +133,10 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Development | <a id="method-epi-quant"></a>[Epi-Quant: a toolkit for classifying, tracking and quantifying epithelial cells during morphogenesis](https://pubmed.ncbi.nlm.nih.gov/43164242/) |
+| 2026 | Development | <a id="method-mastodon"></a>[Mastodon: the command center for large-scale lineage-tracing microscopy datasets](https://pubmed.ncbi.nlm.nih.gov/42841415/) |
+| 2026 | IEEE TCBB | [Deep Temporal Sequence Classification and Mathematical Modeling for Cell Tracking in Dense 3D Microscopy Videos of Bacterial Biofilms](https://pubmed.ncbi.nlm.nih.gov/41671139/) |
+| 2026 | NeurIPS | <a id="method-hoct"></a>**HOCT** · [Higher-Order Cell Tracking Transformer](https://arxiv.org/abs/2607.11754) · [Code](https://github.com/royerlab/hoct) |
 | 2025 | Journal of Visualized Experiments | [Analysis of Multidimensional Microscopy Data Using Cell-ACDC](https://pubmed.ncbi.nlm.nih.gov/41284619/) |
 | 2024 | Briefings in Bioinformatics | [SC-Track: a robust cell-tracking algorithm for generating accurate single-cell lineages from diverse cell segmentations](https://pubmed.ncbi.nlm.nih.gov/38704671/) |
 | 2020 | Cell Reports | [EllipTrack: A Global-Local Cell-Tracking Pipeline for 2D Fluorescence Time-Lapse Microscopy](https://pubmed.ncbi.nlm.nih.gov/32755578/) |
@@ -141,8 +158,13 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Separate specimens before cropping. Compare PSNR and SSIM on paired images and check downstream segmentation for artifacts.
 
+[Compare pretrained models and access options](../../models/README.md#image)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | CVPR | <a id="method-microfm"></a>[MicroFM: Physics-guided Flow Matching for Isotropic Microscopy Reconstruction](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhan_MicroFM_Physics-guided_Flow_Matching_for_Isotropic_Microscopy_Reconstruction_CVPR_2026_paper.pdf) |
+| 2026 | Nature Communications | <a id="method-fluoresfm"></a>**FluoResFM** · [A foundation model for multi-task cross-distribution restoration of fluorescence microscopy images](https://pubmed.ncbi.nlm.nih.gov/41807447/) · [Code](https://github.com/qiqi-lu/fluoresfm) |
+| 2026 | PNAS | [Physics-informed single-frame end-to-end learning for denoising and background removal in fluorescence imaging](https://pubmed.ncbi.nlm.nih.gov/42848418/) |
 | 2025 | Methods in Molecular Biology | [Deep Learning-Based Image Restoration and Super-Resolution for Fluorescence Microscopy: Overview and Resources](https://pubmed.ncbi.nlm.nih.gov/40220224/) |
 | 2025 | Optics Express | [HD2Net: a deep learning framework for simultaneous denoising and deaberration in fluorescence microscopy](https://pubmed.ncbi.nlm.nih.gov/40798277/) |
 | 2023 | Microscopy | [Edge effect of wide spectrum denoising in super-resolution microscopy](https://pubmed.ncbi.nlm.nih.gov/36744613/) |

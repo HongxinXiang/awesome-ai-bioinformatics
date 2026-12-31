@@ -16,7 +16,7 @@ Compare edge holdout, unseen nodes and time-based validation. For disease loci, 
 
 <a id="tasks"></a>
 
-## 5 tasks · 10 data resources · 41 papers
+## 5 tasks · 12 data resources · 56 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -42,8 +42,11 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Cell Reports Methods | [Causal assessment of Bayesian gene regulatory networks from single-cell transcriptomics](https://pubmed.ncbi.nlm.nih.gov/42716018/) |
+| 2026 | ICML | [Interpretable Neural ODEs for Gene Regulatory Network Discovery under Perturbations](https://proceedings.mlr.press/v306/lin26e.html) · [Code](https://github.com/daklab/PerturbODE) |
 | 2026 | IEEE JBHI | [TransGRN: A Transfer Learning-Based Framework for Inferring Gene Regulatory Networks Across Cell Lines](https://pubmed.ncbi.nlm.nih.gov/41191474/) |
 | 2026 | IEEE TCBB | [Inferring Gene Regulatory Networks From Single-Cell Transcriptomics Jointly Through Graph Neural Networks and Transformer](https://pubmed.ncbi.nlm.nih.gov/42886592/) |
+| 2026 | Nature Communications | <a id="method-bear-grn"></a>[BEAR-GRN: Systematic assessment of single-cell multi-omics-based gene regulatory network inference methods](https://pubmed.ncbi.nlm.nih.gov/42901905/) · [Code](https://github.com/UzunLab/BEAR-GRN) |
 | 2025 | IEEE Transactions on Neural Networks and Learning Systems | [GRACE: Unveiling Gene Regulatory Networks With Causal Mechanistic Graph Neural Networks in Single-Cell RNA-Sequencing Data](https://pubmed.ncbi.nlm.nih.gov/38896510/) |
 | 2025 | NeurIPS | [Gene Regulatory Network Inference in the Presence of Selection Bias and Latent Confounders](https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b3035f142d6abc301fb0476151314b5-Abstract-Conference.html) |
 | 2025 | NeurIPS | [KINDLE: Knowledge-Guided Distillation for Prior-Free Gene Regulatory Network Inference](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b61094e0bf5e9211456a2d2d8a03bb80-Abstract-Conference.html) |
@@ -68,6 +71,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Briefings in Bioinformatics | [The role of protein embeddings for protein-protein interaction prediction with graph neural networks](https://pubmed.ncbi.nlm.nih.gov/42319252/) |
+| 2026 | IEEE JBHI | <a id="method-kegcl"></a>[KEGCL: Knowledge-Enhanced Graph Contrastive Learning for Protein Complex Identification](https://pubmed.ncbi.nlm.nih.gov/40982492/) |
+| 2026 | PLOS Computational Biology | <a id="method-pcipg"></a>[PCIPG: A comprehensive framework for protein complex identification based on a probabilistic graphical model](https://pubmed.ncbi.nlm.nih.gov/42691127/) · [Code](https://github.com/hyx-1/PCIPG) |
 | 2024 | Bioinformatics | [DualNetGO: a dual network model for protein function prediction via effective feature selection](https://pubmed.ncbi.nlm.nih.gov/38963311/) |
 | 2023 | Bioinformatics | [Supervised biological network alignment with graph neural networks](https://pubmed.ncbi.nlm.nih.gov/37387160/) |
 | 2023 | Briefings in Bioinformatics | [HNetGO: protein function prediction via heterogeneous network transformer](https://pubmed.ncbi.nlm.nih.gov/37861172/) |
@@ -80,7 +85,7 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Knowledge graphs
 
-**Data**  [OGB BioKG](https://ogb.stanford.edu/docs/linkprop/#ogbl-biokg) · [DRKG](https://github.com/gnn4dr/DRKG)
+**Data**  [OGB BioKG](https://ogb.stanford.edu/docs/linkprop/#ogbl-biokg) · [DRKG](https://github.com/gnn4dr/DRKG) · [Biomedical graph leakage benchmark](https://github.com/galadrielbriere/data_leakage_kge_benchmark)
 
 **Methods**  Frequency baseline, graph embeddings or relational networks.
 
@@ -88,7 +93,10 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Bioinformatics | [Benchmarking the impact of data leakage on the performance of knowledge graph embedding models for biomedical link prediction](https://pubmed.ncbi.nlm.nih.gov/42623034/) · [Code](https://github.com/galadrielbriere/data_leakage_kge_benchmark) |
 | 2026 | Bioinformatics | [TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion](https://pubmed.ncbi.nlm.nih.gov/43133589/) |
+| 2026 | BMC Bioinformatics | <a id="method-neogran"></a>[NEOGRAN: traceable graph-text fusion for disease-protein relation prediction in biomedical knowledge graphs](https://pubmed.ncbi.nlm.nih.gov/43000247/) |
+| 2026 | Nature Biomedical Engineering | <a id="method-biopathnet"></a>[Enhancing link prediction in biomedical knowledge graphs with BioPathNet](https://pubmed.ncbi.nlm.nih.gov/41559192/) · [Code](https://github.com/emyyue/BioPathNet) |
 | 2025 | Bioinformatics | [BioGraphFusion: graph knowledge embedding for biological completion and reasoning](https://pubmed.ncbi.nlm.nih.gov/40680165/) · [Code](https://github.com/Y-TARL/BioGraphFusion) |
 | 2024 | Artificial Intelligence in Medicine | [Medical knowledge graph completion via fusion of entity description and type information](https://pubmed.ncbi.nlm.nih.gov/38658132/) |
 | 2024 | Computational and Structural Biotechnology Journal | [BioKGrapher: Initial evaluation of automated knowledge graph construction from biomedical literature](https://pubmed.ncbi.nlm.nih.gov/39502384/) |
@@ -113,7 +121,12 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Cell Genomics | [Integrating perturbational screens, eQTLs, and GWAS data identifies mediating genes for complex traits](https://pubmed.ncbi.nlm.nih.gov/43139040/) |
 | 2026 | Computers in Biology and Medicine | [Het2Gene: a phenotype-driven model for gene prioritization by heterogeneous graph embedding](https://pubmed.ncbi.nlm.nih.gov/41724063/) |
+| 2026 | IJCAI | <a id="method-gdas-ot"></a>[GDAs-OT: A Prediction Method of Gene-Disease Associations Based on Optimal Transport for Identifying Genes Related to Immune-Related Adverse Events](https://www.ijcai.org/proceedings/2026/623) · [Code](https://github.com/RuhaoLiu/GDAs-OT) |
+| 2026 | Nature | [Specificity, length and luck drive gene rankings in association studies](https://pubmed.ncbi.nlm.nih.gov/41193809/) |
+| 2026 | npj Drug Discovery | [Benchmarking genome-wide association study causal gene prioritization for drug discovery](https://pubmed.ncbi.nlm.nih.gov/43034202/) |
+| 2026 | PSB | [Large language models identify causal genes in complex trait GWAS](https://pubmed.ncbi.nlm.nih.gov/41758162/) |
 | 2024 | American Journal of Human Genetics | [STIGMA: Single-cell tissue-specific gene prioritization using machine learning](https://pubmed.ncbi.nlm.nih.gov/38228144/) |
 | 2024 | Science Advances | [Phenome-wide identification of therapeutic genetic targets, leveraging knowledge graphs, graph neural networks, and UK Biobank data](https://pubmed.ncbi.nlm.nih.gov/38718126/) |
 | 2023 | Bioinformatics | [XGDAG: explainable gene-disease associations via graph neural networks](https://pubmed.ncbi.nlm.nih.gov/37531293/) |
@@ -129,7 +142,7 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 ## Pathway inference
 
-**Data**  [Reactome](https://reactome.org/) · [MSigDB](https://www.gsea-msigdb.org/gsea/msigdb/)
+**Data**  [Reactome](https://reactome.org/) · [MSigDB](https://www.gsea-msigdb.org/gsea/msigdb/) · [PathwayBench](https://github.com/FADHLyemen/PathwayBench)
 
 **Methods**  Rank-based enrichment or latent activity inference.
 
@@ -137,6 +150,8 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | Advanced Science | [SVP Maps Spatially Variable Functional Programs and Their Coupling in Spatial Transcriptomics](https://pubmed.ncbi.nlm.nih.gov/43037127/) · [Code](https://github.com/YuLab-SMU/SVP) |
+| 2026 | BMC Bioinformatics | <a id="method-pathwaybench"></a>[PathwayBench: a multi-criterion benchmark of pseudobulk pathway activity scoring methods reveals rank-window truncation as a two-sided mechanism of biological signal loss in single-cell RNA-seq](https://pubmed.ncbi.nlm.nih.gov/43107914/) · [Code](https://github.com/FADHLyemen/PathwayBench) |
 | 2026 | IEEE TCBB | [Effect Size-Driven Pathway Meta-Analysis for Gene Expression Data](https://pubmed.ncbi.nlm.nih.gov/41284422/) |
 | 2025 | Methods in Molecular Biology | [Functional Pathway Inference Analysis (FPIA)](https://pubmed.ncbi.nlm.nih.gov/40779112/) |
 | 2020 | Briefings in Bioinformatics | [Comprehensive and critical evaluation of individualized pathway activity measurement tools on pan-cancer data](https://pubmed.ncbi.nlm.nih.gov/30462155/) |

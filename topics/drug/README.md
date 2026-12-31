@@ -16,7 +16,7 @@ Compare random pairs with drug-disjoint, target-disjoint and both-disjoint test 
 
 <a id="tasks"></a>
 
-## 7 tasks · 16 data resources · 84 papers
+## 7 tasks · 16 data resources · 111 papers
 
 | Task | Inputs → outputs |
 | --- | --- |
@@ -25,7 +25,7 @@ Compare random pairs with drug-disjoint, target-disjoint and both-disjoint test 
 | [Molecular docking](#dock) | Protein structure and ligand → ranked poses |
 | [Drug–drug interaction](#ddi) | Two drugs → interaction type or recorded event |
 | [Drug repurposing](#repurpose) | Disease and evidence graph → ranked candidate drugs |
-| [Drug response](#response) | Compound and cell context → sensitivity or response curve |
+| [Drug response](#response) | Compound or drug pair and cell context → sensitivity, response curve or synergy |
 | [ADMET](#admet) | Compound → endpoint-specific label or measurement |
 
 The evaluation notes are starting points. For a published benchmark, follow its specified split and metric.
@@ -40,12 +40,16 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Define negative sampling and report unseen compound, unseen target and both-unseen settings separately. Pair average precision with prevalence.
 
+**Related methods**  [ADiT](#method-adit) · [FlexMol](../mol/README.md#method-flexmol)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Computer Methods in Biomechanics and Biomedical Engineering | [Deep contrastive learning method for drug-target interactions prediction](https://pubmed.ncbi.nlm.nih.gov/41744319/) |
 | 2026 | ICLR | [GRAM-DTI: Adaptive Multimodal Representation Learning for Drug–Target Interaction Prediction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/af2c2cc29f048742d1d51cf6cc4660cf-Abstract-Conference.html) |
 | 2026 | IEEE JBHI | [Adaptive Feature Selection With Hierarchical Learning for Drug-Target Interaction Prediction](https://pubmed.ncbi.nlm.nih.gov/41911134/) |
 | 2026 | IEEE JBHI | [FGMDTI: Fine-grained Multimodal Learning for Drug-Target Interaction Prediction via Bidirectional Cross-Attention](https://pubmed.ncbi.nlm.nih.gov/42848566/) |
+| 2026 | IEEE TCBB | <a id="method-mmb-dti"></a>[MMB-DTI: A Multimodal State Space Framework With Bidirectional Cross-Attention for Drug-Target Interaction Prediction](https://pubmed.ncbi.nlm.nih.gov/42932205/) |
+| 2026 | JCIM | <a id="method-biocmb-dti"></a>**BioCMB-DTI** · [Assessing Generalization in Drug-Target Interaction Prediction for Novel Targets and Natural Products](https://pubmed.ncbi.nlm.nih.gov/43200630/) |
 | 2026 | Molecular Informatics | [ADME-DTI: Augmented Deep Meta Ensemble for Drug-Target Interaction Prediction](https://pubmed.ncbi.nlm.nih.gov/42057604/) |
 | 2025 | AAAI | [R-DTI: Drug Target Interaction Prediction Based on Second-Order Relevance Exploration](https://ojs.aaai.org/index.php/AAAI/article/download/33909/36064) |
 | 2025 | ISMB/ECCB · Bioinformatics | [Top-DTI: integrating topological deep learning and large language models for drug–target interaction prediction](https://doi.org/10.1093/bioinformatics/btaf183) |
@@ -67,12 +71,21 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Hold out protein clusters and scaffold families. Keep endpoints and units separate. Report RMSE, Pearson and Spearman on identical pairs.
 
+[Compare pretrained models and access options](../../models/README.md#drug)
+
+**Related methods**  [Runs N' Poses](#method-runs-n-poses)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | ICLR | <a id="method-adit"></a>**ADiT** · [Towards All-Atom Foundation Models for Biomolecular Binding Affinity Prediction](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5fe1b43c882d746c187456eb4c8cdf52-Abstract-Conference.html) · [Code](https://github.com/VectorShi/ADiT) |
+| 2026 | ICML | <a id="method-terrabind"></a>[TerraBind: Fast and Accurate Binding Affinity Prediction through Coarse Structural Representations](https://proceedings.mlr.press/v306/rossi26a.html) |
 | 2026 | IEEE JBHI | [Geometric Deep Learning for Protein-Ligand Affinity Prediction With Hybrid Message Passing Strategies](https://pubmed.ncbi.nlm.nih.gov/40748800/) |
 | 2026 | IEEE TCBB | [KEPLA: A Knowledge-Enhanced Deep Learning Framework for Accurate Protein-Ligand Binding Affinity Prediction](https://pubmed.ncbi.nlm.nih.gov/42479529/) |
+| 2026 | JCIM | <a id="method-hifipl-bench"></a>[HiFiPL-Bench: A Fidelity-First and Bias-Aware Benchmark for Diagnosing Protein-Ligand Scoring Functions](https://pubmed.ncbi.nlm.nih.gov/43050306/) |
 | 2026 | JCIM | [MambaTransDTA: A Hybrid Mamba-Transformer Architecture for Accurate Drug-Target Binding Affinity Prediction](https://pubmed.ncbi.nlm.nih.gov/41406376/) |
 | 2025 | ACS Bio &amp; Med Chem Au | [PLAIG: Protein-Ligand Binding Affinity Prediction Using a Novel Interaction-Based Graph Neural Network Framework](https://pubmed.ncbi.nlm.nih.gov/40556781/) |
+| 2025 | Bioinformatics | <a id="method-imageplb"></a>**ImagePLB** · [An image-based protein–ligand binding representation learning framework via multi-level flexible dynamics trajectory pre-training](https://academic.oup.com/bioinformatics/article/41/10/btaf535/8262955) · [Code](https://github.com/HongxinXiang/ImagePLB) |
+| 2025 | bioRxiv | <a id="method-boltz-2"></a>[Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction](https://pubmed.ncbi.nlm.nih.gov/40667369/) · [Code](https://github.com/jwohlwend/boltz) |
 | 2025 | ICLR | [Rethinking the generalization of drug target affinity prediction algorithms via similarity aware evaluation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7172e147d916eef4cb1eb30016ce725f-Abstract-Conference.html) |
 | 2025 | ISMB/ECCB · Bioinformatics | [MixingDTA: improved drug–target affinity prediction by extending mixup with guilt-by-association](https://doi.org/10.1093/bioinformatics/btaf238) |
 | 2025 | NeurIPS | [DecoyDB: A Dataset for Graph Contrastive Learning in Protein-Ligand Binding Affinity Prediction](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5482008bd0d451bb3ec69f966c925704-Abstract-Datasets_and_Benchmarks_Track.html) |
@@ -98,9 +111,14 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  State whether the binding site is supplied. Separate similar receptors and report top-k symmetry-corrected RMSD success plus physical validity.
 
+**Related methods**  [Boltz-2](#method-boltz-2)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | ICLR | <a id="method-sigmadock"></a>[SigmaDock: Untwisting Molecular Docking with Fragment-Based SE(3) Diffusion](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4c1516dc8f1643c94d164a436ce8fe51-Abstract-Conference.html) · [Code](https://github.com/alvaroprat97/sigmadock) |
+| 2026 | JCIM | [Benchmarking Protein-Ligand Cofolding Models: Correct Ligand Placement Is Decoupled From Accurate Protein Conformation](https://pubmed.ncbi.nlm.nih.gov/43001918/) |
 | 2026 | JCIM | [DiffDock-Glide: A Hybrid Physics-Based and Data-Driven Approach to Molecular Docking](https://pubmed.ncbi.nlm.nih.gov/42023722/) |
+| 2026 | Nature Structural &amp; Molecular Biology | <a id="method-runs-n-poses"></a>**Runs N' Poses** · [Evaluating generalization in protein-ligand cofolding methods](https://pubmed.ncbi.nlm.nih.gov/42103936/) |
 | 2026 | The AAPS Journal | [Benchmarking Single-Pose Docking, Consensus Rescoring, and Supervised ML on the LIT-PCBA Library: A Critical Evaluation of DiffDock, AutoDock-GPU, GNINA, and DiffDock-NMDN](https://pubmed.ncbi.nlm.nih.gov/43167458/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [FlowDock: Geometric flow matching for generative protein–ligand docking and affinity prediction](https://doi.org/10.1093/bioinformatics/btaf187) |
 | 2025 | JCIM | [Normalized Protein-Ligand Distance Likelihood Score for End-to-End Blind Docking and Virtual Screening](https://pubmed.ncbi.nlm.nih.gov/39823352/) |
@@ -130,15 +148,22 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Evaluation**  Keep pair reversals together for symmetric labels. Hold out drugs for cold start and report per-event and macro average precision.
 
+**Related methods**  [DO-CoLM](../mol/README.md#method-do-colm) · [IGIB-ISE](../mol/README.md#method-igib-ise) · [ModuLM](../mol/README.md#method-modulm)
+
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Computational Biology and Chemistry | [RxPairEvid and GraphFusion: Multimodal pharmacovigilance and mechanistic knowledge-graph evidence for drug-drug interaction prediction](https://pubmed.ncbi.nlm.nih.gov/41946027/) |
+| 2026 | ECCB · Bioinformatics | [Tail-aware heterogeneous graph neural networks for multi-class drug-drug interaction prediction](https://pubmed.ncbi.nlm.nih.gov/42635203/) |
 | 2026 | IEEE JBHI | [LLM-DDI: Leveraging Large Language Models for Drug-Drug Interaction Prediction on Biomedical Knowledge Graph](https://pubmed.ncbi.nlm.nih.gov/40601466/) |
 | 2026 | IEEE JBHI | [MEDL-DDI: Example-Driven Learning With Multi-Source Features for Predicting Drug-Drug Interaction](https://pubmed.ncbi.nlm.nih.gov/41452686/) |
 | 2026 | IEEE TCBB | [CADGL: Context-Aware Deep Graph Learning for Predicting Drug-Drug Interactions](https://pubmed.ncbi.nlm.nih.gov/41849159/) |
+| 2026 | Information Fusion | <a id="method-imageddi"></a>[ImageDDI: Image-enhanced molecular motif sequence representation for drug–drug interaction prediction](https://www.sciencedirect.com/science/article/pii/S1566253525006463) · [Code](https://github.com/1hyq/ImageDDI) |
+| 2026 | Interdisciplinary Sciences, Computational Life Sciences | <a id="method-chemddi"></a>**ChemDDI** · [Enabling Drug-Drug Interaction Event Prediction with Multi-view-enhanced Chemical Structural Information](https://pubmed.ncbi.nlm.nih.gov/42189478/) · [Code](https://github.com/gejin-DLOU/ChemDDI) |
 | 2026 | Journal of Biomedical Informatics | [FG-DDI: Functional group-aware graph neural networks for drug-drug interaction prediction](https://pubmed.ncbi.nlm.nih.gov/41534605/) |
+| 2026 | Journal of Biomedical Informatics | <a id="method-hyho-ddi"></a>[HyHO-DDI: A hypergraph neural network for high-order Drug-Drug interaction prediction](https://pubmed.ncbi.nlm.nih.gov/42863777/) |
 | 2026 | Journal of Computational Biology | [Asymmetric Drug-Drug Interaction Prediction Based on Generative Adversarial Networks and Knowledge Graph](https://pubmed.ncbi.nlm.nih.gov/42206523/) |
 | 2026 | Pharmaceuticals | [Graph-Based Machine Learning for Predicting Drug-Drug Interactions: A Systematic Review](https://pubmed.ncbi.nlm.nih.gov/42653722/) |
+| 2025 | NeurIPS | <a id="method-s2vm"></a>**S²VM** · [Self-supervised Blending Structural Context of Visual Molecules for Robust Drug Interaction Prediction](https://proceedings.neurips.cc/paper_files/paper/2025/hash/c0ebffad509ae02bd60340690b1fdd5d-Abstract-Conference.html) · [Code](https://github.com/xiaomingaaa/S2VM) |
 | 2024 | AAAI | [MKG-FENN: A Multimodal Knowledge Graph Fused End-to-End Neural Network for Accurate Drug–Drug Interaction Prediction](https://ojs.aaai.org/index.php/AAAI/article/download/28887/29686) |
 | 2024 | IEEE JBHI | [Geometric Molecular Graph Representation Learning Model for Drug-Drug Interactions Prediction](https://pubmed.ncbi.nlm.nih.gov/39226203/) |
 | 2024 | IJCAI | [ZeroDDI: A Zero-Shot Drug-Drug Interaction Event Prediction Method with Semantic Enhanced Learning and Dual-modal Uniform Alignment](https://ijcai.org/proceedings/2024/671) |
@@ -158,12 +183,16 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | IEEE JBHI | <a id="method-billm-dr"></a>[BiLLM-DR: Bilinear LLM-Enhanced Heterogeneous Graph Learning for Drug Repositioning](https://pubmed.ncbi.nlm.nih.gov/43077392/) |
 | 2026 | IEEE TCBB | [A Knowledge Graph-Driven Multimodal Framework for Drug-Disease Association Prediction](https://pubmed.ncbi.nlm.nih.gov/42611652/) |
+| 2026 | IJCAI | <a id="method-diam"></a>[DIAM: Adaptive Drug Repositioning with Decoupled Biological Mechanism and Instance-Aware Modulation](https://ijcai.org/proceedings/2026/773) |
+| 2026 | Neural Networks | <a id="method-trance"></a>[TraNce: Type-aware hypergraph neural network with biological mediators for drug repositioning](https://pubmed.ncbi.nlm.nih.gov/42398484/) · [Code](https://github.com/OleCui/paper_TraNce) |
 | 2025 | Computational Biology and Chemistry | [Knowledge graph applications and multi-relation learning for drug repurposing: A scoping review](https://pubmed.ncbi.nlm.nih.gov/39914071/) |
 | 2025 | Computers in Biology and Medicine | [The use of knowledge graphs for drug repurposing: From classical machine learning algorithms to graph neural networks](https://pubmed.ncbi.nlm.nih.gov/40784078/) |
 | 2025 | KDD | [K-Paths: Reasoning over Graph Paths for Drug Repurposing and Drug Interaction Prediction](https://doi.org/10.1145/3711896.3737011) |
 | 2024 | Annual Review of Biomedical Data Science | [Computational Approaches to Drug Repurposing: Methods, Challenges, and Opportunities](https://pubmed.ncbi.nlm.nih.gov/38598857/) |
 | 2024 | Bioinformatics | [HGTDR: Advancing drug repurposing with heterogeneous graph transformers](https://pubmed.ncbi.nlm.nih.gov/38913860/) |
+| 2024 | Communications Biology | <a id="method-sphn-vda"></a>**SpHN-VDA** · [A spatial hierarchical network learning framework for drug repositioning allowing interpretation from macro to micro scale](https://pubmed.ncbi.nlm.nih.gov/39478146/) · [Code](https://github.com/MrPhil/SpHN-VDA) |
 | 2024 | JCIM | [EKGDR: An End-to-End Knowledge Graph-Based Method for Computational Drug Repurposing](https://pubmed.ncbi.nlm.nih.gov/38483449/) |
 | 2024 | Nature Medicine | [A foundation model for clinician-centered drug repurposing](https://pubmed.ncbi.nlm.nih.gov/39322717/) · [Code](https://github.com/mims-harvard/TxGNN) |
 | 2020 | Health Informatics Journal | [Knowledge-driven drug repurposing using a comprehensive drug knowledge graph](https://pubmed.ncbi.nlm.nih.gov/32674665/) |
@@ -178,11 +207,16 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 **Methods**  Drug and cell means, ridge regression and interaction model.
 
-**Evaluation**  Compare unseen-drug and unseen-cell-line splits. Report RMSE and within-drug correlation. Keep response scale and assay duration fixed.
+**Evaluation**  Compare unseen-drug and unseen-cell-line splits. Report RMSE and within-drug correlation. Keep response scale and assay duration fixed. For synergy, group reversed pairs and specify the reference model.
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
 | 2026 | Bioinformatics | [Auditing Pretraining Label Exposure and Simple Baselines in Cell-Line-Blind Drug Response Prediction](https://pubmed.ncbi.nlm.nih.gov/43182983/) |
+| 2026 | Briefings in Bioinformatics | [Interpretable anticancer drug response prediction in cell lines with tissue-specific gene weighting](https://pubmed.ncbi.nlm.nih.gov/43084576/) · [Code](https://github.com/born-june04/drug-response-prediction) |
+| 2026 | IEEE JBHI | <a id="method-info-drp"></a>[InFo-DRP: Integrating Invariant Learning and Foundation Representations for Unseen Drug Response Prediction](https://pubmed.ncbi.nlm.nih.gov/42848560/) |
+| 2026 | IJCAI | <a id="method-gbd-drp"></a>[GBD-DRP: Generalizable Bias-Disentangled Learning for Drug Response Prediction with Missing Modalities](https://www.ijcai.org/proceedings/2026/587) |
+| 2026 | KDD | <a id="method-diffpro"></a>[DiffPro: Decoupled Generative Prior with Diffusion Models for Efficient Few-Shot Drug Synergy Prediction](https://doi.org/10.1145/3770855.3818930) · [Code](https://github.com/jdisud/diffpro) |
+| 2026 | PLOS Computational Biology | [Monotherapy cancer drug-blind response prediction is limited to intraclass generalization](https://pubmed.ncbi.nlm.nih.gov/42018603/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [Understanding the sources of performance in deep drug response models reveals insights and improvements](https://doi.org/10.1093/bioinformatics/btaf255) |
 | 2024 | ICML | [Predicting Dose-Response Curves with Deep Neural Networks](https://proceedings.mlr.press/v235/alonso-campana24a.html) |
 | 2023 | Briefings in Bioinformatics | [A systematic assessment of deep learning methods for drug response prediction: from in vitro to clinical applications](https://pubmed.ncbi.nlm.nih.gov/36575826/) |
@@ -204,6 +238,9 @@ The evaluation notes are starting points. For a published benchmark, follow its 
 
 | Year | Venue | Selected papers |
 | --- | --- | --- |
+| 2026 | ACS Omega | [Mixture-of-Prompts for Parameter-Efficient ADMET Prediction](https://pubmed.ncbi.nlm.nih.gov/43135134/) |
+| 2026 | Bioinformatics | <a id="method-trimole-hybrid"></a>**Trimole-Hybrid** · [Task-wise model selection for heterogeneous ADMET prediction](https://pubmed.ncbi.nlm.nih.gov/43199787/) · [Code](https://github.com/dchen0212/trimole_hybrid) |
+| 2026 | IEEE JBHI | <a id="method-multimol"></a>**MultiMol** · [A Multi-Modal Cyclic Peptide Representation Learning Framework for Membrane Permeability Prediction](https://pubmed.ncbi.nlm.nih.gov/42525940/) · [Code](https://github.com/chaoxiuxiu/multi-mol) |
 | 2026 | Journal of Computer-aided Molecular Design | [ADMET-vault: an interactive framework for real-time ADMET prediction and molecular optimization](https://pubmed.ncbi.nlm.nih.gov/42185606/) |
 | 2025 | ISMB/ECCB · Bioinformatics | [ADME-drug-likeness: enriching molecular foundation models via pharmacokinetics-guided multi-task learning for drug-likeness prediction](https://doi.org/10.1093/bioinformatics/btaf259) |
 | 2025 | JCIM | [Data Scaling and Generalization Insights for Medicinal Chemistry Deep Learning Models](https://pubmed.ncbi.nlm.nih.gov/40454949/) |
