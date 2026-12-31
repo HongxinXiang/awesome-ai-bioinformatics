@@ -1,0 +1,13 @@
+domain	input	prediction	holdout
+mol	Molecular graphs	Property or conformer	Scaffold
+protein	Sequences and structures	Function or fold	Homology cluster
+dna	Genomic intervals	Regulatory activity	Chromosome
+rna	Transcripts	Base pairs or splice sites	RNA family
+cell	Single-cell counts	Cell identity or response	Donor or perturbation
+drug	Compounds and targets	Affinity or sensitivity	Drug or target
+spatial	Counts and coordinates	Tissue domains	Specimen
+multi	Paired assays	Missing measurements	Individual
+ms	Fragment spectra	Analyte identity	Compound
+image	Microscopy and slides	Masks or slide labels	Patient or plate
+network	Nodes and relations	Missing associations	Entity or time
+llm	Articles and questions	Ranked evidence	Document or time

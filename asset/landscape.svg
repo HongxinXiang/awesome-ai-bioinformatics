@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="755" viewBox="0 0 1120 755" role="img" aria-labelledby="title desc">
+<title id="title">From biological data to an evaluation split</title>
+<desc id="desc">One example prediction and unit to hold out per field. See the task guides for alternative protocols.</desc>
+<rect width="1120" height="755" rx="18" fill="#102c3a"/>
+<g font-family="Inter,Arial,sans-serif">
+<text x="34" y="48" fill="#ffffff" font-size="30" font-weight="700">What should the model generalize to?</text>
+<text x="35" y="79" fill="#bcd5de" font-size="18" font-weight="400">One example per field. Choose the holdout unit before you compare models.</text>
+<text x="35" y="123" fill="#80e2c9" font-size="16" font-weight="700">FIELD</text>
+<text x="271" y="123" fill="#80e2c9" font-size="16" font-weight="700">INPUT</text>
+<text x="568" y="123" fill="#80e2c9" font-size="16" font-weight="700">PREDICTION</text>
+<text x="875" y="123" fill="#80e2c9" font-size="16" font-weight="700">HOLD OUT</text>
+<rect x="18" y="142" width="1084" height="46" rx="6" fill="#193c4c"/>
+<text x="35" y="172" fill="#80e2c9" font-size="16" font-weight="600">01</text>
+<text x="76" y="172" fill="#ffffff" font-size="18" font-weight="600">Molecules</text>
+<text x="271" y="172" fill="#eaf4f5" font-size="18" font-weight="400">Molecular graphs</text>
+<path d="M518 165h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="172" fill="#eaf4f5" font-size="18" font-weight="400">Property or conformer</text>
+<text x="875" y="172" fill="#ffce91" font-size="18" font-weight="400">Scaffold</text>
+<text x="35" y="219" fill="#80e2c9" font-size="16" font-weight="600">02</text>
+<text x="76" y="219" fill="#ffffff" font-size="18" font-weight="600">Proteins</text>
+<text x="271" y="219" fill="#eaf4f5" font-size="18" font-weight="400">Sequences and structures</text>
+<path d="M518 212h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="219" fill="#eaf4f5" font-size="18" font-weight="400">Function or fold</text>
+<text x="875" y="219" fill="#ffce91" font-size="18" font-weight="400">Homology cluster</text>
+<rect x="18" y="236" width="1084" height="46" rx="6" fill="#193c4c"/>
+<text x="35" y="266" fill="#80e2c9" font-size="16" font-weight="600">03</text>
+<text x="76" y="266" fill="#ffffff" font-size="18" font-weight="600">Genomics</text>
+<text x="271" y="266" fill="#eaf4f5" font-size="18" font-weight="400">Genomic intervals</text>
+<path d="M518 259h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="266" fill="#eaf4f5" font-size="18" font-weight="400">Regulatory activity</text>
+<text x="875" y="266" fill="#ffce91" font-size="18" font-weight="400">Chromosome</text>
+<text x="35" y="313" fill="#80e2c9" font-size="16" font-weight="600">04</text>
+<text x="76" y="313" fill="#ffffff" font-size="18" font-weight="600">RNA</text>
+<text x="271" y="313" fill="#eaf4f5" font-size="18" font-weight="400">Transcripts</text>
+<path d="M518 306h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="313" fill="#eaf4f5" font-size="18" font-weight="400">Base pairs or splice sites</text>
+<text x="875" y="313" fill="#ffce91" font-size="18" font-weight="400">RNA family</text>
+<rect x="18" y="330" width="1084" height="46" rx="6" fill="#193c4c"/>
+<text x="35" y="360" fill="#80e2c9" font-size="16" font-weight="600">05</text>
+<text x="76" y="360" fill="#ffffff" font-size="18" font-weight="600">Single cells</text>
+<text x="271" y="360" fill="#eaf4f5" font-size="18" font-weight="400">Single-cell counts</text>
+<path d="M518 353h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="360" fill="#eaf4f5" font-size="18" font-weight="400">Cell identity or response</text>
+<text x="875" y="360" fill="#ffce91" font-size="18" font-weight="400">Donor or perturbation</text>
+<text x="35" y="407" fill="#80e2c9" font-size="16" font-weight="600">06</text>
+<text x="76" y="407" fill="#ffffff" font-size="18" font-weight="600">Drug discovery</text>
+<text x="271" y="407" fill="#eaf4f5" font-size="18" font-weight="400">Compounds and targets</text>
+<path d="M518 400h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="407" fill="#eaf4f5" font-size="18" font-weight="400">Affinity or sensitivity</text>
+<text x="875" y="407" fill="#ffce91" font-size="18" font-weight="400">Drug or target</text>
+<rect x="18" y="424" width="1084" height="46" rx="6" fill="#193c4c"/>
+<text x="35" y="454" fill="#80e2c9" font-size="16" font-weight="600">07</text>
+<text x="76" y="454" fill="#ffffff" font-size="18" font-weight="600">Spatial omics</text>
+<text x="271" y="454" fill="#eaf4f5" font-size="18" font-weight="400">Counts and coordinates</text>
+<path d="M518 447h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="454" fill="#eaf4f5" font-size="18" font-weight="400">Tissue domains</text>
+<text x="875" y="454" fill="#ffce91" font-size="18" font-weight="400">Specimen</text>
+<text x="35" y="501" fill="#80e2c9" font-size="16" font-weight="600">08</text>
+<text x="76" y="501" fill="#ffffff" font-size="18" font-weight="600">Multi-omics</text>
+<text x="271" y="501" fill="#eaf4f5" font-size="18" font-weight="400">Paired assays</text>
+<path d="M518 494h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="501" fill="#eaf4f5" font-size="18" font-weight="400">Missing measurements</text>
+<text x="875" y="501" fill="#ffce91" font-size="18" font-weight="400">Individual</text>
+<rect x="18" y="518" width="1084" height="46" rx="6" fill="#193c4c"/>
+<text x="35" y="548" fill="#80e2c9" font-size="16" font-weight="600">09</text>
+<text x="76" y="548" fill="#ffffff" font-size="18" font-weight="600">Mass spectra</text>
+<text x="271" y="548" fill="#eaf4f5" font-size="18" font-weight="400">Fragment spectra</text>
+<path d="M518 541h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="548" fill="#eaf4f5" font-size="18" font-weight="400">Analyte identity</text>
+<text x="875" y="548" fill="#ffce91" font-size="18" font-weight="400">Compound</text>
+<text x="35" y="595" fill="#80e2c9" font-size="16" font-weight="600">10</text>
+<text x="76" y="595" fill="#ffffff" font-size="18" font-weight="600">Imaging</text>
+<text x="271" y="595" fill="#eaf4f5" font-size="18" font-weight="400">Microscopy and slides</text>
+<path d="M518 588h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="595" fill="#eaf4f5" font-size="18" font-weight="400">Masks or slide labels</text>
+<text x="875" y="595" fill="#ffce91" font-size="18" font-weight="400">Patient or plate</text>
+<rect x="18" y="612" width="1084" height="46" rx="6" fill="#193c4c"/>
+<text x="35" y="642" fill="#80e2c9" font-size="16" font-weight="600">11</text>
+<text x="76" y="642" fill="#ffffff" font-size="18" font-weight="600">Networks</text>
+<text x="271" y="642" fill="#eaf4f5" font-size="18" font-weight="400">Nodes and relations</text>
+<path d="M518 635h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="642" fill="#eaf4f5" font-size="18" font-weight="400">Missing associations</text>
+<text x="875" y="642" fill="#ffce91" font-size="18" font-weight="400">Entity or time</text>
+<text x="35" y="689" fill="#80e2c9" font-size="16" font-weight="600">12</text>
+<text x="76" y="689" fill="#ffffff" font-size="18" font-weight="600">Language models</text>
+<text x="271" y="689" fill="#eaf4f5" font-size="18" font-weight="400">Articles and questions</text>
+<path d="M518 682h20m-6 -6l6 6 -6 6" stroke="#80e2c9" stroke-width="2" fill="none"/>
+<text x="568" y="689" fill="#eaf4f5" font-size="18" font-weight="400">Ranked evidence</text>
+<text x="875" y="689" fill="#ffce91" font-size="18" font-weight="400">Document or time</text>
+</g></svg>

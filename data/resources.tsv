@@ -1,0 +1,67 @@
+group	name	url	use
+Learn the field	Molecular Biology of the Cell	https://www.ncbi.nlm.nih.gov/books/NBK21054/	Read the chapters on DNA, RNA and proteins before choosing a target variable.
+Learn the field	EMBL-EBI Training	https://www.ebi.ac.uk/training/	Work through a database-specific tutorial and save an accession.
+Learn the field	Rosalind	https://rosalind.info/	Practice sequence algorithms with small examples.
+Learn the field	Bioinformatics Algorithms	https://www.bioinformaticsalgorithms.org/	Connect dynamic programming and graphs to sequence problems.
+Learn the field	Galaxy Training Network	https://training.galaxyproject.org/	Follow an annotated analysis with example data.
+Learn the field	Software Carpentry	https://software-carpentry.org/lessons/	Learn version control, scripting and reusable analysis.
+Learn the field	Data Carpentry Genomics	https://datacarpentry.org/genomics-workshop/	Practice organizing files and tracking provenance.
+Learn the field	StatQuest	https://statquest.org/video-index/	Review classification, regression and evaluation.
+Machine learning	Dive into Deep Learning	https://d2l.ai/	Compare linear predictors with convolution and attention.
+Machine learning	Stanford CS224W	https://web.stanford.edu/class/cs224w/	Study graph representation learning and link prediction.
+Machine learning	Geometric Deep Learning	https://geometricdeeplearning.com/	Relate data symmetries to model architecture.
+Machine learning	e3nn	https://docs.e3nn.org/	Check equivariance numerically for a 3D model.
+Machine learning	PyTorch Geometric	https://pytorch-geometric.readthedocs.io/	Build graph batches and inspect edge directions.
+Machine learning	scikit-learn evaluation	https://scikit-learn.org/stable/modules/model_evaluation.html	Choose metrics and distinguish averaging conventions.
+Machine learning	scikit-learn cross-validation	https://scikit-learn.org/stable/modules/cross_validation.html	Use grouped splits for donors, scaffolds or families.
+Machine learning	Hugging Face LLM course	https://huggingface.co/learn/llm-course/	Study tokenization, adaptation and model cards.
+Machine learning	PyTorch tutorials	https://pytorch.org/tutorials/	Start with data loading and a complete training loop.
+Machine learning	Diffusion models at CVPR 2022	https://cvpr2022-tutorial-diffusion-models.github.io/	Study diffusion objectives and sampling.
+Molecules and drugs	RDKit	https://www.rdkit.org/docs/GettingStartedInPython.html	Inspect parsing failures and compute fingerprints.
+Molecules and drugs	DeepChem	https://deepchem.io/tutorials/	Load benchmarks and inspect dataset splits.
+Molecules and drugs	Chemprop	https://chemprop.readthedocs.io/	Fit a message-passing predictor on molecules.
+Molecules and drugs	Therapeutics Data Commons	https://tdcommons.ai/	Read task definitions and compare benchmark settings.
+Molecules and drugs	Open Babel	https://openbabel.org/docs/	Check how conversion affects stereochemistry.
+Molecules and drugs	DATAMol	https://docs.datamol.io/	Build repeatable structure standardization steps.
+Molecules and drugs	SELFIES	https://github.com/aspuru-guzik-group/selfies	Compare molecular string representations.
+Structure and sequence	Biopython	https://biopython.org/wiki/Documentation	Parse sequences, alignments and structure files.
+Structure and sequence	PDB-101	https://pdb101.rcsb.org/	Read structure records and interpret assemblies.
+Structure and sequence	Mol*	https://molstar.org/	Inspect coordinates, ligands and missing residues.
+Structure and sequence	Biotite	https://www.biotite-python.org/	Work with annotated atom arrays and sequence data.
+Structure and sequence	MDTraj	https://mdtraj.org/	Compute distances and align trajectories.
+Structure and sequence	MDAnalysis	https://userguide.mdanalysis.org/	Select atoms and compare structural ensembles.
+Structure and sequence	ViennaRNA	https://viennarna.readthedocs.io/	Compare predicted RNA folds to thermodynamic baselines.
+Structure and sequence	UCSC Genome Browser	https://genome.ucsc.edu/	Inspect tracks and confirm the reference assembly.
+Structure and sequence	BEDTools	https://bedtools.readthedocs.io/	Audit interval overlap between genomic partitions.
+Structure and sequence	pysam	https://pysam.readthedocs.io/	Read indexed alignment and variant files.
+Structure and sequence	Bioconductor	https://bioconductor.org/learn/	Understand genomic ranges and expression containers.
+Structure and sequence	IGV	https://igv.org/	Visually check loci and signal tracks.
+Cells and tissues	Single-cell best practices	https://www.sc-best-practices.org/	Read the data quality and integration chapters.
+Cells and tissues	Orchestrating Single-Cell Analysis	https://bioconductor.org/books/release/OSCA/	Follow a complete analysis in R.
+Cells and tissues	Scanpy	https://scanpy.readthedocs.io/	Inspect raw counts, normalized values and neighbors.
+Cells and tissues	AnnData	https://anndata.readthedocs.io/	Check the meanings of layers, obs, var and obsm.
+Cells and tissues	Seurat	https://satijalab.org/seurat/	Learn label transfer and multimodal analysis.
+Cells and tissues	scvi-tools	https://docs.scvi-tools.org/	Use probabilistic models for count data.
+Cells and tissues	Squidpy	https://squidpy.readthedocs.io/	Build spatial graphs from coordinates.
+Cells and tissues	SpatialData	https://spatialdata.scverse.org/	Link coordinate systems, tables and images.
+Cells and tissues	MuData	https://mudata.readthedocs.io/	Represent multiple assays with partially shared observations.
+Imaging and spectra	napari	https://napari.org/	Overlay masks and tracks on source images.
+Imaging and spectra	CellProfiler	https://cellprofiler.org/	Extract morphology features and compare plates.
+Imaging and spectra	Fiji	https://imagej.net/software/fiji/	Check pixel calibration and channel order.
+Imaging and spectra	BioImage Model Zoo	https://bioimage.io/	Inspect input normalization and output conventions.
+Imaging and spectra	OpenSlide	https://openslide.org/	Read patches at fixed physical resolution.
+Imaging and spectra	OpenMS	https://openms.de/	Explore chromatography and mass spectra.
+Imaging and spectra	matchms	https://matchms.readthedocs.io/	Normalize and compare fragmentation spectra.
+Imaging and spectra	Pyteomics	https://pyteomics.readthedocs.io/	Read proteomics formats with explicit units.
+Imaging and spectra	ProteoWizard	https://proteowizard.sourceforge.io/	Convert instrument files and keep acquisition metadata.
+Networks and literature	NetworkX	https://networkx.org/	Test graph baselines on a small subgraph.
+Networks and literature	Cytoscape	https://cytoscape.org/	Inspect networks and overlay evidence types.
+Networks and literature	GSEApy	https://gseapy.readthedocs.io/	Run enrichment with a declared gene universe.
+Networks and literature	Europe PMC	https://europepmc.org/	Look up publications, IDs and open text.
+Networks and literature	PubTator 3.0	https://www.ncbi.nlm.nih.gov/research/pubtator3/	Review normalized entities in biomedical text.
+Networks and literature	scispaCy	https://allenai.github.io/scispacy/	Test biomedical named-entity recognition.
+Networks and literature	Sentence Transformers	https://sbert.net/	Implement a dense retrieval baseline.
+Reproducibility	Snakemake	https://snakemake.readthedocs.io/	Declare analysis inputs, outputs and dependencies.
+Reproducibility	Nextflow	https://www.nextflow.io/docs/latest/	Define portable processes and capture versions.
+Reproducibility	FAIR principles	https://www.go-fair.org/fair-principles/	Review how others can identify and reuse data.
+Reproducibility	Data Version Control	https://dvc.org/doc	Track dataset revisions alongside code.

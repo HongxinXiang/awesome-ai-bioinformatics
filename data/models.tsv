@@ -1,0 +1,67 @@
+name	architecture	parameters	training	paper	access	weights
+ChemBERTa-2	RoBERTa	—	77M PubChem SMILES	https://arxiv.org/abs/2209.01712	Card	https://huggingface.co/DeepChem/ChemBERTa-77M-MLM
+MoLFormer-XL	Linear attention	—	PubChem and ZINC SMILES	https://www.nature.com/articles/s42256-022-00580-7	Card	https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct
+GROVER	Graph Transformer	100M (large)	11M molecules	https://proceedings.neurips.cc/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html	Guide	https://github.com/tencent-ailab/grover
+Uni-Mol	3D Transformer	—	209M molecular conformations	https://openreview.net/forum?id=6K2RM6wVqKu	Collection	https://huggingface.co/dptech/Uni-Mol-Models
+ImageMol	ResNet	—	10M molecular images	https://www.nature.com/articles/s42256-022-00557-6	Guide	https://github.com/HongxinXiang/ImageMol
+MolCLR	GCN or GIN	—	10M molecular graphs	https://www.nature.com/articles/s42256-022-00447-x	Guide	https://github.com/yuyangw/MolCLR
+GraphMVP	2D and 3D encoders	—	GEOM conformers and graphs	https://openreview.net/forum?id=xQUe1pOKPam	Guide	https://github.com/chao1224/GraphMVP
+MoleculeSTM	Structure–text encoders	—	PubChemSTM	https://www.nature.com/articles/s42256-023-00759-6	Card	https://huggingface.co/chao1224/MoleculeSTM
+MolT5	T5	220M (base)	C4 text and ZINC strings	https://aclanthology.org/2022.emnlp-main.26/	Card	https://huggingface.co/laituan245/molt5-base
+ESM-1b	Transformer	650M	UniRef50 sequences	https://pubmed.ncbi.nlm.nih.gov/33876751/	Card	https://huggingface.co/facebook/esm1b_t33_650M_UR50S
+ESM-2	Transformer	650M example	UniRef clusters	https://pubmed.ncbi.nlm.nih.gov/36927031/	Card	https://huggingface.co/facebook/esm2_t33_650M_UR50D
+ESM-1v	Transformer	650M per member	UniRef90	https://proceedings.neurips.cc/paper_files/paper/2021/file/f51338d736f95dd42427296047067694-Paper.pdf	Card	https://huggingface.co/facebook/esm1v_t33_650M_UR90S_1
+MSA Transformer	Axial attention	100M	Protein alignments	https://proceedings.mlr.press/v139/rao21a.html	Guide	https://github.com/facebookresearch/esm
+ProtBert	BERT	—	UniRef100	https://doi.org/10.1109/TPAMI.2021.3095381	Card	https://huggingface.co/Rostlab/prot_bert
+ProtT5	T5	3B (full XL)	BFD then UniRef50	https://doi.org/10.1109/TPAMI.2021.3095381	Card	https://huggingface.co/Rostlab/prot_t5_xl_uniref50
+Ankh	Encoder–decoder	—	UniRef50	https://arxiv.org/abs/2301.06568	Card	https://huggingface.co/ElnaggarLab/ankh-base
+ProteinBERT	Local and global attention	—	UniRef90 and GO labels	https://pubmed.ncbi.nlm.nih.gov/35020807/	Guide	https://github.com/nadavbra/protein_bert
+SaProt	Structure-aware Transformer	650M	Amino acid and Foldseek tokens	https://openreview.net/forum?id=6MRm3G4NiU	Card	https://huggingface.co/westlake-repl/SaProt_650M_AF2
+GearNet	Relational GNN	—	Protein structure graphs	https://openreview.net/forum?id=to3qCB3tOh9	Guide	https://github.com/DeepGraphLearning/GearNet
+DNABERT	k-mer BERT	—	Human reference genome	https://pubmed.ncbi.nlm.nih.gov/33538820/	Card	https://huggingface.co/zhihan1996/DNA_bert_6
+DNABERT-2	BPE Transformer	117M	Multispecies DNA	https://openreview.net/forum?id=oMLQB4EZE1	Card	https://huggingface.co/zhihan1996/DNABERT-2-117M
+Nucleotide Transformer	Transformer	500M (v2)	Multispecies genomes	https://pubmed.ncbi.nlm.nih.gov/39609566/	Card	https://huggingface.co/InstaDeepAI/nucleotide-transformer-v2-500m-multi-species
+HyenaDNA	Hyena	—	Human reference sequence	https://proceedings.neurips.cc/paper_files/paper/2023/hash/86ab6927ee4ae9bde4247793c46797c7-Abstract.html	Card	https://huggingface.co/LongSafari/hyenadna-large-1m-seqlen
+Caduceus	Bidirectional state space	—	Human reference sequence	https://proceedings.mlr.press/v235/schiff24a.html	Card	https://huggingface.co/kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16
+GENA-LM	BPE Transformer	—	Human and multispecies DNA	https://pubmed.ncbi.nlm.nih.gov/39817513/	Card	https://huggingface.co/AIRI-Institute/gena-lm-bert-base
+GROVER (DNA)	BPE Transformer	—	Human genome	https://www.nature.com/articles/s42256-024-00872-0	Card	https://huggingface.co/PoetschLab/GROVER
+DNABERT-S	Contrastive encoder	—	Multispecies genomic segments	https://pubmed.ncbi.nlm.nih.gov/40662791/	Card	https://huggingface.co/zhihan1996/DNABERT-S
+Enformer	CNN and attention	—	Human and mouse regulatory tracks	https://www.nature.com/articles/s41592-021-01252-x	Guide	https://github.com/google-deepmind/deepmind-research/tree/master/enformer
+AlphaGenome	Multiscale sequence model	—	Human and mouse functional assays	https://pubmed.ncbi.nlm.nih.gov/41606153/	Terms	https://huggingface.co/google/alphagenome-fold-1
+RNA-FM	Transformer	—	23M noncoding RNAs	https://arxiv.org/abs/2204.00300	Guide	https://github.com/ml4bio/RNA-FM
+RiNALMo	Transformer	650M (giga)	36M noncoding RNAs	https://pubmed.ncbi.nlm.nih.gov/40593636/	Archive	https://zenodo.org/records/15043668
+RNAErnie	Motif-aware Transformer	—	Noncoding RNA families	https://www.nature.com/articles/s42256-024-00836-4	Guide	https://github.com/CatIIIIIIII/RNAErnie
+RNA-MSM	MSA Transformer	—	RNA alignments	https://pubmed.ncbi.nlm.nih.gov/37941140/	Guide	https://github.com/yikunpku/RNA-MSM
+RNABERT	BERT	—	RNA sequences and structural alignments	https://pubmed.ncbi.nlm.nih.gov/35211670/	Guide	https://github.com/mana438/RNABERT
+SpliceBERT	Transformer	—	Transcripts from 72 vertebrates	https://pubmed.ncbi.nlm.nih.gov/38605640/	Archive	https://zenodo.org/records/7995778
+Geneformer	Rank-value Transformer	—	Human transcriptomes (original release)	https://pubmed.ncbi.nlm.nih.gov/37258680/	Card	https://huggingface.co/ctheodoris/Geneformer
+scGPT	Transformer	—	33M human cells	https://www.nature.com/articles/s41592-024-02201-0	Guide	https://github.com/bowang-lab/scGPT
+scFoundation	Asymmetric Transformer	100M	Over 50M human cells	https://www.nature.com/articles/s41592-024-02305-7	Guide	https://github.com/biomap-research/scFoundation
+UCE	Transformer	—	Multispecies single-cell atlases	https://www.nature.com/articles/s41586-026-10689-z	Guide	https://github.com/snap-stanford/UCE
+GenePT	Text-derived embeddings	—	Gene summaries	https://www.nature.com/articles/s41551-024-01284-6	Embeddings	https://zenodo.org/records/10833191
+scBERT	Performer	—	Human single-cell expression	https://www.nature.com/articles/s42256-022-00534-z	Guide	https://github.com/TencentAILabHealthcare/scBERT
+CellPLM	Cell-level Transformer	—	Dissociated cells and spatial profiles	https://openreview.net/forum?id=BKXvPDekud	Guide	https://github.com/OmicsML/CellPLM
+scPRINT	Transformer	—	50M cell profiles	https://www.nature.com/articles/s41467-025-58699-1	Guide	https://github.com/cantinilab/scPRINT
+Cell2Sentence	Language model	—	Ranked gene sentences	https://proceedings.mlr.press/v235/levine24a.html	Collection	https://huggingface.co/collections/vandijklab/cell2sentence-models
+TranscriptFormer	Autoregressive Transformer	—	Cross-species transcriptomes	https://pubmed.ncbi.nlm.nih.gov/42096520/	Guide	https://github.com/czi-ai/TranscriptFormer
+UNI	ViT-L	307M	Histology patches	https://www.nature.com/articles/s41591-024-02857-3	Terms	https://huggingface.co/MahmoodLab/UNI
+CONCH	Image–text encoder	—	Histology image–caption pairs	https://www.nature.com/articles/s41591-024-02856-4	Terms	https://huggingface.co/MahmoodLab/CONCH
+Virchow	ViT-H	632M	Whole-slide image tiles	https://pubmed.ncbi.nlm.nih.gov/39039250/	Terms	https://huggingface.co/paige-ai/Virchow
+Prov-GigaPath	Tile and slide encoders	—	Whole slides and image tiles	https://pubmed.ncbi.nlm.nih.gov/38778098/	Terms	https://huggingface.co/prov-gigapath/prov-gigapath
+Phikon	ViT-B	—	TCGA slide tiles	https://doi.org/10.1101/2023.07.21.23292757	Card	https://huggingface.co/owkin/phikon
+PLIP	CLIP	—	Pathology images and captions	https://www.nature.com/articles/s41591-023-02504-3	Card	https://huggingface.co/vinid/plip
+BioBERT	BERT	—	PubMed abstracts and PMC text	https://pubmed.ncbi.nlm.nih.gov/31501885/	Card	https://huggingface.co/dmis-lab/biobert-v1.1
+PubMedBERT / BiomedBERT	BERT	—	PubMed abstracts and full text	https://arxiv.org/abs/2007.15779	Card	https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext
+BioGPT	GPT	347M	PubMed abstracts	https://pubmed.ncbi.nlm.nih.gov/36156661/	Card	https://huggingface.co/microsoft/biogpt
+BioMedLM	Causal Transformer	2.7B	PubMed abstracts and full text	https://arxiv.org/abs/2403.18421	Card	https://huggingface.co/stanford-crfm/BioMedLM
+SciBERT	BERT	—	Scientific papers	https://aclanthology.org/D19-1371/	Card	https://huggingface.co/allenai/scibert_scivocab_uncased
+SapBERT	Synonym-aligned encoder	—	UMLS synonyms	https://aclanthology.org/2021.naacl-main.334/	Card	https://huggingface.co/cambridgeltl/SapBERT-from-PubMedBERT-fulltext
+MedCPT	Dual encoder and reranker	—	PubMed query and click data	https://pubmed.ncbi.nlm.nih.gov/37930897/	Card	https://huggingface.co/ncbi/MedCPT-Query-Encoder
+SPECTER2	Citation-trained encoder	—	Scientific documents and citations	https://aclanthology.org/2023.emnlp-main.338/	Card	https://huggingface.co/allenai/specter2
+BioLinkBERT	Link-aware BERT	—	PubMed citation graph and text	https://aclanthology.org/2022.acl-long.551/	Card	https://huggingface.co/michiyasunaga/BioLinkBERT-base
+BiomedCLIP	Image–text encoder	—	PMC figure–caption pairs	https://pubmed.ncbi.nlm.nih.gov/42932457/	Card	https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+DreaMS	Transformer	—	Tandem mass spectra	https://www.nature.com/articles/s41587-025-02663-3	Card	https://huggingface.co/roman-bushuiev/DreaMS
+MS2DeepScore	Siamese network	—	Annotated spectral pairs	https://pubmed.ncbi.nlm.nih.gov/34715914/	Guide	https://github.com/matchms/ms2deepscore
+Nicheformer	Transformer	—	Spatial and dissociated cell profiles	https://www.nature.com/articles/s41592-025-02814-z	Card	https://huggingface.co/theislab/Nicheformer
+Evo 2	StripedHyena 2	7B and 40B	Multispecies genomic sequence	https://www.nature.com/articles/s41586-026-10176-5	Guide	https://github.com/arcinstitute/evo2
+ProGen2	Causal Transformer	—	Protein sequences	https://pubmed.ncbi.nlm.nih.gov/37909046/	Guide	https://github.com/salesforce/progen/tree/main/progen2

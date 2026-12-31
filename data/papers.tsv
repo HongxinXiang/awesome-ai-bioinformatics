@@ -1,0 +1,761 @@
+task	year	venue	title	url	code
+mrepr	2026	Molecular Diversity	CBInformax: bioactivity-aware self-supervised molecular representation learning for molecular property and drug-drug interaction prediction	https://pubmed.ncbi.nlm.nih.gov/42545448/	—
+mrepr	2026	Communications Chemistry	Geo-Hete-HyperGNN as a prior-free molecular hypergraph representation learning strategy	https://pubmed.ncbi.nlm.nih.gov/43167336/	—
+mrepr	2025	NeurIPS	3D-GSRD: 3D Molecular Graph Auto-Encoder with Selective Re-mask Decoding	https://proceedings.neurips.cc/paper_files/paper/2025/hash/35ee921eb17e9b4c3e73b6e2ae0d55ba-Abstract-Conference.html	—
+mrepr	2025	KDD	Advancing Molecular Graph-Text Pre-training via Fine-grained Alignment	https://doi.org/10.1145/3711896.3736834	—
+mrepr	2025	ICML	Beyond Atoms: Enhancing Molecular Pretrained Representations with 3D Space Modeling	https://proceedings.mlr.press/v267/lu25e.html	—
+mrepr	2025	KDD	GNN-SKAN: Advancing Molecular Representation Learning with SwallowKAN	https://doi.org/10.1145/3711896.3736984	—
+mrepr	2025	KDD	Incorporating Retrieval-based Causal Learning with Information Bottlenecks for Interpretable Molecular Graph Learning	https://doi.org/10.1145/3711896.3737009	—
+mrepr	2025	ICLR	Self-Supervised Diffusion Models for Electron-Aware Molecular Representation Learning	https://proceedings.iclr.cc/paper_files/paper/2025/hash/a8f2713b5c6bdcd3d264f1aa9b9c6f03-Abstract-Conference.html	—
+mrepr	2025	IEEE JBHI	Self-Supervised Molecular Representation Learning With Topology and Geometry	https://pubmed.ncbi.nlm.nih.gov/39401116/	—
+mrepr	2025	NeurIPS	TRIDENT: Tri-Modal Molecular Representation Learning with Taxonomic Annotations and Local Correspondence	https://proceedings.neurips.cc/paper_files/paper/2025/hash/fec8e70600149b3c496e94d1f76ee0a7-Abstract-Conference.html	https://github.com/uta-smile/TRIDENT
+mrepr	2024	NeurIPS	A probability contrastive learning framework for 3D molecular representation learning	https://proceedings.neurips.cc/paper_files/paper/2024/hash/6adaf0cbeba11705d4ea67a62044f63d-Abstract-Conference.html	—
+mrepr	2024	ICML	Generalist Equivariant Transformer Towards 3D Molecular Interaction Learning	https://proceedings.mlr.press/v235/kong24b.html	—
+mrepr	2024	ICML	GeoMFormer: A General Architecture for Geometric Molecular Representation Learning	https://proceedings.mlr.press/v235/chen24ac.html	—
+mrepr	2024	ICML	Mol-AE: Auto-Encoder Based Molecular Representation Learning With 3D Cloze Test Objective	https://proceedings.mlr.press/v235/yang24al.html	—
+mrepr	2024	Bioinformatics	MolLM: a unified language model for integrating biomedical text with 2D and 3D molecular representations	https://pubmed.ncbi.nlm.nih.gov/38940177/	—
+mrepr	2024	ICML	Representing Molecules as Random Walks Over Interpretable Grammars	https://proceedings.mlr.press/v235/sun24c.html	—
+mrepr	2024	NeurIPS	SubgDiff: A Subgraph Diffusion Model to Improve Molecular Representation Learning	https://proceedings.neurips.cc/paper_files/paper/2024/hash/3477ca0ce484aa2fa42c1361ab601c25-Abstract-Conference.html	—
+mrepr	2023	Briefings in Bioinformatics	Chemical structure-aware molecular image representation learning	https://pubmed.ncbi.nlm.nih.gov/37974508/	—
+mrepr	2023	NeurIPS	Learning Invariant Molecular Representation in Latent Discrete Space	https://proceedings.neurips.cc/paper_files/paper/2023/hash/f780a86b7145988ac219d49d8e37a58f-Abstract.html	—
+mrepr	2023	Nature Machine Intelligence	Multi-modal molecule structure–text model for text-based retrieval and editing	https://www.nature.com/articles/s42256-023-00759-6	https://github.com/chao1224/MoleculeSTM
+mrepr	2023	ICLR	Uni-Mol: A Universal 3D Molecular Representation Learning Framework	https://openreview.net/forum?id=6K2RM6wVqKu	https://github.com/deepmodeling/Uni-Mol
+mrepr	2022	Bioinformatics	3D graph contrastive learning for molecular property prediction	https://pubmed.ncbi.nlm.nih.gov/37289553/	—
+mrepr	2022	arXiv	ChemBERTa-2: Towards Chemical Foundation Models	https://arxiv.org/abs/2209.01712	https://github.com/seyonechithrananda/bert-loves-chemistry
+mrepr	2022	Scientific Data	GEOM, energy-annotated molecular conformations for property prediction and molecular generation	https://pubmed.ncbi.nlm.nih.gov/35449137/	https://github.com/learningmatter-mit/geom
+mrepr	2022	Nature Machine Intelligence	Large-scale chemical language representations capture molecular structure and properties	https://www.nature.com/articles/s42256-022-00580-7	https://github.com/IBM-Labs/molformer
+mrepr	2022	ICLR	Pre-training Molecular Graph Representation with 3D Geometry	https://openreview.net/forum?id=xQUe1pOKPam	https://github.com/chao1224/GraphMVP
+mrepr	2022	EMNLP	Translation between Molecules and Natural Language	https://aclanthology.org/2022.emnlp-main.26/	https://github.com/blender-nlp/MolT5
+mrepr	2020	NeurIPS	Self-Supervised Graph Transformer on Large-Scale Molecular Data	https://proceedings.neurips.cc/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html	https://github.com/tencent-ailab/grover
+property	2026	IEEE JBHI	Bond-Aware Molecular Graph Learning With Multi-Graph Interleaved Message Passing	https://pubmed.ncbi.nlm.nih.gov/41774625/	—
+property	2026	Neural Networks	Consistency-regularized graph neural networks for molecular property prediction	https://pubmed.ncbi.nlm.nih.gov/41056596/	—
+property	2026	ICLR	Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions	https://proceedings.iclr.cc/paper_files/paper/2026/hash/e5419147e53eba322cf12aff266a66f2-Abstract-Conference.html	—
+property	2026	Journal of the American Chemical Society	FragNet: A Graph Neural Network for Molecular Property Prediction with Four Levels of Interpretability	https://pubmed.ncbi.nlm.nih.gov/41738545/	—
+property	2026	ICLR	I2Mole: Interaction-aware Invariant Molecular Learning For Generalizable Property Prediction	https://proceedings.iclr.cc/paper_files/paper/2026/hash/03e04426e80332d1d99f023aa493df04-Abstract-Conference.html	—
+property	2026	ICLR	Take Note: Your Molecular Dataset Is Probably Aligned	https://proceedings.iclr.cc/paper_files/paper/2026/hash/783b0aae591adfccad4a325abdd00807-Abstract-Conference.html	—
+property	2026	JCIM	When Do Simple Models Win? Machine Learning Architectures for UV Absorption Prediction	https://pubmed.ncbi.nlm.nih.gov/42734517/	—
+property	2025	ICLR	Curriculum-aware Training for Discriminating Molecular Property Prediction Models	https://proceedings.iclr.cc/paper_files/paper/2025/hash/285cf10c8c6153d66b8cd6a3ab0d69ce-Abstract-Conference.html	—
+property	2025	ISMB/ECCB · Bioinformatics	Efficient 3D kernels for molecular property prediction	https://doi.org/10.1093/bioinformatics/btaf208	—
+property	2025	Journal of Pharmaceutical Analysis	Fingerprint-enhanced hierarchical molecular graph neural networks for property prediction	https://pubmed.ncbi.nlm.nih.gov/40657476/	—
+property	2025	ICML	MIPT: Multilevel Informed Prompt Tuning for Robust Molecular Property Prediction	https://proceedings.mlr.press/v267/chen25cu.html	—
+property	2025	IJCAI	MTPNet: Multi-Grained Target Perception for Unified Activity Cliff Prediction	https://ijcai.org/proceedings/2025/860	—
+property	2024	NeurIPS	Instructor-inspired Machine Learning for Robust Molecular Property Prediction	https://proceedings.neurips.cc/paper_files/paper/2024/hash/d2c50c5b2e3fcb33e8554d44b84eb52f-Abstract-Conference.html	—
+property	2024	Journal of Cheminformatics	MolPROP: Molecular Property prediction with multimodal language and graph fusion	https://pubmed.ncbi.nlm.nih.gov/38778388/	—
+property	2024	NeurIPS	Pin-Tuning: Parameter-Efficient In-Context Tuning for Few-Shot Molecular Property Prediction	https://proceedings.neurips.cc/paper_files/paper/2024/hash/82a9fb94035dad3ec007de4ad13c6748-Abstract-Conference.html	—
+property	2024	ICML	Structure-Aware E(3)-Invariant Molecular Conformer Aggregation Networks	https://proceedings.mlr.press/v235/nguyen24g.html	—
+property	2024	ICML	Triplet Interaction Improves Graph Transformers: Accurate Molecular Graph Learning with Triplet Graph Transformers	https://proceedings.mlr.press/v235/hussain24a.html	—
+property	2023	Nature Communications	A systematic study of key elements underlying molecular property prediction	https://pubmed.ncbi.nlm.nih.gov/37833262/	—
+property	2023	Neural Networks	Few-shot Molecular Property Prediction via Hierarchically Structured Learning on Relation Graphs	https://pubmed.ncbi.nlm.nih.gov/37037059/	—
+property	2022	Nature Machine Intelligence	Accurate prediction of molecular properties and drug targets using a self-supervised image representation learning framework	https://www.nature.com/articles/s42256-022-00557-6	https://github.com/HongxinXiang/ImageMol
+property	2022	Nature Machine Intelligence	Molecular contrastive learning of representations via graph neural networks	https://www.nature.com/articles/s42256-022-00447-x	https://github.com/yuyangw/MolCLR
+property	2020	Drug Discovery Today. Technologies	A compact review of molecular property prediction with graph neural networks	https://pubmed.ncbi.nlm.nih.gov/34895648/	—
+property	2020	NeurIPS Workshop	ChemBERTa: Large-Scale Self-Supervised Pretraining for Molecular Property Prediction	https://arxiv.org/abs/2010.09885	https://github.com/seyonechithrananda/bert-loves-chemistry
+property	2018	Chemical Science	MoleculeNet: a benchmark for molecular machine learning	https://pubmed.ncbi.nlm.nih.gov/29629118/	—
+conformer	2026	ICLR	FACET: A Fragment-Aware Conformer Ensemble Transformer	https://proceedings.iclr.cc/paper_files/paper/2026/hash/74a43cca51015f8fbf91f0154f13bfa1-Abstract-Conference.html	—
+conformer	2026	JCIM	Time-Aware Bidirectional Interactive Field Diffusion for Molecular Conformation Generation	https://pubmed.ncbi.nlm.nih.gov/43188797/	—
+conformer	2025	ICML	Efficient Molecular Conformer Generation with SO(3)-Averaged Flow Matching and Reflow	https://proceedings.mlr.press/v267/cao25b.html	—
+conformer	2025	NeurIPS	Sampling 3D Molecular Conformers with Diffusion Transformers	https://proceedings.neurips.cc/paper_files/paper/2025/hash/f6fbaf131fa71b036d7b8c49379f3af4-Abstract-Conference.html	—
+conformer	2024	Journal of Chemical Theory and Computation	Efficient Generation of Conformer Ensembles Using Internal Coordinates and a Generative Directional Graph Convolution Neural Network	https://pubmed.ncbi.nlm.nih.gov/38669307/	—
+conformer	2024	NeurIPS	Equivariant Blurring Diffusion for Hierarchical Molecular Conformer Generation	https://proceedings.neurips.cc/paper_files/paper/2024/hash/edcbd38b2509b57954d38de6cd9c05b3-Abstract-Conference.html	https://github.com/Shen-Lab/EBD
+conformer	2024	NeurIPS	ET-Flow: Equivariant Flow-Matching for Molecular Conformer Generation	https://proceedings.neurips.cc/paper_files/paper/2024/hash/e8bd617e7dd0394ceadf37b4a7773179-Abstract-Conference.html	—
+conformer	2024	Briefings in Bioinformatics	GADIFF: a transferable graph attention diffusion model for generating molecular conformations	https://pubmed.ncbi.nlm.nih.gov/39737569/	—
+conformer	2024	JCIM	Physics-Informed Generative Model for Drug-like Molecule Conformers	https://pubmed.ncbi.nlm.nih.gov/38486425/	—
+conformer	2024	ICML	Swallowing the Bitter Pill: Simplified Scalable Conformer Generation	https://proceedings.mlr.press/v235/wang24q.html	—
+conformer	2022	ICML	Generative Coarse-Graining of Molecular Conformations	https://proceedings.mlr.press/v162/wang22ag.html	https://github.com/wwang2/CoarseGrainingVAE
+conformer	2022	ICLR	GeoDiff: A Geometric Diffusion Model for Molecular Conformation Generation	https://arxiv.org/abs/2203.02923	https://github.com/MinkaiXu/GeoDiff
+conformer	2022	NeurIPS	Torsional Diffusion for Molecular Conformer Generation	https://proceedings.neurips.cc/paper_files/paper/2022/hash/994545b2308bbbbc97e3e687ea9e464f-Abstract-Conference.html	https://github.com/gcorso/torsional-diffusion
+conformer	2018	JCIM	Knowledge-Based Conformer Generation Using the Cambridge Structural Database	https://pubmed.ncbi.nlm.nih.gov/29425456/	—
+conformer	2013	ChemMedChem	CONFECT: conformations from an expert collection of torsion patterns	https://pubmed.ncbi.nlm.nih.gov/23929679/	—
+conformer	2010	JCIM	Conformer generation with OMEGA: algorithm and validation using high quality structures from the Protein Databank and Cambridge Structural Database	https://pubmed.ncbi.nlm.nih.gov/20235588/	—
+conformer	2001	Journal of Chemical Information and Computer Sciences	Comparison of knowledge-based and distance geometry approaches for generation of molecular conformations	https://pubmed.ncbi.nlm.nih.gov/11410056/	—
+molgen	2025	JCIM	Benchmarking 3D Structure-Based Molecule Generators	https://pubmed.ncbi.nlm.nih.gov/40711830/	—
+molgen	2025	NeurIPS	DMol: A Highly Efficient and Chemical Motif-Preserving Molecule Generation Platform	https://proceedings.neurips.cc/paper_files/paper/2025/hash/e70caa88a65dd6cbc227f66e58211f18-Abstract-Conference.html	—
+molgen	2025	ICML	Learning-Order Autoregressive Models with Application to Molecular Graph Generation	https://proceedings.mlr.press/v267/wang25cn.html	—
+molgen	2025	NeurIPS	Manipulating 3D Molecules in a Fixed-Dimensional E(3)-Equivariant Latent Space	https://proceedings.neurips.cc/paper_files/paper/2025/hash/d4c9ec18537298f5b0ef9413cc92f728-Abstract-Conference.html	—
+molgen	2025	PLOS ONE	MG-DIFF: A novel molecular graph diffusion model for molecular generation and optimization	https://pubmed.ncbi.nlm.nih.gov/41100545/	—
+molgen	2025	AISTATS	MING: A Functional Approach to Learning Molecular Generative Models	https://proceedings.mlr.press/v258/nguyen25c.html	—
+molgen	2025	Briefings in Bioinformatics	MolEM: a unified generative framework for molecular graphs and sequential orders	https://pubmed.ncbi.nlm.nih.gov/40163755/	—
+molgen	2025	ICML	Offline Model-based Optimization for Real-World Molecular Discovery	https://proceedings.mlr.press/v267/shin25g.html	—
+molgen	2025	AISTATS	SemlaFlow – Efficient 3D Molecular Generation with Latent Attention and Equivariant Flow Matching	https://proceedings.mlr.press/v258/irwin25a.html	—
+molgen	2025	ICLR	UniGEM: A Unified Approach to Generation and Property Prediction for Molecules	https://proceedings.iclr.cc/paper_files/paper/2025/hash/223935759d7743c85318639b560882a1-Abstract-Conference.html	—
+molgen	2024	NeurIPS	Equivariant Neural Diffusion for Molecule Generation	https://proceedings.neurips.cc/paper_files/paper/2024/hash/587b3f360588143a751c37fcb3b5db7f-Abstract-Conference.html	—
+molgen	2024	NeurIPS	Graph Diffusion Transformers for Multi-Conditional Molecular Generation	https://proceedings.neurips.cc/paper_files/paper/2024/hash/0f6931a9e339a012a9909306d7c758b4-Abstract-Conference.html	—
+molgen	2023	IEEE Transactions on Neural Networks and Learning Systems	Graph Polish: A Novel Graph Generation Paradigm for Molecular Optimization	https://pubmed.ncbi.nlm.nih.gov/34520363/	—
+molgen	2022	NeurIPS	Sample Efficiency Matters: A Benchmark for Practical Molecular Optimization	https://proceedings.neurips.cc/paper_files/paper/2022/hash/8644353f7d307baaf29bc1e56fe8e0ec-Abstract.html	—
+molgen	2019	Journal of Chemical Information and Modeling	GuacaMol: Benchmarking Models for de Novo Molecular Design	https://pubmed.ncbi.nlm.nih.gov/30887799/	—
+ocsr	2026	JCIM	Bridging the Markush Gap in Optical Chemical Structure Recognition via a CLIP-Derived Visual Backbone and Synthetic Data Generation	https://pubmed.ncbi.nlm.nih.gov/42929585/	—
+ocsr	2026	Journal of Cheminformatics	COMO: closed-loop optical molecule recognition with minimum risk training	https://pubmed.ncbi.nlm.nih.gov/43216936/	—
+ocsr	2024	JCIM	Image2InChI: Automated Molecular Optical Image Recognition	https://pubmed.ncbi.nlm.nih.gov/38359459/	—
+ocsr	2023	Computers in Biology and Medicine	OCMR: A comprehensive framework for optical chemical molecular recognition	https://pubmed.ncbi.nlm.nih.gov/37393787/	—
+ocsr	2020	JCIM	ChemGrapher: Optical Graph Recognition of Chemical Compounds by Deep Learning	https://pubmed.ncbi.nlm.nih.gov/32924466/	—
+ocsr	2019	JCIM	Molecular Structure Extraction from Documents Using Deep Learning	https://pubmed.ncbi.nlm.nih.gov/30758950/	—
+ocsr	2014	JCIM	Markov logic networks for optical chemical structure recognition	https://pubmed.ncbi.nlm.nih.gov/25068386/	—
+reaction	2026	Nature	Chemist-aligned retrosynthesis by ensembling diverse inductive bias models	https://pubmed.ncbi.nlm.nih.gov/42767646/	—
+reaction	2025	JACS Au	HiCLR: Knowledge-Induced Hierarchical Contrastive Learning with Retrosynthesis Prediction Yields a Reaction Foundation Model	https://pubmed.ncbi.nlm.nih.gov/40747039/	—
+reaction	2025	Journal of Cheminformatics	ReactionT5: a pre-trained transformer model for accurate chemical reaction prediction with limited data	https://pubmed.ncbi.nlm.nih.gov/40830907/	—
+reaction	2024	JCIM	Challenging Complexity with Simplicity: Rethinking the Role of Single-Step Models in Computer-Aided Synthesis Planning	https://pubmed.ncbi.nlm.nih.gov/38940765/	—
+reaction	2024	IEEE/ACM TCBB	CTsynther: Contrastive Transformer Model for End-to-End Retrosynthesis Prediction	https://pubmed.ncbi.nlm.nih.gov/39240741/	—
+reaction	2024	JCIM	Do Chemformers Dream of Organic Matter? Evaluating a Transformer Model for Multistep Retrosynthesis	https://pubmed.ncbi.nlm.nih.gov/38602390/	—
+reaction	2023	JCIM	G2GT: Retrosynthesis Prediction with Graph-to-Graph Attention Neural Network and Self-Training	https://pubmed.ncbi.nlm.nih.gov/36946514/	—
+reaction	2023	Nature Communications	Retrosynthesis prediction with an interpretable deep-learning framework based on molecular assembly tasks	https://pubmed.ncbi.nlm.nih.gov/37788995/	—
+reaction	2022	JCIM	Unified Deep Learning Model for Multitask Reaction Predictions with Explanation	https://pubmed.ncbi.nlm.nih.gov/35266390/	—
+reaction	2020	JCIM	Bayesian Algorithm for Retrosynthesis	https://pubmed.ncbi.nlm.nih.gov/32975943/	—
+reaction	2020	JCIM	Predicting Retrosynthetic Reactions Using Self-Corrected Transformer Neural Networks	https://pubmed.ncbi.nlm.nih.gov/31825611/	—
+reaction	2019	ACS Central Science	Molecular Transformer: A Model for Uncertainty-Calibrated Chemical Reaction Prediction	https://pubmed.ncbi.nlm.nih.gov/31572784/	—
+reaction	2017	Chemistry	Neural-Symbolic Machine Learning for Retrosynthesis and Reaction Prediction	https://pubmed.ncbi.nlm.nih.gov/28134452/	—
+plm	2026	Biotechnology Advances	Interpreting embeddings from genome and protein language models	https://pubmed.ncbi.nlm.nih.gov/42252067/	—
+plm	2026	Journal of Proteome Research	Protein Language Models: Applications and Perspectives	https://pubmed.ncbi.nlm.nih.gov/41452662/	—
+plm	2026	ICLR	Reverse Distillation: Consistently Scaling Protein Language Model Representations	https://proceedings.iclr.cc/paper_files/paper/2026/hash/a6856f0d57f95e78911d7eb6580d174a-Abstract-Conference.html	—
+plm	2025	ICML	Elucidating the Design Space of Multimodal Protein Language Models	https://proceedings.mlr.press/v267/hsieh25a.html	—
+plm	2025	Bioinformatics	Endowing protein language models with structural knowledge	https://pubmed.ncbi.nlm.nih.gov/41159381/	—
+plm	2025	ISMB/ECCB · Bioinformatics	Locality-aware pooling enhances protein language model performance across varied applications	https://doi.org/10.1093/bioinformatics/btaf178	—
+plm	2025	RECOMB	Orientation-Aware Networks for Protein Structure Representation Learning	https://doi.org/10.1007/978-3-031-90252-9_1	—
+plm	2025	ICML	Retrieval-Augmented Language Model for Knowledge-aware Protein Encoding	https://proceedings.mlr.press/v267/zhang25cz.html	—
+plm	2025	Science	Simulating 500 million years of evolution with a language model	https://pubmed.ncbi.nlm.nih.gov/39818825/	—
+plm	2024	ICML	Feature Reuse and Scaling: Understanding Transfer Learning with Protein Language Models	https://proceedings.mlr.press/v235/li24a.html	—
+plm	2024	Bioinformatics Advances	In the twilight zone of protein sequence homology: do protein language models learn protein structure?	https://pubmed.ncbi.nlm.nih.gov/39183802/	—
+plm	2024	NeurIPS	Learning Complete Protein Representation by Dynamically Coupling of Sequence and Structure	https://proceedings.neurips.cc/paper_files/paper/2024/hash/f8de10c9ff056ae3d1eef43ad1762351-Abstract-Conference.html	—
+plm	2024	NeurIPS	ProSST: Protein Language Modeling with Quantized Structure and Disentangled Attention	https://proceedings.neurips.cc/paper_files/paper/2024/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html	—
+plm	2024	ICLR	SaProt: Protein Language Modeling with Structure-aware Vocabulary	https://openreview.net/forum?id=6MRm3G4NiU	https://github.com/westlake-repl/SaProt
+plm	2024	NeurIPS	Training Compute-Optimal Protein Language Models	https://proceedings.neurips.cc/paper_files/paper/2024/hash/8066ae1446b2bbccb5159587cc3b3bcc-Abstract-Conference.html	—
+plm	2023	arXiv	Ankh: Optimized Protein Language Model Unlocks General-Purpose Modelling	https://arxiv.org/abs/2301.06568	https://github.com/agemagician/Ankh
+plm	2023	Science	Evolutionary-scale prediction of atomic-level protein structure with a language model	https://pubmed.ncbi.nlm.nih.gov/36927031/	https://github.com/facebookresearch/esm
+plm	2023	Protein Engineering, Design & Selection	Masked inverse folding with sequence transfer for protein representation learning	https://pubmed.ncbi.nlm.nih.gov/37883472/	—
+plm	2023	Cell Systems	ProGen2: Exploring the boundaries of protein language models	https://pubmed.ncbi.nlm.nih.gov/37909046/	https://github.com/salesforce/progen/tree/main/progen2
+plm	2023	ICLR	Protein Representation Learning by Geometric Structure Pretraining	https://openreview.net/forum?id=to3qCB3tOh9	https://github.com/DeepGraphLearning/GearNet
+plm	2023	ICML	ProtST: Multi-Modality Learning of Protein Sequences and Biomedical Texts	https://proceedings.mlr.press/v202/xu23t.html	—
+plm	2022	Briefings in Bioinformatics	An analysis of protein language model embeddings for fold prediction	https://pubmed.ncbi.nlm.nih.gov/35443054/	—
+plm	2022	Bioinformatics	ProteinBERT: a universal deep-learning model of protein sequence and function	https://pubmed.ncbi.nlm.nih.gov/35020807/	https://github.com/nadavbra/protein_bert
+plm	2022	IEEE TPAMI	ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning	https://doi.org/10.1109/TPAMI.2021.3095381	https://github.com/agemagician/ProtTrans
+plm	2021	PNAS	Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences	https://pubmed.ncbi.nlm.nih.gov/33876751/	https://github.com/facebookresearch/esm
+plm	2021	Cell Systems	Learning the protein language: Evolution, structure, and function	https://pubmed.ncbi.nlm.nih.gov/34139171/	—
+plm	2021	ICML	MSA Transformer	https://proceedings.mlr.press/v139/rao21a.html	https://github.com/facebookresearch/esm
+structure	2025	RECOMB	Active Learning for Protein Structure Prediction	https://doi.org/10.1007/978-3-031-90252-9_2	—
+structure	2025	NeurIPS	PSBench: a large-scale benchmark for estimating the accuracy of protein complex structural models	https://proceedings.neurips.cc/paper_files/paper/2025/hash/4c846260c298d8f1f3d50c101627d932-Abstract-Datasets_and_Benchmarks_Track.html	—
+structure	2024	Nature	Accurate structure prediction of biomolecular interactions with AlphaFold 3	https://pubmed.ncbi.nlm.nih.gov/38718835/	https://github.com/google-deepmind/alphafold3
+structure	2024	Nature Methods	AlphaFold predictions are valuable hypotheses and accelerate but do not replace experimental structure determination	https://pubmed.ncbi.nlm.nih.gov/38036854/	—
+structure	2024	NeurIPS	MSA Generation with Seqs2Seqs Pretraining: Advancing Protein Structure Predictions	https://proceedings.neurips.cc/paper_files/paper/2024/hash/694be3548697e9cc8999d45e8d16fe1e-Abstract-Conference.html	—
+structure	2023	Pharmaceuticals	Quality Assessment of Selected Protein Structures Derived from Homology Modeling and AlphaFold	https://pubmed.ncbi.nlm.nih.gov/38139789/	—
+structure	2022	Biomolecules	Benchmarking the Accuracy of AlphaFold 2 in Loop Structure Prediction	https://pubmed.ncbi.nlm.nih.gov/35883541/	—
+structure	2022	Physical Review Letters	State-of-the-Art Estimation of Protein Model Accuracy Using AlphaFold	https://pubmed.ncbi.nlm.nih.gov/36563190/	—
+structure	2021	Science	Accurate prediction of protein structures and interactions using a three-track neural network	https://pubmed.ncbi.nlm.nih.gov/34282049/	https://github.com/RosettaCommons/RoseTTAFold
+structure	2021	Nature	Highly accurate protein structure prediction with AlphaFold	https://pubmed.ncbi.nlm.nih.gov/34265844/	https://github.com/google-deepmind/alphafold
+structure	2020	Nature	Improved protein structure prediction using potentials from deep learning	https://pubmed.ncbi.nlm.nih.gov/31942072/	—
+function	2026	Cell Systems	Context-informed subgraph foundation models enable interpretable protein-function prediction	https://pubmed.ncbi.nlm.nih.gov/41861813/	—
+function	2026	ICLR	VenusX: Unlocking Fine-Grained Functional Understanding of Proteins	https://proceedings.iclr.cc/paper_files/paper/2026/hash/49c1879ae366644ce2c17fb39ddea982-Abstract-Conference.html	—
+function	2025	RECOMB	DualGOFiller: A Dual-Channel Graph Neural Network with Contrastive Learning for Enhancing Function Prediction in Partially Annotated Proteins	https://doi.org/10.1007/978-3-031-90252-9_4	—
+function	2025	ISMB/ECCB · Bioinformatics	GOAnnotator: accurate protein function annotation using automatically retrieved literature	https://doi.org/10.1093/bioinformatics/btaf199	—
+function	2025	Methods in Molecular Biology	Integrating Gene Ontology Relationships for Protein Function Prediction Using PFresGO	https://pubmed.ncbi.nlm.nih.gov/40728613/	https://github.com/BioColLab/PFresGO
+function	2025	RECOMB	Learning maximally spanning representations improves protein function annotation	https://doi.org/10.1007/978-3-031-90252-9_52	—
+function	2025	NeurIPS	Prot2Text-V2: Protein Function Prediction with Multimodal Contrastive Alignment	https://proceedings.neurips.cc/paper_files/paper/2025/hash/25a3e5c979a5507fd534360ab04f72bd-Abstract-Conference.html	—
+function	2025	IEEE TCBB	TRGOA: Topological-Aware Residue-Gene Ontology Attention Network for Protein Function Prediction	https://pubmed.ncbi.nlm.nih.gov/40811386/	—
+function	2025	NeurIPS	Understanding protein function with a multimodal retrieval-augmented foundation model	https://proceedings.neurips.cc/paper_files/paper/2025/hash/4d19160864e6a644496d61b21c7e015a-Abstract-Conference.html	—
+function	2025	Methods in Molecular Biology	Using InterLabelGO+ for Accurate Protein Language Model-Based Function Prediction	https://pubmed.ncbi.nlm.nih.gov/40601254/	—
+function	2024	NeurIPS	ProtGO: Function-Guided Protein Modeling for Unified Representation Learning	https://proceedings.neurips.cc/paper_files/paper/2024/hash/a1722a6bd1023c026a3d6a570fb3af75-Abstract-Conference.html	—
+function	2022	IEEE/ACM TCBB	Neural Network and Random Forest Models in Protein Function Prediction	https://pubmed.ncbi.nlm.nih.gov/33306472/	https://github.com/TurkuNLP/CAFA3
+function	2021	Computational Biology and Chemistry	Deep_CNN_LSTM_GO: Protein function prediction from amino-acid sequences	https://pubmed.ncbi.nlm.nih.gov/34601431/	—
+function	2021	Bioinformatics	HEMDAG: a family of modular and scalable hierarchical ensemble methods to improve Gene Ontology term prediction	https://pubmed.ncbi.nlm.nih.gov/34240108/	—
+function	2021	Nature Communications	Structure-based protein function prediction using graph convolutional networks	https://pubmed.ncbi.nlm.nih.gov/34039967/	https://github.com/flatironinstitute/DeepFRI
+function	2020	GigaScience	Graph2GO: a multi-modal attributed network embedding method for inferring protein functions	https://pubmed.ncbi.nlm.nih.gov/32770210/	—
+function	2010	Journal of Bioinformatics and Computational Biology	Hierarchical classification of gene ontology terms using the GOstruct method	https://pubmed.ncbi.nlm.nih.gov/20401950/	—
+mutation	2026	Interdisciplinary Sciences, Computational Life Sciences	EMMVEP: An Ensemble Method for Protein Missense Variant Effect Prediction Based on Multi-Source Feature Fusion	https://pubmed.ncbi.nlm.nih.gov/41758278/	—
+mutation	2026	Bioinformatics	Evolutionary profiles for protein fitness prediction	https://pubmed.ncbi.nlm.nih.gov/42475522/	—
+mutation	2025	NeurIPS	Accurately Predicting Protein Mutational Effects via a Hierarchical Many-Body Attention Network	https://proceedings.neurips.cc/paper_files/paper/2025/hash/3c2fd72a28fb98facf98546727320249-Abstract-Conference.html	—
+mutation	2025	ISMB/ECCB · Bioinformatics	CATH-ddG: towards robust mutation effect prediction on protein–protein interactions out of CATH homologous superfamily	https://doi.org/10.1093/bioinformatics/btaf228	—
+mutation	2025	KDD	Energy-Based Models for Predicting Mutational Effects on Proteins	https://doi.org/10.1145/3711896.3736931	—
+mutation	2025	Human Genetics	Structure-informed protein language models are robust predictors for variant effects	https://pubmed.ncbi.nlm.nih.gov/39117802/	—
+mutation	2024	NeurIPS	Enhancing Protein Mutation Effect Prediction through a Retrieval-Augmented Framework	https://proceedings.neurips.cc/paper_files/paper/2024/hash/5828b7516d6f117e8301120519366cdb-Abstract-Conference.html	—
+mutation	2024	NeurIPS	Multi-Scale Representation Learning for Protein Fitness Prediction	https://proceedings.neurips.cc/paper_files/paper/2024/hash/b7d795e655c1463d7299688d489e8ef4-Abstract-Conference.html	https://github.com/DeepGraphLearning/S3F
+mutation	2023	Science	Accurate proteome-wide missense variant effect prediction with AlphaMissense	https://pubmed.ncbi.nlm.nih.gov/37733863/	—
+mutation	2023	NeurIPS	ProteinGym: Large-Scale Benchmarks for Protein Fitness Prediction and Design	https://proceedings.neurips.cc/paper_files/paper/2023/hash/cac723e5ff29f65e3fcbb0739ae91bee-Abstract-Datasets_and_Benchmarks.html	https://github.com/OATML-Markslab/ProteinGym
+mutation	2021	NeurIPS	Language models enable zero-shot prediction of the effects of mutations on protein function	https://proceedings.neurips.cc/paper_files/paper/2021/file/f51338d736f95dd42427296047067694-Paper.pdf	https://github.com/facebookresearch/esm
+ppi	2026	Cell	Expanding the scope of protein language modeling to protein-protein interactions with MSA Pairformer	https://pubmed.ncbi.nlm.nih.gov/42480528/	—
+ppi	2024	IEEE JBHI	CollaPPI: A Collaborative Learning Framework for Predicting Protein-Protein Interactions	https://pubmed.ncbi.nlm.nih.gov/38466584/	—
+ppi	2023	IEEE/ACM TCBB	DeepSG2PPI: A Protein-Protein Interaction Prediction Method Based on Deep Learning	https://pubmed.ncbi.nlm.nih.gov/37079417/	—
+ppi	2023	IEEE Transactions on Nanobioscience	DensePPI: A Novel Image-Based Deep Learning Method for Prediction of Protein-Protein Interactions	https://pubmed.ncbi.nlm.nih.gov/37028059/	https://github.com/Aanzil/DensePPI
+ppi	2022	Nature Communications	Improved prediction of protein-protein interactions using AlphaFold2	https://pubmed.ncbi.nlm.nih.gov/35273146/	—
+ppi	2021	Bioinformatics	Protein interaction interface region prediction by geometric deep learning	https://pubmed.ncbi.nlm.nih.gov/33693581/	—
+dynamics	2026	Science Advances	Fast sampling of protein conformational dynamics	https://pubmed.ncbi.nlm.nih.gov/41894491/	—
+dynamics	2026	Current Opinion in Structural Biology	From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics	https://pubmed.ncbi.nlm.nih.gov/43044348/	—
+dynamics	2026	Bioinformatics	Learning protein representations with conformational dynamics	https://pubmed.ncbi.nlm.nih.gov/42085496/	https://github.com/kalifadan/DynamicsPLM
+dynamics	2026	Current Opinion in Structural Biology	The landscape of machine learning approaches for modeling protein conformational ensembles	https://pubmed.ncbi.nlm.nih.gov/41924827/	—
+dynamics	2025	ICML	Boosting Protein Graph Representations through Static-Dynamic Fusion	https://proceedings.mlr.press/v267/guo25b.html	—
+dynamics	2025	Current Opinion in Structural Biology	Generation of protein dynamics by machine learning	https://pubmed.ncbi.nlm.nih.gov/40633127/	—
+dynamics	2025	NeurIPS	JAMUN: Bridging Smoothed Molecular Dynamics and Score-Based Learning for Conformational Ensemble Generation	https://proceedings.neurips.cc/paper_files/paper/2025/hash/3476352269e5a76b91cb4670390f1b5c-Abstract-Conference.html	—
+dynamics	2025	NeurIPS	ProteinConformers: Benchmark Dataset for Simulating Protein Conformational Landscape Diversity and Plausibility	https://proceedings.neurips.cc/paper_files/paper/2025/hash/760b2d94398aa61468aa3bc11506d9ea-Abstract-Datasets_and_Benchmarks_Track.html	—
+dynamics	2025	NeurIPS	Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression	https://proceedings.neurips.cc/paper_files/paper/2025/hash/9e1b570c9f8df9ea884b3307e86a7810-Abstract-Conference.html	—
+dynamics	2025	NeurIPS	TEMPO: Temporal Multi-scale Autoregressive Generation of Protein Conformational Ensembles	https://proceedings.neurips.cc/paper_files/paper/2025/hash/9684f0d2b140d1632deef5da23d84f31-Abstract-Conference.html	—
+dynamics	2024	ICML	AlphaFold Meets Flow Matching for Generating Protein Ensembles	https://proceedings.mlr.press/v235/jing24a.html	—
+dynamics	2024	ICML	Protein Conformation Generation via Force-Guided SE(3) Diffusion Models	https://proceedings.mlr.press/v235/wang24cv.html	—
+dynamics	2023	Nature Communications	Direct generation of protein conformational ensembles via machine learning	https://pubmed.ncbi.nlm.nih.gov/36774359/	—
+dynamics	2023	Journal of Molecular Biology	WASCO: A Wasserstein-based Statistical Tool to Compare Conformational Ensembles of Intrinsically Disordered Proteins	https://pubmed.ncbi.nlm.nih.gov/36934808/	—
+dynamics	2019	Structure	Coupling Molecular Dynamics and Deep Learning to Mine Protein Conformational Space	https://pubmed.ncbi.nlm.nih.gov/31031199/	—
+dynamics	2008	Bioinformatics	Mixture models for protein structure ensembles	https://pubmed.ncbi.nlm.nih.gov/18662925/	—
+glm	2026	Nucleic Acids Research	A foundation model for nucleotide sequences	https://pubmed.ncbi.nlm.nih.gov/41854075/	—
+glm	2026	Nature	Genome modelling and design across all domains of life with Evo 2	https://www.nature.com/articles/s41586-026-10176-5	https://github.com/arcinstitute/evo2
+glm	2026	ICLR	PatchDNA: A Flexible and Biologically-Informed Alternative to Tokenization for DNA	https://proceedings.iclr.cc/paper_files/paper/2026/hash/96ca792fddef7c1e3366c405022463cb-Abstract-Conference.html	—
+glm	2026	Briefings in Bioinformatics	Probing genomic language models: Nucleotide Generative Pretrained Transformer and the role of pretraining in learned representations	https://pubmed.ncbi.nlm.nih.gov/41632593/	—
+glm	2025	RECOMB	A Phylogenetic Approach to Genomic Language Modeling	https://doi.org/10.1007/978-3-031-90252-9_7	—
+glm	2025	ICLR	Bio-xLSTM: Generative modeling, representation and in-context learning of biological and chemical sequences	https://proceedings.iclr.cc/paper_files/paper/2025/hash/60cefc59610f8f59ea10099f99a36726-Abstract-Conference.html	—
+glm	2025	NeurIPS	BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model	https://proceedings.neurips.cc/paper_files/paper/2025/hash/a1fd4072fa16e13bcaed21823a03c695-Abstract-Conference.html	—
+glm	2025	IEEE TCBB	DeepGene: An Efficient Foundation Model for Genomics Based on Pan-Genome Graph Transformer	https://pubmed.ncbi.nlm.nih.gov/40996989/	—
+glm	2025	Bioinformatics	DNABERT-S: pioneering species differentiation with species-aware DNA embeddings	https://pubmed.ncbi.nlm.nih.gov/40662791/	https://github.com/MAGICS-LAB/DNABERT_S
+glm	2025	Nucleic Acids Research	GENA-LM: a family of open-source foundational DNA language models for long sequences	https://pubmed.ncbi.nlm.nih.gov/39817513/	https://github.com/AIRI-Institute/GENA_LM
+glm	2025	ICLR	Hyperbolic Genome Embeddings	https://proceedings.iclr.cc/paper_files/paper/2025/hash/b63ad8c24354b0e5bcb7aea16490beab-Abstract-Conference.html	—
+glm	2025	NeurIPS	JanusDNA: A Powerful Bi-directional Hybrid DNA Foundation Model	https://proceedings.neurips.cc/paper_files/paper/2025/hash/638fdcfbbe10b2040b0b2b0dbfb2b2c0-Abstract-Conference.html	—
+glm	2025	ISMB/ECCB · Bioinformatics	MutBERT: probabilistic genome representation improves genomics foundation models	https://doi.org/10.1093/bioinformatics/btaf229	—
+glm	2025	Nature Methods	Nucleotide Transformer: building and evaluating robust foundation models for human genomics	https://pubmed.ncbi.nlm.nih.gov/39609566/	https://github.com/instadeepai/nucleotide-transformer
+glm	2025	NeurIPS	Omni-DNA: A Genomic Model Supporting Sequence Understanding, Long-context, and Textual Annotation	https://proceedings.neurips.cc/paper_files/paper/2025/hash/c09c1ea27ad52a3ca8aa1ff6997d8553-Abstract-Conference.html	—
+glm	2025	ICML	SPACE: Your Genomic Profile Predictor is a Powerful DNA Foundation Model	https://proceedings.mlr.press/v267/yang25ay.html	—
+glm	2024	ICML	Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling	https://proceedings.mlr.press/v235/schiff24a.html	https://github.com/kuleshov-group/caduceus
+glm	2024	Nature Machine Intelligence	DNA language model GROVER learns sequence context in the human genome	https://www.nature.com/articles/s42256-024-00872-0	—
+glm	2024	ICLR	DNABERT-2: Efficient Foundation Model and Benchmark for Multi-Species Genome	https://openreview.net/forum?id=oMLQB4EZE1	https://github.com/MAGICS-LAB/DNABERT_2
+glm	2024	NeurIPS	Model Decides How to Tokenize: Adaptive DNA Sequence Tokenization with MxDNA	https://proceedings.neurips.cc/paper_files/paper/2024/hash/79af547fa22cdcb0facd0b31dcd4bdb0-Abstract-Conference.html	—
+glm	2024	NeurIPS	Revisiting K-mer Profile for Effective and Scalable Genome Representation Learning	https://proceedings.neurips.cc/paper_files/paper/2024/hash/d76c56082390d960499e14ccc157e6a1-Abstract-Conference.html	—
+glm	2024	ICML	VQDNA: Unleashing the Power of Vector Quantization for Multi-Species Genomic Sequence Modeling	https://proceedings.mlr.press/v235/li24bm.html	—
+glm	2023	NeurIPS	HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution	https://proceedings.neurips.cc/paper_files/paper/2023/hash/86ab6927ee4ae9bde4247793c46797c7-Abstract.html	https://github.com/HazyResearch/hyena-dna
+glm	2023	ACS Synthetic Biology	Nucleic Transformer: Classifying DNA Sequences with Self-Attention and Convolutions	https://pubmed.ncbi.nlm.nih.gov/37916871/	—
+glm	2021	Bioinformatics	DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome	https://pubmed.ncbi.nlm.nih.gov/33538820/	https://github.com/jerryji1993/DNABERT
+regulatory	2025	NeurIPS	ChromFound: Towards A Universal Foundation Model for Single-Cell Chromatin Accessibiltiy Data	https://proceedings.neurips.cc/paper_files/paper/2025/hash/6f4c216895c2c424ee328fcdde9cc314-Abstract-Conference.html	—
+regulatory	2025	Methods in Molecular Biology	Prediction of Enhancer-Gene Interactions Using Chromatin-Conformation Capture and Epigenome Data Using STARE	https://pubmed.ncbi.nlm.nih.gov/39283462/	—
+regulatory	2023	Methods in Molecular Biology	Deep Learning on Chromatin Accessibility	https://pubmed.ncbi.nlm.nih.gov/36807077/	—
+regulatory	2023	Briefings in Bioinformatics	HEAP: a task adaptive-based explainable deep learning framework for enhancer activity prediction	https://pubmed.ncbi.nlm.nih.gov/37539835/	—
+regulatory	2021	Nature Genetics	Base-resolution models of transcription-factor binding reveal soft motif syntax	https://pubmed.ncbi.nlm.nih.gov/33603233/	—
+regulatory	2021	Nature Methods	Effective gene expression prediction from sequence by integrating long-range interactions	https://www.nature.com/articles/s41592-021-01252-x	https://github.com/google-deepmind/deepmind-research/tree/master/enformer
+regulatory	2019	Bioinformatics	Integrating regulatory DNA sequence and gene expression to predict genome-wide chromatin accessibility across cellular contexts	https://pubmed.ncbi.nlm.nih.gov/31510655/	—
+regulatory	2019	Quantitative Biology	Predicting enhancer-promoter interaction from genomic sequence with deep neural networks	https://pubmed.ncbi.nlm.nih.gov/34113473/	—
+regulatory	2019	BMC Bioinformatics	Predicting enhancers in mammalian genomes using supervised hidden Markov models	https://pubmed.ncbi.nlm.nih.gov/30917778/	—
+variant	2026	Nature	Advancing regulatory variant effect prediction with AlphaGenome	https://pubmed.ncbi.nlm.nih.gov/41606153/	https://github.com/google-deepmind/alphagenome_research
+variant	2026	Nature Genetics	Decoding common and rare noncoding variant effects across cellular and developmental contexts	https://pubmed.ncbi.nlm.nih.gov/42298188/	—
+variant	2025	Nature Computational Science	Predicting the regulatory impacts of noncoding variants on gene expression through epigenomic integration across tissues and single-cell landscapes	https://pubmed.ncbi.nlm.nih.gov/41006627/	—
+variant	2024	Annual Review of Genomics and Human Genetics	Deep Learning Sequence Models for Transcriptional Regulation	https://pubmed.ncbi.nlm.nih.gov/38594933/	—
+variant	2023	Genomics, Proteomics & Bioinformatics	RegVar: Tissue-specific Prioritization of Non-coding Regulatory Variants	https://pubmed.ncbi.nlm.nih.gov/34973416/	—
+variant	2023	Annual Review of Biomedical Data Science	Toward Identification of Functional Sequences and Variants in Noncoding DNA	https://pubmed.ncbi.nlm.nih.gov/37262323/	—
+variant	2019	PLOS Genetics	GRAM: A GeneRAlized Model to predict the molecular effect of a non-coding variant in a cell-type specific manner	https://pubmed.ncbi.nlm.nih.gov/31469829/	—
+variant	2015	Nature Methods	Predicting effects of noncoding variants with deep learning-based sequence model	https://pubmed.ncbi.nlm.nih.gov/26301843/	—
+expression	2026	Nature Communications	EPInformer: scalable and integrative prediction of gene expression from promoter-enhancer sequences with multimodal epigenomic profiles	https://pubmed.ncbi.nlm.nih.gov/41832145/	—
+expression	2025	Nature Reviews Genetics	Predicting gene expression from DNA sequence using deep learning models	https://pubmed.ncbi.nlm.nih.gov/40360798/	—
+expression	2024	HGG Advances	Enhancing personalized gene expression prediction from DNA sequences using genomic foundation models	https://pubmed.ncbi.nlm.nih.gov/39205391/	—
+expression	2020	Cell Reports	Predicting mRNA Abundance Directly from Genomic Sequence Using Deep Convolutional Neural Networks	https://pubmed.ncbi.nlm.nih.gov/32433972/	—
+expression	2004	Cell	Predicting gene expression from sequence	https://pubmed.ncbi.nlm.nih.gov/15084257/	—
+genome3d	2026	Bioinformatics	Chiron3D: an interpretable deep learning framework for understanding the DNA code of chromatin looping	https://pubmed.ncbi.nlm.nih.gov/42635245/	—
+genome3d	2026	Nucleic Acids Research	Deciphering the 3D genome organization across species from Hi-C data	https://pubmed.ncbi.nlm.nih.gov/41556344/	—
+genome3d	2026	IEEE TCBB	GAT-HiC: Efficient Reconstruction of 3D Chromosome Structure via Residual Graph Attention Neural Networks	https://pubmed.ncbi.nlm.nih.gov/41247902/	—
+genome3d	2025	ISMB/ECCB · Bioinformatics	Unicorn: enhancing single-cell Hi-C data with blind super-resolution for 3D genome structure reconstruction	https://doi.org/10.1093/bioinformatics/btaf177	—
+genome3d	2024	BMC Genomics	HiCDiffusion - diffusion-enhanced, transformer-based prediction of chromatin interactions from DNA sequences	https://pubmed.ncbi.nlm.nih.gov/39407104/	—
+genome3d	2023	Nucleic Acids Research	A generalizable framework to comprehensively predict epigenome, chromatin organization, and transcriptome	https://pubmed.ncbi.nlm.nih.gov/37224527/	—
+genome3d	2022	Nature Genetics	Sequence-based modeling of three-dimensional genome architecture from kilobase to chromosome scale	https://pubmed.ncbi.nlm.nih.gov/35551308/	https://github.com/jzhoulab/orca
+genome3d	2020	Nature Methods	Predicting 3D genome folding from DNA sequence with Akita	https://pubmed.ncbi.nlm.nih.gov/33046897/	—
+genome3d	2017	Nucleic Acids Research	Characteristic arrangement of nucleosomes is predictive of chromatin interactions at kilobase resolution	https://pubmed.ncbi.nlm.nih.gov/29036650/	—
+genomebench	2026	Genome Biology	Benchmarking DNA foundation models for zero-shot variant effect prediction shows the importance of context, training, and architecture	https://pubmed.ncbi.nlm.nih.gov/43015900/	—
+genomebench	2026	BioData Mining	Benchmarking genomic foundation models for binary classification of gene fusion breakpoints from DNA sequences	https://pubmed.ncbi.nlm.nih.gov/41943075/	—
+genomebench	2026	ICLR	Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?	https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b09bb02b90584e2be94ff3ae09289bc-Abstract-Conference.html	—
+genomebench	2025	Nature Communications	Benchmarking DNA foundation models for genomic and genetic tasks	https://pubmed.ncbi.nlm.nih.gov/41315262/	—
+genomebench	2025	Computational and Structural Biotechnology Journal	Benchmarking DNA large language models on quadruplexes	https://pubmed.ncbi.nlm.nih.gov/40160857/	—
+genomebench	2024	ICLR	BEND: Benchmarking DNA Language Models on Biologically Meaningful Tasks	https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html	—
+genomebench	2024	NeurIPS	DART-Eval: A Comprehensive DNA Language Model Evaluation Benchmark on Regulatory DNA	https://proceedings.neurips.cc/paper_files/paper/2024/hash/71998bfc3217ffe1cca1ee084dfadadd-Abstract-Datasets_and_Benchmarks_Track.html	—
+rlm	2026	RNA Biology	AI foundation models for RNA biology	https://pubmed.ncbi.nlm.nih.gov/41873866/	—
+rlm	2025	ICLR	Beyond Sequence: Impact of Geometric Context for RNA Property Prediction	https://proceedings.iclr.cc/paper_files/paper/2025/hash/55d4e6e1a0557d3d9e3140966c1db533-Abstract-Conference.html	—
+rlm	2025	Briefings in Bioinformatics	Comprehensive benchmarking of large language models for RNA secondary structure prediction	https://pubmed.ncbi.nlm.nih.gov/40205851/	—
+rlm	2025	NeurIPS	Equi-mRNA: Protein Translation Equivariant Encoding for mRNA Language Models	https://proceedings.neurips.cc/paper_files/paper/2025/hash/26b29949d018e29dc59053511495ac8c-Abstract-Conference.html	—
+rlm	2025	Cell Systems	ProtRNA: A protein-derived RNA language model by cross-modality transfer learning	https://pubmed.ncbi.nlm.nih.gov/40848715/	—
+rlm	2025	Nature Communications	RiNALMo: general-purpose RNA language models can generalize well on structure prediction tasks	https://pubmed.ncbi.nlm.nih.gov/40593636/	https://github.com/lbcb-sci/RiNALMo
+rlm	2024	NeurIPS	BEACON: Benchmark for Comprehensive RNA Tasks and Language Models	https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8ea503d91320fcfe12cba61c8a6d285-Abstract.html	—
+rlm	2024	Nature Machine Intelligence	Multi-purpose RNA language modelling with motif-aware pretraining and type-guided fine-tuning	https://www.nature.com/articles/s42256-024-00836-4	https://github.com/CatIIIIIIII/RNAErnie
+rlm	2024	Nucleic Acids Research	Multiple sequence alignment-based RNA language model and its application to structural inference	https://pubmed.ncbi.nlm.nih.gov/37941140/	https://github.com/yikunpku/RNA-MSM
+rlm	2022	NAR Genomics and Bioinformatics	Informative RNA base embedding for RNA structural alignment and clustering by deep representation learning	https://pubmed.ncbi.nlm.nih.gov/35211670/	https://github.com/mana438/RNABERT
+rlm	2022	arXiv	Interpretable RNA Foundation Model from Unannotated Data for Highly Accurate RNA Structure and Function Predictions	https://arxiv.org/abs/2204.00300	https://github.com/ml4bio/RNA-FM
+fold	2026	RNA	Improving RNA secondary structure prediction through expanded training data	https://pubmed.ncbi.nlm.nih.gov/42680564/	—
+fold	2026	Nucleic Acids Research	Limits of deep-learning-based RNA prediction methods	https://pubmed.ncbi.nlm.nih.gov/42635124/	—
+fold	2026	ICLR	NC-Bench and NCfold: A Benchmark and Closed-Loop Framework for RNA Non-Canonical Base-Pair Prediction	https://proceedings.iclr.cc/paper_files/paper/2026/hash/dbdc7a9779ce0278c6e43b62c7e97759-Abstract-Conference.html	—
+fold	2025	ICLR	DEPfold: RNA Secondary Structure Prediction as Dependency Parsing	https://proceedings.iclr.cc/paper_files/paper/2025/hash/1ad84bf5a6711cb9541c8976617cc00f-Abstract-Conference.html	—
+fold	2025	ICLR	Size-Generalizable RNA Structure Evaluation by Exploring Hierarchical Geometries	https://proceedings.iclr.cc/paper_files/paper/2025/hash/691fe5a436d53e23c08fbbb2da529617-Abstract-Conference.html	—
+fold	2025	Bioinformatics	TVAE-RNA: ensemble-based RNA secondary structure prediction via transformer variational autoencoders	https://pubmed.ncbi.nlm.nih.gov/40981507/	—
+fold	2024	Briefings in Bioinformatics	RNADiffFold: generative RNA secondary structure prediction using discrete diffusion models	https://pubmed.ncbi.nlm.nih.gov/39581872/	—
+fold	2023	Molecular Informatics	AliNA - a deep learning program for RNA secondary structure prediction	https://pubmed.ncbi.nlm.nih.gov/37710142/	https://github.com/Arty40m/AliNA
+fold	2023	Computers in Biology and Medicine	GCNfold: A novel lightweight model with valid extractors for RNA secondary structure prediction	https://pubmed.ncbi.nlm.nih.gov/37487383/	https://github.com/EnbinYang/GCNfold
+fold	2023	Briefings in Bioinformatics	Machine learning for RNA 2D structure prediction benchmarked on experimental data	https://pubmed.ncbi.nlm.nih.gov/37096592/	—
+fold	2022	Frontiers in Bioinformatics	Caveats to Deep Learning Approaches to RNA Secondary Structure Prediction	https://pubmed.ncbi.nlm.nih.gov/36304289/	—
+fold	2022	Nucleic Acids Research	UFold: fast and accurate RNA secondary structure prediction with deep learning	https://pubmed.ncbi.nlm.nih.gov/34792173/	—
+splice	2026	Nucleic Acids Research	SpliceSelectNet: a hierarchical Transformer-based deep learning model for splice site prediction	https://pubmed.ncbi.nlm.nih.gov/42328788/	—
+splice	2026	Plant Communications	UniSplicer: A deep-learning framework for accurate splice-site prediction and splice-altering mutation detection across diverse taxa	https://pubmed.ncbi.nlm.nih.gov/41476368/	—
+splice	2024	Briefings in Bioinformatics	Self-supervised learning on millions of primary RNA sequences from 72 vertebrates improves sequence-based RNA splicing prediction	https://pubmed.ncbi.nlm.nih.gov/38605640/	https://github.com/biomed-AI/SpliceBERT
+splice	2020	Journal of Bioinformatics and Computational Biology	EDeepSSP: Explainable deep neural networks for exact splice sites prediction	https://pubmed.ncbi.nlm.nih.gov/32696716/	—
+splice	2020	Gene	Splice2Deep: An ensemble of deep convolutional neural networks for improved splice site prediction in genomic DNA	https://pubmed.ncbi.nlm.nih.gov/34493371/	—
+splice	2019	Cell	Predicting Splicing from Primary Sequence with Deep Learning	https://pubmed.ncbi.nlm.nih.gov/30661751/	—
+splice	2018	Journal of Computational Biology	Human Splice-Site Prediction with Deep Neural Networks	https://pubmed.ncbi.nlm.nih.gov/29668310/	—
+rbp	2026	IEEE TCBB	GMC-Bind: A Multimodal Framework for RNA-Protein Binding Site Prediction With Bidirectional Cross-Attentional Fusion	https://pubmed.ncbi.nlm.nih.gov/42235009/	—
+rbp	2025	ISMB/ECCB · Bioinformatics	Precise prediction of hotspot residues in protein–RNA complexes using graph attention networks and pretrained protein language models	https://doi.org/10.1093/bioinformatics/btaf197	—
+rbp	2025	Analytical Biochemistry	PreRBP: Interpretable deep learning for RNA-protein binding site prediction with attention mechanism	https://pubmed.ncbi.nlm.nih.gov/40914406/	—
+rbp	2025	BMC Biology	RBPsuite 2.0: an updated RNA-protein binding site prediction suite with high coverage on species and proteins based on deep learning	https://pubmed.ncbi.nlm.nih.gov/40069726/	—
+rbp	2023	IEEE/ACM TCBB	MCNN: Multiple Convolutional Neural Networks for RNA-Protein Binding Sites Prediction	https://pubmed.ncbi.nlm.nih.gov/35471886/	—
+rbp	2023	Methods in Molecular Biology	Prediction of Dynamic RBP-RNA Interactions Using PrismNet	https://pubmed.ncbi.nlm.nih.gov/36227565/	—
+rbp	2023	IEEE/ACM TCBB	Self-Attention Based Neural Network for Predicting RNA-Protein Binding Sites	https://pubmed.ncbi.nlm.nih.gov/36067103/	—
+rbp	2022	IEEE/ACM TCBB	A Deep Learning Model for RNA-Protein Binding Preference Prediction Based on Hierarchical LSTM and Attention Network	https://pubmed.ncbi.nlm.nih.gov/32750884/	—
+rbp	2022	Journal of Biomolecular Structure & Dynamics	DeepA-RBPBS: A hybrid convolution and recurrent neural network combined with attention mechanism for predicting RBP binding site	https://pubmed.ncbi.nlm.nih.gov/33272122/	—
+rbp	2022	Journal of Molecular Biology	RBPBind: Quantitative Prediction of Protein-RNA Interactions	https://pubmed.ncbi.nlm.nih.gov/35662470/	—
+rbp	2020	Genome Research	Deep neural networks for interpreting RNA-binding protein target preferences	https://pubmed.ncbi.nlm.nih.gov/31992613/	—
+rbp	2020	BMC Genomics	RBPsuite: RNA-protein binding sites prediction suite based on deep learning	https://pubmed.ncbi.nlm.nih.gov/33297946/	—
+ncrna	2026	NAR Genomics and Bioinformatics	FLYNC: a machine-learning-driven framework for discovering long noncoding RNAs in Drosophila melanogaster	https://pubmed.ncbi.nlm.nih.gov/41551930/	—
+ncrna	2026	RNA Biology	HyLnc: a hybrid deep learning and feature-based approach for long non-coding RNA prediction	https://pubmed.ncbi.nlm.nih.gov/42716909/	—
+ncrna	2025	BMC Biology	An ensemble deep learning framework for multi-class LncRNA subcellular localization with innovative encoding strategy	https://pubmed.ncbi.nlm.nih.gov/39984880/	—
+ncrna	2022	Scientific Reports	LncDC: a machine learning-based tool for long non-coding RNA detection from RNA-Seq data	https://pubmed.ncbi.nlm.nih.gov/36351980/	https://github.com/lim74/LncDC
+ncrna	2021	Briefings in Bioinformatics	A systematic evaluation of the computational tools for lncRNA identification	https://pubmed.ncbi.nlm.nih.gov/34368833/	—
+ncrna	2021	Briefings in Functional Genomics	A systematic review of computational methods for predicting long noncoding RNAs	https://pubmed.ncbi.nlm.nih.gov/33754153/	—
+ncrna	2021	Briefings in Functional Genomics	Identification of long noncoding RNAs with machine learning methods: a review	https://pubmed.ncbi.nlm.nih.gov/33758917/	—
+ncrna	2021	Functional & Integrative Genomics	LncMachine: a machine learning algorithm for long noncoding RNA annotation in plants	https://pubmed.ncbi.nlm.nih.gov/33635499/	—
+ncrna	2020	Methods in Molecular Biology	Machine Learning-Based Annotation of Long Noncoding RNAs Using PLncPRO	https://pubmed.ncbi.nlm.nih.gov/31893451/	—
+ncrna	2015	Bioinformatics	LncRNA-ID: Long non-coding RNA IDentification using balanced random forests	https://pubmed.ncbi.nlm.nih.gov/26315901/	https://github.com/zhangy72/LncRNA-ID
+ncrna	2015	Molecular BioSystems	lncRNA-MFDL: identification of human long non-coding RNAs by fusing multiple features and using deep learning	https://pubmed.ncbi.nlm.nih.gov/25588719/	—
+clm	2026	Bioinformatics	Bayesian hyperparameter optimization improves scGPT fine-tuning for single-cell multi-omics integration	https://pubmed.ncbi.nlm.nih.gov/42286785/	—
+clm	2026	Advanced Science	Evaluating the Utilities of Foundation Models in Single-Cell Data Analysis	https://pubmed.ncbi.nlm.nih.gov/41869863/	—
+clm	2026	Cell Reports Methods	stFormer integrates spatial ligand signaling into a foundation model for spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/42815472/	—
+clm	2026	Science	TranscriptFormer: A generative cell atlas across 1.5 billion years of evolution	https://pubmed.ncbi.nlm.nih.gov/42096520/	https://github.com/czi-ai/TranscriptFormer
+clm	2026	Nature	Universal cell embedding provides a foundation model for cell biology	https://www.nature.com/articles/s41586-026-10689-z	https://github.com/snap-stanford/UCE
+clm	2026	ICLR	VCWorld: A Biological World Model for Virtual Cell Simulation	https://proceedings.iclr.cc/paper_files/paper/2026/hash/767ff070c27c8954babe74eccf3fbe91-Abstract-Conference.html	—
+clm	2025	ICML	PertEval-scFM: Benchmarking Single-Cell Foundation Models for Perturbation Effect Prediction	https://proceedings.mlr.press/v267/wenteler25a.html	—
+clm	2025	ICML	sciLaMA: A Single-Cell Representation Learning Framework to Leverage Prior Knowledge from Large Language Models	https://proceedings.mlr.press/v267/hu25aa.html	—
+clm	2025	Nature Communications	scPRINT: pre-training on 50 million cells allows robust gene network predictions	https://www.nature.com/articles/s41467-025-58699-1	https://github.com/cantinilab/scPRINT
+clm	2025	ICML	scSSL-Bench: Benchmarking Self-Supervised Learning for Single-Cell Data	https://proceedings.mlr.press/v267/ovcharenko25a.html	—
+clm	2025	Nature Biomedical Engineering	Simple and effective embedding model for single-cell biology built from ChatGPT	https://www.nature.com/articles/s41551-024-01284-6	https://github.com/yiqunchen/GenePT
+clm	2025	NeurIPS	Tabula: A Tabular Self-Supervised Foundation Model for Single-Cell Transcriptomics	https://proceedings.neurips.cc/paper_files/paper/2025/hash/95d590995a8722259c61e094b62b25ac-Abstract-Conference.html	—
+clm	2025	Genome Biology	Zero-shot evaluation reveals limitations of single-cell foundation models	https://pubmed.ncbi.nlm.nih.gov/40251685/	—
+clm	2024	NeurIPS	Cell ontology guided transcriptome foundation model	https://proceedings.neurips.cc/paper_files/paper/2024/hash/0be40478ab6ee0006ee3b38b158bbc8f-Abstract-Conference.html	—
+clm	2024	ICML	Cell2Sentence: Teaching Large Language Models the Language of Biology	https://proceedings.mlr.press/v235/levine24a.html	https://github.com/vandijklab/Cell2Sentence
+clm	2024	ICLR	CellPLM: Pre-training of Cell Language Model Beyond Single Cells	https://openreview.net/forum?id=BKXvPDekud	https://github.com/OmicsML/CellPLM
+clm	2024	Nature Methods	Large-scale foundation model on single-cell transcriptomics	https://www.nature.com/articles/s41592-024-02305-7	https://github.com/biomap-research/scFoundation
+clm	2024	Nature Methods	scGPT: toward building a foundation model for single-cell multi-omics using generative AI	https://www.nature.com/articles/s41592-024-02201-0	https://github.com/bowang-lab/scGPT
+clm	2023	Nature	Transfer learning enables predictions in network biology	https://pubmed.ncbi.nlm.nih.gov/37258680/	—
+clm	2022	Nature Machine Intelligence	scBERT as a large-scale pretrained deep language model for cell type annotation of single-cell RNA-seq data	https://www.nature.com/articles/s42256-022-00534-z	https://github.com/TencentAILabHealthcare/scBERT
+annotation	2025	Chinese Medical Sciences Journal	scPANDA: PAN-Blood Data Annotator with a 10-Million Single-Cell Atlas	https://pubmed.ncbi.nlm.nih.gov/40164519/	—
+annotation	2024	Heliyon	Identification of kidney cell types in scRNA-seq and snRNA-seq data using machine learning algorithms	https://pubmed.ncbi.nlm.nih.gov/39403515/	—
+annotation	2023	Bioinformatics	Hierarchical and automated cell-type annotation and inference of cancer cell of origin with Census	https://pubmed.ncbi.nlm.nih.gov/38011649/	—
+annotation	2022	Bioinformatics	MACA: marker-based automatic cell-type annotation for single-cell expression data	https://pubmed.ncbi.nlm.nih.gov/34935911/	—
+annotation	2019	Nature Immunology	Reference-based analysis of lung single-cell sequencing reveals a transitional profibrotic macrophage	https://pubmed.ncbi.nlm.nih.gov/30643263/	—
+batch	2023	Bioinformatics	SCIBER: a simple method for removing batch effects from single-cell RNA-sequencing data	https://pubmed.ncbi.nlm.nih.gov/36548380/	—
+batch	2022	Nature Methods	Benchmarking atlas-level data integration in single-cell genomics	https://pubmed.ncbi.nlm.nih.gov/34949812/	—
+batch	2022	Briefings in Bioinformatics	Integrating single-cell datasets with ambiguous batch information by incorporating molecular network features	https://pubmed.ncbi.nlm.nih.gov/34553223/	—
+batch	2022	Briefings in Bioinformatics	Scalable batch-correction approach for integrating large-scale single-cell transcriptomes	https://pubmed.ncbi.nlm.nih.gov/35947966/	—
+batch	2021	Nucleic Acids Research	Flexible comparison of batch correction methods for single-cell RNA-seq using BatchBench	https://pubmed.ncbi.nlm.nih.gov/33524142/	https://github.com/cellgeni/batchbench
+batch	2019	Nature Methods	Fast, sensitive and accurate integration of single-cell data with Harmony	https://pubmed.ncbi.nlm.nih.gov/31740819/	https://github.com/immunogenomics/harmony
+batch	2018	Nature Methods	Deep generative modeling for single-cell transcriptomics	https://pubmed.ncbi.nlm.nih.gov/30504886/	https://github.com/scverse/scvi-tools
+trajectory	2025	ISMB/ECCB · Bioinformatics	ARTEMIS integrates autoencoders and Schrödinger Bridges to predict continuous dynamics of gene expression, cell population, and perturbation from time-series single-cell data	https://doi.org/10.1093/bioinformatics/btaf218	—
+trajectory	2024	Methods in Molecular Biology	Inferring Tree-Shaped Single-Cell Trajectories with Totem	https://pubmed.ncbi.nlm.nih.gov/39068362/	—
+trajectory	2024	Nature Communications	TFvelo: gene regulation inspired RNA velocity estimation	https://pubmed.ncbi.nlm.nih.gov/38360714/	—
+trajectory	2023	Methods in Molecular Biology	A Guide to Trajectory Inference and RNA Velocity	https://pubmed.ncbi.nlm.nih.gov/36495456/	—
+trajectory	2023	BMC Bioinformatics	A robust and accurate single-cell data trajectory inference method using ensemble pseudotime	https://pubmed.ncbi.nlm.nih.gov/36803767/	—
+trajectory	2022	Journal of Molecular Biology	Dynamical Systems Model of RNA Velocity Improves Inference of Single-cell Trajectory, Pseudo-time and Gene Regulation	https://pubmed.ncbi.nlm.nih.gov/35489382/	—
+trajectory	2022	Bioinformatics	scShaper: an ensemble method for fast and accurate linear trajectory inference from single-cell RNA-seq data	https://pubmed.ncbi.nlm.nih.gov/34888622/	—
+trajectory	2022	Cell Reports Methods	Simulation-based inference of differentiation trajectories from RNA velocity fields	https://pubmed.ncbi.nlm.nih.gov/36590685/	—
+trajectory	2021	Cell Reports Methods	Inference of high-resolution trajectories in single-cell RNA-seq data by using RNA velocity	https://pubmed.ncbi.nlm.nih.gov/35474895/	—
+trajectory	2019	Nature Biotechnology	A comparison of single-cell trajectory inference methods	https://pubmed.ncbi.nlm.nih.gov/30936559/	https://github.com/dynverse/dynbenchmark
+trajectory	2019	Methods in Molecular Biology	Pseudotime Reconstruction Using TSCAN	https://pubmed.ncbi.nlm.nih.gov/30758823/	—
+trajectory	2018	Nature	RNA velocity of single cells	https://pubmed.ncbi.nlm.nih.gov/30089906/	—
+perturb	2026	Science Advances	A systematic comparison of single-cell perturbation response prediction models	https://pubmed.ncbi.nlm.nih.gov/42715312/	—
+perturb	2026	Nature Methods	Benchmarking algorithms for generalizable single-cell perturbation response prediction	https://pubmed.ncbi.nlm.nih.gov/41381899/	—
+perturb	2026	Scientific Reports	Benchmarking the prediction of responding cells to perturbations affecting both gene expression and cellular abundance using scRNA sequencing	https://pubmed.ncbi.nlm.nih.gov/42185477/	—
+perturb	2026	Nature Machine Intelligence	Conditional Monge Gap enables generalizable single-cell perturbation modelling	https://www.nature.com/articles/s42256-026-01242-8	—
+perturb	2026	Cell	Predicting cellular responses to perturbation across diverse contexts with State	https://pubmed.ncbi.nlm.nih.gov/42673963/	—
+perturb	2026	Advanced Science	Predicting Single-Cell Perturbation Responses Across Biological Contexts With a Deep Generative Model Integrating Optimal Transport	https://pubmed.ncbi.nlm.nih.gov/42667121/	—
+perturb	2026	ICLR	scDFM: Distributional Flow Matching Model for Robust Single-Cell Perturbation Prediction	https://proceedings.iclr.cc/paper_files/paper/2026/hash/75f029a1289a47aa99c86588239f0c12-Abstract-Conference.html	—
+perturb	2025	AISTATS	Cross-modality Matching and Prediction of Perturbation Responses with Labeled Gromov-Wasserstein Optimal Transport	https://proceedings.mlr.press/v258/ryu25a.html	—
+perturb	2025	Nature Methods	Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines	https://pubmed.ncbi.nlm.nih.gov/40759747/	—
+perturb	2025	ICLR	Estimation of single-cell and tissue perturbation effect in spatial transcriptomics via Spatial Causal Disentanglement	https://proceedings.iclr.cc/paper_files/paper/2025/hash/f8d8d09728100b1947d6add8ec625d56-Abstract-Conference.html	—
+perturb	2025	ISMB/ECCB · Bioinformatics	Fast and scalable Wasserstein-1 neural optimal transport solver for single-cell perturbation prediction	https://doi.org/10.1093/bioinformatics/btaf253	—
+perturb	2025	ISMB/ECCB · Bioinformatics	GPO-VAE: modeling explainable gene perturbation responses utilizing GRN-aligned parameter optimization	https://doi.org/10.1093/bioinformatics/btaf256	—
+perturb	2025	NeurIPS	PerturBench: Benchmarking Machine Learning Models for Cellular Perturbation Analysis	https://proceedings.neurips.cc/paper_files/paper/2025/hash/8aee537279a66ced96319dfca3c00002-Abstract-Datasets_and_Benchmarks_Track.html	—
+perturb	2025	Molecular Systems Biology	PerturbNet predicts single-cell responses to unseen chemical and genetic perturbations	https://pubmed.ncbi.nlm.nih.gov/40640612/	—
+perturb	2025	NeurIPS	PRESCRIBE: Predicting Single-Cell Responses with Bayesian Estimation	https://proceedings.neurips.cc/paper_files/paper/2025/hash/d6383e7643415842b48a5077a1b09c98-Abstract-Conference.html	—
+perturb	2024	NeurIPS	A benchmark for prediction of transcriptomic responses to chemical perturbations across cell types	https://proceedings.neurips.cc/paper_files/paper/2024/hash/24c4d51f3ef48dd2dbab78243ecb26a1-Abstract-Datasets_and_Benchmarks_Track.html	—
+perturb	2024	NeurIPS	Learning Identifiable Factorized Causal Representations of Cellular Responses	https://proceedings.neurips.cc/paper_files/paper/2024/hash/dc4f891373d19087d1ddda33e81e00e4-Abstract-Conference.html	—
+perturb	2024	Nature Biotechnology	Predicting transcriptional outcomes of novel multigene perturbations with GEARS	https://pubmed.ncbi.nlm.nih.gov/37592036/	https://github.com/snap-stanford/GEARS
+perturb	2024	Bioinformatics	scPRAM accurately predicts single-cell gene expression perturbation response based on attention mechanism	https://pubmed.ncbi.nlm.nih.gov/38625746/	—
+perturb	2023	Molecular Systems Biology	Predicting cellular responses to complex perturbations in high-throughput screens	https://pubmed.ncbi.nlm.nih.gov/37154091/	—
+perturb	2022	NeurIPS	Predicting Cellular Responses to Novel Drug Perturbations at a Single-Cell Resolution	https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract.html	https://github.com/theislab/chemCPA
+perturb	2019	Nature Methods	scGen predicts single-cell perturbation responses	https://pubmed.ncbi.nlm.nih.gov/31363220/	https://github.com/theislab/scgen
+dti	2026	IEEE JBHI	Adaptive Feature Selection With Hierarchical Learning for Drug-Target Interaction Prediction	https://pubmed.ncbi.nlm.nih.gov/41911134/	—
+dti	2026	Molecular Informatics	ADME-DTI: Augmented Deep Meta Ensemble for Drug-Target Interaction Prediction	https://pubmed.ncbi.nlm.nih.gov/42057604/	—
+dti	2026	Computer Methods in Biomechanics and Biomedical Engineering	Deep contrastive learning method for drug-target interactions prediction	https://pubmed.ncbi.nlm.nih.gov/41744319/	—
+dti	2026	IEEE JBHI	FGMDTI: Fine-grained Multimodal Learning for Drug-Target Interaction Prediction via Bidirectional Cross-Attention	https://pubmed.ncbi.nlm.nih.gov/42848566/	—
+dti	2026	ICLR	GRAM-DTI: Adaptive Multimodal Representation Learning for Drug–Target Interaction Prediction	https://proceedings.iclr.cc/paper_files/paper/2026/hash/af2c2cc29f048742d1d51cf6cc4660cf-Abstract-Conference.html	—
+dti	2025	AAAI	R-DTI: Drug Target Interaction Prediction Based on Second-Order Relevance Exploration	https://ojs.aaai.org/index.php/AAAI/article/download/33909/36064	—
+dti	2025	ISMB/ECCB · Bioinformatics	Top-DTI: integrating topological deep learning and large language models for drug–target interaction prediction	https://doi.org/10.1093/bioinformatics/btaf183	—
+dti	2024	JCIM	MGNDTI: A Drug-Target Interaction Prediction Framework Based on Multimodal Representation Learning and the Gating Mechanism	https://pubmed.ncbi.nlm.nih.gov/39137398/	—
+dti	2024	IEEE/ACM TCBB	Predicting Drug-Target Interactions Via Dual-Stream Graph Neural Network	https://pubmed.ncbi.nlm.nih.gov/36074878/	—
+dti	2022	Methods	DeepFusion: A deep learning based multi-scale feature fusion method for predicting drug-target interactions	https://pubmed.ncbi.nlm.nih.gov/35219861/	—
+dti	2021	Computational Biology and Chemistry	GanDTI: A multi-task neural network for drug-target interaction prediction	https://pubmed.ncbi.nlm.nih.gov/33799080/	—
+dti	2021	Bioinformatics	MolTrans: Molecular Interaction Transformer for drug-target interaction prediction	https://pubmed.ncbi.nlm.nih.gov/33070179/	https://github.com/kexinhuang12345/MolTrans
+affinity	2026	IEEE JBHI	Geometric Deep Learning for Protein-Ligand Affinity Prediction With Hybrid Message Passing Strategies	https://pubmed.ncbi.nlm.nih.gov/40748800/	—
+affinity	2026	IEEE TCBB	KEPLA: A Knowledge-Enhanced Deep Learning Framework for Accurate Protein-Ligand Binding Affinity Prediction	https://pubmed.ncbi.nlm.nih.gov/42479529/	—
+affinity	2026	JCIM	MambaTransDTA: A Hybrid Mamba-Transformer Architecture for Accurate Drug-Target Binding Affinity Prediction	https://pubmed.ncbi.nlm.nih.gov/41406376/	—
+affinity	2025	NeurIPS	DecoyDB: A Dataset for Graph Contrastive Learning in Protein-Ligand Binding Affinity Prediction	https://proceedings.neurips.cc/paper_files/paper/2025/hash/5482008bd0d451bb3ec69f966c925704-Abstract-Datasets_and_Benchmarks_Track.html	—
+affinity	2025	NeurIPS	ForceFM: Enhancing Protein-Ligand Predictions through Force-Guided Flow Matching	https://proceedings.neurips.cc/paper_files/paper/2025/hash/b3ee701cea4872c41356f32592a72289-Abstract-Conference.html	—
+affinity	2025	Pharmaceuticals	GNNSeq: A Sequence-Based Graph Neural Network for Predicting Protein-Ligand Binding Affinity	https://pubmed.ncbi.nlm.nih.gov/40143108/	—
+affinity	2025	ISMB/ECCB · Bioinformatics	MixingDTA: improved drug–target affinity prediction by extending mixup with guilt-by-association	https://doi.org/10.1093/bioinformatics/btaf238	—
+affinity	2025	ACS Bio & Med Chem Au	PLAIG: Protein-Ligand Binding Affinity Prediction Using a Novel Interaction-Based Graph Neural Network Framework	https://pubmed.ncbi.nlm.nih.gov/40556781/	—
+affinity	2025	ICLR	Rethinking the generalization of drug target affinity prediction algorithms via similarity aware evaluation	https://proceedings.iclr.cc/paper_files/paper/2025/hash/7172e147d916eef4cb1eb30016ce725f-Abstract-Conference.html	—
+affinity	2025	NeurIPS	Towards precision protein-ligand affinity prediction benchmark: A Complete and Modification-Aware DAVIS Dataset	https://proceedings.neurips.cc/paper_files/paper/2025/hash/6490720ac177001f7c937f941cfb1ae0-Abstract-Datasets_and_Benchmarks_Track.html	—
+affinity	2024	JCIM	PLANET: A Multi-objective Graph Neural Network Model for Protein-Ligand Binding Affinity Prediction	https://pubmed.ncbi.nlm.nih.gov/37319418/	—
+affinity	2023	Interdisciplinary Sciences, Computational Life Sciences	A Multi-perspective Model for Protein-Ligand-Binding Affinity Prediction	https://pubmed.ncbi.nlm.nih.gov/37815680/	—
+affinity	2023	Computers in Biology and Medicine	Geometric graph learning with extended atom-types features for protein-ligand binding affinity prediction	https://pubmed.ncbi.nlm.nih.gov/37515872/	—
+affinity	2023	Bioinformatics	GraphscoreDTA: optimized graph neural network for protein-ligand binding affinity prediction	https://pubmed.ncbi.nlm.nih.gov/37225408/	—
+affinity	2023	Physical Chemistry Chemical Physics	Ligand binding affinity prediction with fusion of graph neural networks and 3D structure-based complex graph	https://pubmed.ncbi.nlm.nih.gov/37655493/	https://github.com/LinaDongXMU/FGNN
+affinity	2018	Bioinformatics	DeepDTA: deep drug-target binding affinity prediction	https://pubmed.ncbi.nlm.nih.gov/30423097/	https://github.com/hkmztrk/DeepDTA
+dock	2026	The AAPS Journal	Benchmarking Single-Pose Docking, Consensus Rescoring, and Supervised ML on the LIT-PCBA Library: A Critical Evaluation of DiffDock, AutoDock-GPU, GNINA, and DiffDock-NMDN	https://pubmed.ncbi.nlm.nih.gov/43167458/	—
+dock	2026	JCIM	DiffDock-Glide: A Hybrid Physics-Based and Data-Driven Approach to Molecular Docking	https://pubmed.ncbi.nlm.nih.gov/42023722/	—
+dock	2025	NeurIPS	FIGRDock: Fast Interaction-Guided Regression for Flexible Docking	https://proceedings.neurips.cc/paper_files/paper/2025/hash/7c04aea54c2a60a632a47bd451cd2849-Abstract-Conference.html	—
+dock	2025	ISMB/ECCB · Bioinformatics	FlowDock: Geometric flow matching for generative protein–ligand docking and affinity prediction	https://doi.org/10.1093/bioinformatics/btaf187	—
+dock	2025	JCIM	Normalized Protein-Ligand Distance Likelihood Score for End-to-End Blind Docking and Virtual Screening	https://pubmed.ncbi.nlm.nih.gov/39823352/	—
+dock	2025	NeurIPS	Template-Guided 3D Molecular Pose Generation via Flow Matching and Differentiable Optimization	https://proceedings.neurips.cc/paper_files/paper/2025/hash/5975754c7650dfee0682e06e1fec0522-Abstract-Conference.html	—
+dock	2025	NeurIPS	UniSite: The First Cross-Structure Dataset and Learning Framework for End-to-End Ligand Binding Site Detection	https://proceedings.neurips.cc/paper_files/paper/2025/hash/94f093b41fc2666376fb1f667fe282f3-Abstract-Conference.html	—
+dock	2024	NeurIPS	DeltaDock: A Unified Framework for Accurate, Efficient, and Physically Reliable Molecular Docking	https://proceedings.neurips.cc/paper_files/paper/2024/hash/cd97da5366de69250442901abcdd4c0a-Abstract-Conference.html	—
+dock	2024	Chemical Science	PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences	https://pubmed.ncbi.nlm.nih.gov/38425520/	https://github.com/maabuu/posebusters
+dock	2024	ICML	Re-Dock: Towards Flexible and Realistic Molecular Docking with Diffusion Bridge	https://proceedings.mlr.press/v235/huang24ag.html	—
+dock	2023	Briefings in Bioinformatics	A fully differentiable ligand pose optimization framework guided by deep learning and a traditional scoring function	https://pubmed.ncbi.nlm.nih.gov/36502369/	—
+dock	2023	ICLR	DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking	https://openreview.net/forum?id=kKF8_K-mBbS	https://github.com/gcorso/DiffDock
+dock	2023	Nature Computational Science	Efficient and accurate large library ligand docking with KarmaDock	https://pubmed.ncbi.nlm.nih.gov/38177786/	—
+dock	2023	NeurIPS	FABind: Fast and Accurate Protein-Ligand Binding	https://proceedings.neurips.cc/paper_files/paper/2023/hash/aee1de5f335558b546b7e58c380be087-Abstract.html	—
+dock	2023	IEEE Transactions on Nanobioscience	ViTScore: A Novel Three-Dimensional Vision Transformer Method for Accurate Prediction of Protein-Ligand Docking Poses	https://pubmed.ncbi.nlm.nih.gov/37159314/	—
+dock	2021	JCIM	DeepBSP-a Machine Learning Method for Accurate Prediction of Protein-Ligand Docking Structures	https://pubmed.ncbi.nlm.nih.gov/33979150/	—
+dock	2020	JCIM	Combining Docking Pose Rank and Structure with Deep Learning Improves Protein-Ligand Binding Mode Prediction over a Baseline Docking Approach	https://pubmed.ncbi.nlm.nih.gov/32077698/	—
+ddi	2026	Journal of Computational Biology	Asymmetric Drug-Drug Interaction Prediction Based on Generative Adversarial Networks and Knowledge Graph	https://pubmed.ncbi.nlm.nih.gov/42206523/	—
+ddi	2026	IEEE TCBB	CADGL: Context-Aware Deep Graph Learning for Predicting Drug-Drug Interactions	https://pubmed.ncbi.nlm.nih.gov/41849159/	—
+ddi	2026	Journal of Biomedical Informatics	FG-DDI: Functional group-aware graph neural networks for drug-drug interaction prediction	https://pubmed.ncbi.nlm.nih.gov/41534605/	—
+ddi	2026	Pharmaceuticals	Graph-Based Machine Learning for Predicting Drug-Drug Interactions: A Systematic Review	https://pubmed.ncbi.nlm.nih.gov/42653722/	—
+ddi	2026	IEEE JBHI	LLM-DDI: Leveraging Large Language Models for Drug-Drug Interaction Prediction on Biomedical Knowledge Graph	https://pubmed.ncbi.nlm.nih.gov/40601466/	—
+ddi	2026	IEEE JBHI	MEDL-DDI: Example-Driven Learning With Multi-Source Features for Predicting Drug-Drug Interaction	https://pubmed.ncbi.nlm.nih.gov/41452686/	—
+ddi	2026	Computational Biology and Chemistry	RxPairEvid and GraphFusion: Multimodal pharmacovigilance and mechanistic knowledge-graph evidence for drug-drug interaction prediction	https://pubmed.ncbi.nlm.nih.gov/41946027/	—
+ddi	2024	IEEE JBHI	Geometric Molecular Graph Representation Learning Model for Drug-Drug Interactions Prediction	https://pubmed.ncbi.nlm.nih.gov/39226203/	—
+ddi	2024	AAAI	MKG-FENN: A Multimodal Knowledge Graph Fused End-to-End Neural Network for Accurate Drug–Drug Interaction Prediction	https://ojs.aaai.org/index.php/AAAI/article/download/28887/29686	—
+ddi	2024	IJCAI	ZeroDDI: A Zero-Shot Drug-Drug Interaction Event Prediction Method with Semantic Enhanced Learning and Dual-modal Uniform Alignment	https://ijcai.org/proceedings/2024/671	—
+ddi	2023	IEEE/ACM TCBB	Enhancing Drug-Drug Interaction Prediction Using Deep Attention Neural Networks	https://pubmed.ncbi.nlm.nih.gov/35511833/	—
+repurpose	2026	IEEE TCBB	A Knowledge Graph-Driven Multimodal Framework for Drug-Disease Association Prediction	https://pubmed.ncbi.nlm.nih.gov/42611652/	—
+repurpose	2025	KDD	K-Paths: Reasoning over Graph Paths for Drug Repurposing and Drug Interaction Prediction	https://doi.org/10.1145/3711896.3737011	—
+repurpose	2025	Computational Biology and Chemistry	Knowledge graph applications and multi-relation learning for drug repurposing: A scoping review	https://pubmed.ncbi.nlm.nih.gov/39914071/	—
+repurpose	2025	Computers in Biology and Medicine	The use of knowledge graphs for drug repurposing: From classical machine learning algorithms to graph neural networks	https://pubmed.ncbi.nlm.nih.gov/40784078/	—
+repurpose	2024	Nature Medicine	A foundation model for clinician-centered drug repurposing	https://pubmed.ncbi.nlm.nih.gov/39322717/	https://github.com/mims-harvard/TxGNN
+repurpose	2024	Annual Review of Biomedical Data Science	Computational Approaches to Drug Repurposing: Methods, Challenges, and Opportunities	https://pubmed.ncbi.nlm.nih.gov/38598857/	—
+repurpose	2024	JCIM	EKGDR: An End-to-End Knowledge Graph-Based Method for Computational Drug Repurposing	https://pubmed.ncbi.nlm.nih.gov/38483449/	—
+repurpose	2024	Bioinformatics	HGTDR: Advancing drug repurposing with heterogeneous graph transformers	https://pubmed.ncbi.nlm.nih.gov/38913860/	—
+repurpose	2020	Health Informatics Journal	Knowledge-driven drug repurposing using a comprehensive drug knowledge graph	https://pubmed.ncbi.nlm.nih.gov/32674665/	—
+response	2026	Bioinformatics	Auditing Pretraining Label Exposure and Simple Baselines in Cell-Line-Blind Drug Response Prediction	https://pubmed.ncbi.nlm.nih.gov/43182983/	—
+response	2025	ISMB/ECCB · Bioinformatics	Understanding the sources of performance in deep drug response models reveals insights and improvements	https://doi.org/10.1093/bioinformatics/btaf255	—
+response	2024	ICML	Predicting Dose-Response Curves with Deep Neural Networks	https://proceedings.mlr.press/v235/alonso-campana24a.html	—
+response	2023	Briefings in Bioinformatics	A systematic assessment of deep learning methods for drug response prediction: from in vitro to clinical applications	https://pubmed.ncbi.nlm.nih.gov/36575826/	—
+response	2023	Briefings in Bioinformatics	Benchmark of embedding-based methods for accurate and transferable prediction of drug response	https://pubmed.ncbi.nlm.nih.gov/36961310/	—
+response	2023	Computers in Biology and Medicine	The prediction of drug sensitivity by multi-omics fusion reveals the heterogeneity of drug response in pan-cancer	https://pubmed.ncbi.nlm.nih.gov/37406589/	—
+response	2020	Molecular Omics	Modular within and between score for drug response prediction in cancer cell lines	https://pubmed.ncbi.nlm.nih.gov/31802092/	—
+response	2015	BMC Cancer	Anticancer drug sensitivity prediction in cell lines from baseline gene expression through recursive feature selection	https://pubmed.ncbi.nlm.nih.gov/26121976/	—
+response	2014	Genome Biology	Clinical drug response can be predicted using baseline gene expression levels and in vitro drug sensitivity in cell lines	https://pubmed.ncbi.nlm.nih.gov/24580837/	—
+admet	2026	Journal of Computer-aided Molecular Design	ADMET-vault: an interactive framework for real-time ADMET prediction and molecular optimization	https://pubmed.ncbi.nlm.nih.gov/42185606/	—
+admet	2025	ISMB/ECCB · Bioinformatics	ADME-drug-likeness: enriching molecular foundation models via pharmacokinetics-guided multi-task learning for drug-likeness prediction	https://doi.org/10.1093/bioinformatics/btaf259	—
+admet	2025	JCIM	Data Scaling and Generalization Insights for Medicinal Chemistry Deep Learning Models	https://pubmed.ncbi.nlm.nih.gov/40454949/	—
+admet	2024	JCIM	Conformalized Graph Learning for Molecular ADMET Property Prediction and Reliable Uncertainty Quantification	https://pubmed.ncbi.nlm.nih.gov/39571080/	—
+admet	2024	JCIM	Quantum-Informed Molecular Representation Learning Enhancing ADMET Property Prediction	https://pubmed.ncbi.nlm.nih.gov/38916580/	—
+admet	2023	Physical Chemistry Chemical Physics	Transformer-based deep learning method for optimizing ADMET properties of lead compounds	https://pubmed.ncbi.nlm.nih.gov/36597997/	—
+admet	2022	Journal of Molecular Modeling	ADMETboost: a web server for accurate ADMET prediction	https://pubmed.ncbi.nlm.nih.gov/36454321/	—
+admet	2022	Bioinformatics	Interpretable-ADMET: a web service for ADMET prediction and optimization based on deep neural representation	https://pubmed.ncbi.nlm.nih.gov/35561160/	—
+admet	2020	Journal of Medicinal Chemistry	Improvement in ADMET Prediction with Multitask Deep Featurization	https://pubmed.ncbi.nlm.nih.gov/32286824/	—
+admet	2019	Molecules	Modeling Physico-Chemical ADMET Endpoints with Multitask Graph Convolutional Networks	https://pubmed.ncbi.nlm.nih.gov/31877719/	—
+domain	2026	IEEE TCBB	Multi-Directional State Space Modeling for Deciphering Spatial Domains From Spatially Resolved Transcriptomics	https://pubmed.ncbi.nlm.nih.gov/42056000/	—
+domain	2025	Nucleic Acids Research	Benchmarking computational methods for detecting spatial domains and domain-specific spatially variable genes from spatial transcriptomics data	https://pubmed.ncbi.nlm.nih.gov/40240000/	—
+domain	2025	ICML	Global Context-aware Representation Learning for Spatially Resolved Transcriptomics	https://proceedings.mlr.press/v267/oh25d.html	—
+domain	2025	IEEE TCBB	Identifying Spatial Domains From Spatial Multi-Omics Data With Graph Mutual Information and Deep Subspace Learning	https://pubmed.ncbi.nlm.nih.gov/41182949/	—
+domain	2025	Nature Methods	Nicheformer: a foundation model for single-cell and spatial omics	https://www.nature.com/articles/s41592-025-02814-z	https://github.com/theislab/nicheformer
+domain	2025	ISMB/ECCB · Bioinformatics	Predicting fine-grained cell types from histology images through cross-modal learning in spatial transcriptomics	https://doi.org/10.1093/bioinformatics/btaf201	—
+domain	2025	NeurIPS	SAINT: Sequence-Aware Integration for Spatial Transcriptomics Multi-View Clustering	https://proceedings.neurips.cc/paper_files/paper/2025/hash/a86441358d4b88afe485f160dc6a982f-Abstract-Conference.html	—
+domain	2025	Journal of Genetics and Genomics	SpaGRA: Graph augmentation facilitates domain identification for spatially resolved transcriptomics	https://pubmed.ncbi.nlm.nih.gov/39362628/	—
+domain	2025	ICML	SToFM: a Multi-scale Foundation Model for Spatial Transcriptomics	https://proceedings.mlr.press/v267/zhao25p.html	—
+domain	2025	RECOMB	TissueMosaic enables cross-sample differential analysis of spatial transcriptomics datasets through self-supervised representation learning	https://doi.org/10.1007/978-3-031-90252-9_45	—
+domain	2024	IEEE/ACM TCBB	Enhancing Spatial Domain Identification in Spatially Resolved Transcriptomics Using Graph Convolutional Networks With Adaptively Feature-Spatial Balance and Contrastive Learning	https://pubmed.ncbi.nlm.nih.gov/39331553/	—
+domain	2024	GigaScience	stMMR: accurate and robust spatial domain identification from spatially resolved transcriptomics with multimodal feature representation	https://pubmed.ncbi.nlm.nih.gov/39607984/	—
+domain	2024	Bioinformatics	Unraveling spatial domain characterization in spatially resolved transcriptomics with robust graph contrastive clustering	https://pubmed.ncbi.nlm.nih.gov/39012523/	—
+domain	2023	Briefings in Bioinformatics	Graph deep learning enabled spatial domains identification for spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/37080761/	https://github.com/narutoten520/SCGDL
+domain	2023	Briefings in Bioinformatics	Identifying spatial domains of spatially resolved transcriptomics via multi-view graph convolutional networks	https://pubmed.ncbi.nlm.nih.gov/37544658/	—
+domain	2023	Journal of Genetics and Genomics	Integrating multi-modal information to detect spatial domains of spatial transcriptomics by graph attention network	https://pubmed.ncbi.nlm.nih.gov/37356752/	—
+domain	2022	Nature Communications	Deciphering spatial domains from spatially resolved transcriptomics with an adaptive graph attention auto-encoder	https://pubmed.ncbi.nlm.nih.gov/35365632/	—
+deconv	2026	Genome Biology	Benchmarking cell-type deconvolution in cross-platform transcriptomic data	https://pubmed.ncbi.nlm.nih.gov/42629550/	—
+deconv	2026	iScience	CoexpressDeconvolve enables reference-free single-cell-resolution deconvolution from spot-based spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/42733532/	—
+deconv	2025	Nature Reviews Genetics	Cell-type deconvolution methods for spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/40369312/	—
+deconv	2025	RECOMB	Joint imputation and deconvolution of gene expression across spatial transcriptomics platforms	https://doi.org/10.1007/978-3-031-90252-9_39	—
+deconv	2025	PLOS Computational Biology	Sparse deconvolution of cell type medleys in spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/40505018/	—
+deconv	2025	ISMB/ECCB · Bioinformatics	Spatial transcriptomics deconvolution methods generalize well to spatial chromatin accessibility data	https://doi.org/10.1093/bioinformatics/btaf268	—
+deconv	2024	Bioinformatics	NLSDeconv: an efficient cell-type deconvolution method for spatial transcriptomics data	https://pubmed.ncbi.nlm.nih.gov/39705170/	—
+deconv	2024	Journal of Computational Biology	SpatialCTD: A Large-Scale Tumor Microenvironment Spatial Transcriptomic Dataset to Evaluate Cell Type Deconvolution for Immuno-Oncology	https://pubmed.ncbi.nlm.nih.gov/39117342/	—
+deconv	2024	eLife	Spotless, a reproducible pipeline for benchmarking cell type deconvolution in spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/38787371/	—
+deconv	2024	Computer Methods and Programs in Biomedicine	STGAT: Graph attention networks for deconvolving spatial transcriptomics data	https://pubmed.ncbi.nlm.nih.gov/39461117/	—
+deconv	2023	Bioinformatics	Benchmarking and integration of methods for deconvoluting spatial transcriptomic data	https://pubmed.ncbi.nlm.nih.gov/36515467/	—
+align	2026	Journal of Computational Biology	GMSA: A Graph Matching and Point Cloud Registration-Based Method for Spatial Transcriptomics Data Alignment	https://pubmed.ncbi.nlm.nih.gov/42364090/	—
+align	2026	Nature Communications	Integrative cross-sample alignment and spatially differential gene analysis for spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/42350375/	—
+align	2026	JCIM	SpaVCCA Identifies Spatial Transcriptomics Domains Across Slices by Coupling Variational Autoencoder with Canonical Correlation Analysis	https://pubmed.ncbi.nlm.nih.gov/42462182/	—
+align	2025	Nucleic Acids Research	A comprehensive review of spatial transcriptomics data alignment and integration	https://pubmed.ncbi.nlm.nih.gov/40568931/	—
+align	2025	NeurIPS	JADE: Joint Alignment and Deep Embedding for Multi-Slice Spatial Transcriptomics	https://proceedings.neurips.cc/paper_files/paper/2025/hash/24b7e2d0ef3781a363911b9f2b1ba833-Abstract-Conference.html	—
+align	2025	CIKM	MUSE: A Multi-slice Joint Analysis Method for Spatial Transcriptomics Experiments	https://pubmed.ncbi.nlm.nih.gov/41527556/	—
+align	2025	ISMB/ECCB · Bioinformatics	Refinement strategies for Tangram for reliable single-cell to spatial mapping	https://doi.org/10.1093/bioinformatics/btaf194	—
+align	2025	Genome Biology	Spatial transcriptomic alignment, integration, and 3D reconstruction by STAIR	https://pubmed.ncbi.nlm.nih.gov/41398698/	—
+align	2025	RECOMB	Unified integration of spatial transcriptomics across platforms	https://doi.org/10.1007/978-3-031-90252-9_42	—
+align	2024	Genome Biology	Benchmarking clustering, alignment, and integration methods for spatial transcriptomics	https://pubmed.ncbi.nlm.nih.gov/39123269/	—
+align	2024	Computational and Structural Biotechnology Journal	Computational methods for alignment and integration of spatially resolved transcriptomics data	https://pubmed.ncbi.nlm.nih.gov/38495555/	—
+align	2024	GigaScience	spatiAlign: an unsupervised contrastive learning model for data integration of spatially resolved transcriptomics	https://pubmed.ncbi.nlm.nih.gov/39028588/	—
+align	2022	Nature Methods	Alignment and integration of spatial transcriptomics data	https://pubmed.ncbi.nlm.nih.gov/35577957/	https://github.com/raphael-group/paste
+communication	2026	Communications Biology	Advancing spatial cellular communication inference with ligand diffusion and transport model	https://pubmed.ncbi.nlm.nih.gov/41501529/	—
+communication	2026	Briefings in Bioinformatics	Decoding cell-cell communication in spatial transcriptomics: mechanistic insights, modeling constraints, and analytical caveats	https://pubmed.ncbi.nlm.nih.gov/42704267/	—
+communication	2026	IEEE Transactions on Neural Networks and Learning Systems	RegSDE-Comm: Neural Stochastic Differential Equation-Based Dynamic Spatial Accessibility Modeling for Spatial Cell-Cell Communication Inference	https://pubmed.ncbi.nlm.nih.gov/43192035/	—
+communication	2026	PLOS Computational Biology	Spatial cell-cell communication inference based on cell-spot-ligand-receptor heterogeneous graphs	https://pubmed.ncbi.nlm.nih.gov/42804522/	—
+communication	2025	Complex Networks	Cell signaling characterization for spatial transcriptomics (ST) data using network analysis	https://pubmed.ncbi.nlm.nih.gov/40510773/	—
+communication	2025	Genome Research	Dissecting multilayer cell-cell communications with signaling feedback loops from spatial transcriptomics data	https://pubmed.ncbi.nlm.nih.gov/40262896/	—
+communication	2022	Briefings in Bioinformatics	Cell-cell communication inference and analysis in the tumour microenvironments from single-cell transcriptomics: data resources and computational strategies	https://pubmed.ncbi.nlm.nih.gov/35753695/	—
+communication	2022	Nature Communications	Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk	https://pubmed.ncbi.nlm.nih.gov/35908020/	—
+communication	2021	Nature Communications	Inference and analysis of cell-cell communication using CellChat	https://pubmed.ncbi.nlm.nih.gov/33597522/	https://github.com/sqjin/CellChat
+histogene	2026	Nature Computational Science	HESpotEx: a dual-stream deep learning framework for spot-level gene expression prediction from histological images	https://pubmed.ncbi.nlm.nih.gov/42141326/	—
+histogene	2026	IEEE JBHI	Img2Gene: Debiased Spatially Resolved Transcriptomics With Biological Context From Pathology Images	https://pubmed.ncbi.nlm.nih.gov/41945845/	—
+histogene	2026	Medical Image Analysis	Spatial transcriptomics expression prediction from histopathology based on cross-modal mask reconstruction and contrastive learning	https://pubmed.ncbi.nlm.nih.gov/41330094/	—
+histogene	2026	Medical Image Analysis	STAG: Biologically guided spatial transcriptomics prediction via hypergraph learning	https://pubmed.ncbi.nlm.nih.gov/42425050/	—
+histogene	2025	Medical Image Analysis	Completing spatial transcriptomics data for gene expression prediction benchmarking	https://pubmed.ncbi.nlm.nih.gov/40885036/	—
+histogene	2025	Nucleic Acids Research	FmH2ST: foundation model-based spatial transcriptomics generation from histological images	https://pubmed.ncbi.nlm.nih.gov/40923764/	—
+histogene	2025	Methods	Inferring multi-slice spatially resolved gene expression from H&E-stained histology images with STMCL	https://pubmed.ncbi.nlm.nih.gov/39755346/	https://github.com/wenwenmin/STMCL
+histogene	2025	Nature Methods	Spatial gene expression at single-cell resolution from histology using deep learning with GHIST	https://pubmed.ncbi.nlm.nih.gov/40954301/	—
+histogene	2024	NeurIPS	HEST-1k: A Dataset For Spatial Transcriptomics and Histology Image Analysis	https://proceedings.neurips.cc/paper_files/paper/2024/hash/60a899cc31f763be0bde781a75e04458-Abstract-Datasets_and_Benchmarks_Track.html	—
+joint	2026	IEEE TPAMI	Graph-Embedded Deep Generative Clustering for Single-Cell Multi-Omics Data Integration	https://pubmed.ncbi.nlm.nih.gov/41734125/	—
+joint	2026	Advances in Experimental Medicine and Biology	Multi-omics Data Integration	https://pubmed.ncbi.nlm.nih.gov/42071151/	—
+joint	2026	STAR Protocols	Protocol for integrating and interpreting multi-omics data combining unsupervised and supervised data integrating approaches	https://pubmed.ncbi.nlm.nih.gov/42065969/	—
+joint	2025	Bioinformatics	CrossAttOmics: multiomics data integration with cross-attention	https://pubmed.ncbi.nlm.nih.gov/40358524/	—
+joint	2025	Bioinformatics	Multi-omics single-cell data alignment and integration with enhanced contrastive learning and differential attention mechanism	https://pubmed.ncbi.nlm.nih.gov/40795161/	—
+joint	2025	Briefings in Bioinformatics	sCIN: a contrastive learning framework for single-cell multi-omics data integration	https://pubmed.ncbi.nlm.nih.gov/40856525/	—
+joint	2024	NeurIPS	HEALNet: Multimodal Fusion for Heterogeneous Biomedical Data	https://proceedings.neurips.cc/paper_files/paper/2024/hash/765871e77d2ca65126d3d64d31aa6908-Abstract-Conference.html	—
+joint	2023	Cell Genomics	Multiset correlation and factor analysis enables exploration of multi-omics data	https://pubmed.ncbi.nlm.nih.gov/37601969/	—
+joint	2020	Genome Biology	MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data	https://pubmed.ncbi.nlm.nih.gov/32393329/	https://github.com/bioFAM/MOFA2
+joint	2018	Molecular Systems Biology	Multi-Omics Factor Analysis-a framework for unsupervised integration of multi-omics data sets	https://pubmed.ncbi.nlm.nih.gov/29925568/	—
+joint	2014	BMC Bioinformatics	A multivariate approach to the integration of multi-omics datasets	https://pubmed.ncbi.nlm.nih.gov/24884486/	—
+cross	2026	Genome Medicine	Aligned cross-modal integration and regulatory heterogeneity characterization of single-cell multiomic data with deep contrastive learning	https://pubmed.ncbi.nlm.nih.gov/41588477/	—
+cross	2026	ICLR	CDBridge: A Cross-omics Post-training Bridge Strategy for Context-aware Biological Modeling	https://proceedings.iclr.cc/paper_files/paper/2026/hash/f949c1f490beb42124a267b7476cd353-Abstract-Conference.html	—
+cross	2026	IEEE TCBB	scCMIA: Mutual Information-Guided Decoupled Learning for Robust Single-Cell Cross-Modal Integration	https://pubmed.ncbi.nlm.nih.gov/42678848/	—
+cross	2024	Genes	CrossMP: Enabling Cross-Modality Translation between Single-Cell RNA-Seq and Single-Cell ATAC-Seq through Web-Based Portal	https://pubmed.ncbi.nlm.nih.gov/39062661/	—
+cross	2021	PNAS	BABEL enables cross-modality translation between multiomic profiles at single-cell resolution	https://pubmed.ncbi.nlm.nih.gov/33827925/	https://github.com/wukevin/babel
+subtype	2025	Methods	Multi-Omics clustering by integrating clinical features from large language model	https://pubmed.ncbi.nlm.nih.gov/40180255/	—
+subtype	2024	Interdisciplinary Sciences, Computational Life Sciences	A Contrastive-Learning-Based Deep Neural Network for Cancer Subtyping by Integrating Multi-Omics Data	https://pubmed.ncbi.nlm.nih.gov/39230797/	—
+subtype	2024	Methods	Cancer subtype identification by multi-omics clustering based on interpretable feature and latent subspace learning	https://pubmed.ncbi.nlm.nih.gov/39326482/	—
+subtype	2024	Briefings in Bioinformatics	PartIES: a disease subtyping framework with Partition-level Integration using diffusion-Enhanced Similarities from multi-omics Data	https://pubmed.ncbi.nlm.nih.gov/39584699/	—
+subtype	2023	Briefings in Bioinformatics	Subtype-DCC: decoupled contrastive clustering method for cancer subtype identification based on multi-omics data	https://pubmed.ncbi.nlm.nih.gov/36702755/	—
+subtype	2022	Briefings in Bioinformatics	MDICC: novel method for multi-omics data integration and cancer subtype identification	https://pubmed.ncbi.nlm.nih.gov/35437603/	—
+subtype	2022	IEEE/ACM TCBB	Representation Learning for the Clustering of Multi-Omics Data	https://pubmed.ncbi.nlm.nih.gov/33600320/	—
+subtype	2021	Bioinformatics	Deep Subspace Mutual Learning for cancer subtypes prediction	https://pubmed.ncbi.nlm.nih.gov/34478501/	—
+subtype	2021	Bioinformatics	Subtype-GAN: a deep learning approach for integrative cancer subtyping of multi-omics data	https://pubmed.ncbi.nlm.nih.gov/33599254/	—
+paired	2026	ICLR	PETRI: Learning Unified Cell Embeddings from Unpaired Modalities via Early-Fusion Joint Reconstruction	https://proceedings.iclr.cc/paper_files/paper/2026/hash/f52329d64e0a0110408c6717e333c0b1-Abstract-Conference.html	—
+paired	2026	Journal of Biomedical Informatics	scCLIP: A contrastive masked-reconstruction framework for paired single-cell multi-omics integration	https://pubmed.ncbi.nlm.nih.gov/42419494/	—
+paired	2025	Bioinformatics	Guided co-clustering transfer across unpaired and paired single-cell multi-omics data	https://pubmed.ncbi.nlm.nih.gov/41325188/	—
+paired	2025	NeurIPS	scMRDR: A scalable and flexible framework for unpaired single-cell multi-omics data integration	https://proceedings.neurips.cc/paper_files/paper/2025/hash/e34d214dfb5b80212ac1b565aa41af55-Abstract-Conference.html	—
+paired	2024	Physical Review E	Biophysical model for joint analysis of chromatin and RNA sequencing data	https://pubmed.ncbi.nlm.nih.gov/39916216/	—
+paired	2024	Nucleic Acids Research	Liam tackles complex multimodal single-cell data integration challenges	https://pubmed.ncbi.nlm.nih.gov/38842910/	—
+paired	2024	NeurIPS	Semi-supervised Knowledge Transfer Across Multi-omic Single-cell Data	https://proceedings.neurips.cc/paper_files/paper/2024/hash/47f30d67bce3e9824928267e9355420f-Abstract-Conference.html	—
+paired	2023	Nature Methods	MultiVI: deep generative model for the integration of multimodal data	https://pubmed.ncbi.nlm.nih.gov/37386189/	https://github.com/scverse/scvi-tools
+paired	2023	Computers in Biology and Medicine	scJVAE: A novel method for integrative analysis of multimodal single-cell data	https://pubmed.ncbi.nlm.nih.gov/37030268/	—
+paired	2022	Nature Biotechnology	Multi-omics single-cell data integration and regulatory inference with graph-linked embedding	https://pubmed.ncbi.nlm.nih.gov/35501393/	—
+paired	2022	Nature Biotechnology	scJoint integrates atlas-scale single-cell RNA-seq and ATAC-seq data with transfer learning	https://pubmed.ncbi.nlm.nih.gov/35058621/	https://github.com/SydneyBioX/scJoint
+paired	2021	Nature Reviews Nephrology	Multi-omics integration in the age of million single-cell data	https://pubmed.ncbi.nlm.nih.gov/34417589/	—
+missing	2026	Nature Genetics	Mosaic integration of spatial multi-omics with SpaMosaic	https://pubmed.ncbi.nlm.nih.gov/42032296/	—
+missing	2025	Journal of Agricultural, Biological, and Environmental Statistics	Multi-omics Integrative Analysis for Incomplete Data Using Weighted p-Value Adjustment Approaches	https://pubmed.ncbi.nlm.nih.gov/40689041/	—
+missing	2023	Briefings in Bioinformatics	Multi-omics regulatory network inference in the presence of missing data	https://pubmed.ncbi.nlm.nih.gov/37670505/	—
+missing	2022	PNAS	Robust probabilistic modeling for single-cell multimodal mosaic integration and imputation via scVAEIT	https://pubmed.ncbi.nlm.nih.gov/36459654/	—
+missing	2016	BMC Bioinformatics	Handling missing rows in multi-omics data integration: multiple imputation in multiple factor analysis framework	https://pubmed.ncbi.nlm.nih.gov/27716030/	—
+spectra	2026	Analytical Chemistry	Instrument-Agnostic Machine Learning Framework for Accurate Prediction of Functional Groups from Tandem Mass Spectrometry	https://pubmed.ncbi.nlm.nih.gov/43010533/	—
+spectra	2026	Analytical Chemistry	SPHERE-MS: Hybrid Fragment-Vocabulary Modeling for Accurate and Efficient Tandem Mass Spectra Prediction	https://pubmed.ncbi.nlm.nih.gov/42975177/	—
+spectra	2025	The Journal of Physical Chemistry A	Comprehensive and Explainable Fragmentation: A Machine Learning Approach for Fast and Accurate Mass Spectrum Prediction	https://pubmed.ncbi.nlm.nih.gov/40194307/	—
+spectra	2025	Proteomics	CoSpred: Machine Learning Workflow to Predict Tandem Mass Spectrum in Proteomics	https://pubmed.ncbi.nlm.nih.gov/40583480/	—
+spectra	2025	Annual Review of Analytical Chemistry	Machine Learning in Small-Molecule Mass Spectrometry	https://pubmed.ncbi.nlm.nih.gov/40014655/	—
+spectra	2025	Briefings in Bioinformatics	SingleFrag: a deep learning tool for MS/MS fragment and spectral prediction and metabolite annotation	https://pubmed.ncbi.nlm.nih.gov/40641047/	—
+spectra	2024	Journal of the American Society for Mass Spectrometry	Advancing the Prediction of MS/MS Spectra Using Machine Learning	https://pubmed.ncbi.nlm.nih.gov/39258761/	—
+spectra	2018	Journal of Mass Spectrometry	ChemFrag: Chemically meaningful annotation of fragment ion mass spectra	https://pubmed.ncbi.nlm.nih.gov/30103269/	—
+metabolite	2026	Journal of the American Society for Mass Spectrometry	Benchmarking MS/MS Featurization Strategies for Machine Learning-Driven Metabolite Structure Annotation	https://pubmed.ncbi.nlm.nih.gov/42298320/	—
+metabolite	2026	Methods in Molecular Biology	Large-Scale Metabolite Annotation in Untargeted Metabolomics Using MetDNA	https://pubmed.ncbi.nlm.nih.gov/42680973/	—
+metabolite	2026	Analytical Chemistry	MetaboAnnotate: An AI-powered Multiagent Framework for Integrating Annotation Tools for Untargeted Metabolomics	https://pubmed.ncbi.nlm.nih.gov/42708764/	—
+metabolite	2024	Analytical Chemistry	CMSSP: A Contrastive Mass Spectra-Structure Pretraining Model for Metabolite Identification	https://pubmed.ncbi.nlm.nih.gov/39397774/	—
+metabolite	2024	NeurIPS	MassSpecGym: A benchmark for the discovery and identification of molecules	https://papers.neurips.cc/paper_files/paper/2024/file/c6c31413d5c53b7d1c343c1498734b0f-Paper-Datasets_and_Benchmarks_Track.pdf	https://github.com/pluskal-lab/MassSpecGym
+metabolite	2023	Journal of the American Society for Mass Spectrometry	Metabolite Annotation Confidence Score (MACS): A Novel MSI Identification Scoring Tool	https://pubmed.ncbi.nlm.nih.gov/37606933/	—
+metabolite	2020	Methods in Molecular Biology	Annotation of Specialized Metabolites from High-Throughput and High-Resolution Mass Spectrometry Metabolomics	https://pubmed.ncbi.nlm.nih.gov/31953820/	—
+metabolite	2014	Analytical Chemistry	MIDAS: a database-searching algorithm for metabolite identification in metabolomics	https://pubmed.ncbi.nlm.nih.gov/25157598/	—
+peptide	2026	Bioinformatics	Foundation model enables interpretable open and error-tolerant searching for mass spectrometry-based proteomics	https://pubmed.ncbi.nlm.nih.gov/42412798/	—
+peptide	2025	Methods in Molecular Biology	De Novo Sequencing of Peptides from Tandem Mass Spectra and Applications in Proteogenomics	https://pubmed.ncbi.nlm.nih.gov/39436593/	—
+peptide	2025	Food Chemistry	Deep learning-derived optimal annotation strategies to power the systematic mapping of peptide space	https://pubmed.ncbi.nlm.nih.gov/40639248/	—
+peptide	2025	Journal of Proteome Research	NovoRank: Refinement for De Novo Peptide Sequencing Based on Spectral Clustering and Deep Learning	https://pubmed.ncbi.nlm.nih.gov/39739539/	https://github.com/HanyangBISLab/NovoRank
+peptide	2024	Methods in Molecular Biology	Interpretation of Tandem Mass Spectrometry (MS-MS) Spectra for Peptide Analysis	https://pubmed.ncbi.nlm.nih.gov/38997483/	—
+peptide	2024	Journal of Proteome Research	PepPre: Promote Peptide Identification Using Accurate and Comprehensive Precursors	https://pubmed.ncbi.nlm.nih.gov/38157563/	—
+peptide	2024	Bioinformatics	SpecEncoder: deep metric learning for accurate peptide identification in proteomics	https://pubmed.ncbi.nlm.nih.gov/38940141/	—
+peptide	2023	Analytical Chemistry	DeepDetect: Deep Learning of Peptide Detectability Enhanced by Peptide Digestibility and Its Application to DIA Library Reduction	https://pubmed.ncbi.nlm.nih.gov/36908083/	—
+peptide	2023	Nature Communications	MSBooster: improving peptide identification rates using deep learning-based features	https://pubmed.ncbi.nlm.nih.gov/37500632/	—
+peptide	2022	Biophysics Reports	DIA-MS2pep: a library-free framework for comprehensive peptide identification from data-independent acquisition data	https://pubmed.ncbi.nlm.nih.gov/37287874/	—
+peptide	2019	Nature Methods	Deep learning enables de novo peptide sequencing from data-independent-acquisition mass spectrometry	https://pubmed.ncbi.nlm.nih.gov/30573815/	—
+retention	2026	JCIM	FastRet: Fast and Simple Retention Time Prediction in Liquid Chromatography	https://pubmed.ncbi.nlm.nih.gov/42670875/	—
+retention	2026	JCIM	IALA-LNN: Deep Learning for Peptide Retention Time Prediction Based on Improved Artificial Lemming Algorithm-Optimized Liquid Neural Networks	https://pubmed.ncbi.nlm.nih.gov/41701342/	—
+retention	2026	Analytical Chemistry	Unified Multitask Modeling for Retention Time Prediction Across Chromatographic Conditions	https://pubmed.ncbi.nlm.nih.gov/41885002/	—
+retention	2025	Journal of Chromatography A	RT-Pred: A web server for accurate, customized liquid chromatography retention time prediction of chemicals	https://pubmed.ncbi.nlm.nih.gov/40023050/	—
+retention	2021	Analytical Chemistry	Prediction of Liquid Chromatographic Retention Time with Graph Neural Networks to Assist in Small Molecule Identification	https://pubmed.ncbi.nlm.nih.gov/33406817/	—
+retention	2021	Bioinformatics	Probabilistic framework for integration of mass spectrum and retention time information in small molecule identification	https://pubmed.ncbi.nlm.nih.gov/33244585/	—
+retention	2021	Journal of Chromatography A	Retention time prediction in hydrophilic interaction liquid chromatography with graph neural network and transfer learning	https://pubmed.ncbi.nlm.nih.gov/34563892/	—
+retention	2020	Analytical Chemistry	Retip: Retention Time Prediction for Compound Annotation in Untargeted Metabolomics	https://pubmed.ncbi.nlm.nih.gov/32390414/	—
+retention	2019	Analytical Chemistry	Comprehensive and Empirical Evaluation of Machine Learning Algorithms for Small Molecule LC Retention Time Prediction	https://pubmed.ncbi.nlm.nih.gov/30702864/	—
+retention	2018	Bioinformatics	Liquid-chromatography retention order prediction for metabolite identification	https://pubmed.ncbi.nlm.nih.gov/30423079/	—
+msrep	2026	Talanta	MS2-SMILES AlignNet: A cross-modal contrastive learning framework for direct alignment of tandem mass spectra and molecular structures	https://pubmed.ncbi.nlm.nih.gov/42308958/	—
+msrep	2026	Nature Biotechnology	Self-supervised learning of molecular representations from millions of tandem mass spectra using DreaMS	https://www.nature.com/articles/s41587-025-02663-3	https://github.com/pluskal-lab/DreaMS
+msrep	2024	Analytical Chemistry	MSBERT: Embedding Tandem Mass Spectra into Chemically Rational Space by Mask Learning and Contrastive Learning	https://pubmed.ncbi.nlm.nih.gov/39397717/	—
+msrep	2024	Journal of Cheminformatics	TransExION: a transformer based explainable similarity metric for comparing IONS in tandem mass spectrometry	https://pubmed.ncbi.nlm.nih.gov/38807166/	—
+msrep	2023	Analytical Chemistry	Contrastive Learning-Based Embedder for the Representation of Tandem Mass Spectra	https://pubmed.ncbi.nlm.nih.gov/37172113/	—
+msrep	2022	Nature Methods	A learned embedding for efficient joint analysis of millions of mass spectra	https://pubmed.ncbi.nlm.nih.gov/35637305/	—
+msrep	2021	Journal of Proteomics	Deep learning embedder method and tool for mass spectra similarity search	https://pubmed.ncbi.nlm.nih.gov/33307250/	—
+msrep	2021	Journal of Cheminformatics	MS2DeepScore: a novel deep learning similarity measure to compare tandem mass spectra	https://pubmed.ncbi.nlm.nih.gov/34715914/	https://github.com/matchms/ms2deepscore
+msrep	2021	PLOS Computational Biology	Spec2Vec: Improved mass spectral similarity scoring through learning of structural relationships	https://pubmed.ncbi.nlm.nih.gov/33591968/	—
+segment	2026	Computer Methods and Programs in Biomedicine	Cell segmentation in microscopy images using a SAM-based U-Net architecture and a novel dataset	https://pubmed.ncbi.nlm.nih.gov/42224852/	—
+segment	2026	Journal of Imaging	Microscopy Cell Segmentation: Review and Benchmarking of Task-Specific and Foundation Models	https://pubmed.ncbi.nlm.nih.gov/42506143/	—
+segment	2026	Biotechnology Letters	Practical image- and workflow-dependent limits to automated cell counting	https://pubmed.ncbi.nlm.nih.gov/43130828/	—
+segment	2025	Nature Methods	Cellpose3: one-click image restoration for improved cellular segmentation	https://pubmed.ncbi.nlm.nih.gov/39939718/	https://github.com/MouseLand/cellpose
+segment	2023	IEEE Transactions on Medical Imaging	Domain Adapted Multitask Learning for Segmenting Amoeboid Cells in Microscopy	https://pubmed.ncbi.nlm.nih.gov/36044485/	—
+segment	2022	Nature Methods	Cellpose 2.0: how to train your own model	https://pubmed.ncbi.nlm.nih.gov/36344832/	https://github.com/MouseLand/cellpose
+segment	2021	EMBC	An Effective Deep Learning Framework for Cell Segmentation in Microscopy Images	https://pubmed.ncbi.nlm.nih.gov/34891922/	—
+segment	2021	Nature Methods	Cellpose: a generalist algorithm for cellular segmentation	https://pubmed.ncbi.nlm.nih.gov/33318659/	https://github.com/MouseLand/cellpose
+profile	2026	Methods in Molecular Biology	Analyzing Cell Painting PLUS Data Using Cell Profiler and KNIME Analytics Platform	https://pubmed.ncbi.nlm.nih.gov/41479047/	—
+profile	2026	Methods in Molecular Biology	Morphological Data Analysis: From Descriptor Development to Predictive Modeling	https://pubmed.ncbi.nlm.nih.gov/41479052/	—
+profile	2026	International Journal of Molecular Sciences	Retrieval-Based Evaluation of Cell Painting Feature Spaces Reveals Differences in the Preservation of Biologically Meaningful Phenotypic Similarity	https://pubmed.ncbi.nlm.nih.gov/42450000/	—
+profile	2025	CVPR Workshops	CellRep: A Multichannel Image Representation Learning Model	https://openaccess.thecvf.com/content/CVPR2025W/CVDD/papers/Phillips_CellRep_A_Multichannel_Image_Representation_Learning_Model_CVPRW_2025_paper.pdf	—
+profile	2024	Nature Methods	Cell Painting Gallery: an open resource for image-based profiling	https://pubmed.ncbi.nlm.nih.gov/39223397/	—
+profile	2019	Methods in Molecular Biology	The Cell Painting Assay as a Screening Tool for the Discovery of Bioactivities in New Chemical Matter	https://pubmed.ncbi.nlm.nih.gov/30519943/	—
+profile	2016	Nature Protocols	Cell Painting, a high-content image-based assay for morphological profiling using multiplexed fluorescent dyes	https://pubmed.ncbi.nlm.nih.gov/27560178/	—
+pathology	2026	ICLR	Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification	https://proceedings.iclr.cc/paper_files/paper/2026/hash/8ac50fd0a4eeeb1f077b17bb7c5353c3-Abstract-Conference.html	—
+pathology	2026	Bioengineering	Pathology Foundation Models: Evolution, Current Landscape, Challenges and Opportunities from a Technical and Clinical Perspective	https://pubmed.ncbi.nlm.nih.gov/42194333/	—
+pathology	2025	ICLR	A Multiscale Frequency Domain Causal Framework for Enhanced Pathological Analysis	https://proceedings.iclr.cc/paper_files/paper/2025/hash/22a94399f08a058383e9ef7516ed103f-Abstract-Conference.html	—
+pathology	2025	IEEE JBHI	PathBot: A Foundation Model for Pathological Image Analysis	https://pubmed.ncbi.nlm.nih.gov/41071690/	—
+pathology	2025	ICLR	PathGen-1.6M: 1.6 Million Pathology Image-text Pairs Generation through Multi-agent Collaboration	https://proceedings.iclr.cc/paper_files/paper/2025/hash/ebf8764ecf0688cdd9fe1e5a9c525d0d-Abstract-Conference.html	—
+pathology	2025	npj Digital Medicine	PathOrchestra: a comprehensive foundation model for computational pathology with over 100 diverse clinical-grade tasks	https://pubmed.ncbi.nlm.nih.gov/41258399/	—
+pathology	2025	Computers in Biology and Medicine	Tissue concepts: Supervised foundation models in computational pathology	https://pubmed.ncbi.nlm.nih.gov/39793348/	—
+pathology	2024	Nature Medicine	A foundation model for clinical-grade computational pathology and rare cancers detection	https://pubmed.ncbi.nlm.nih.gov/39039250/	—
+pathology	2024	Nature	A pathology foundation model for cancer diagnosis and prognosis prediction	https://pubmed.ncbi.nlm.nih.gov/39232164/	—
+pathology	2024	Nature Medicine	A visual-language foundation model for computational pathology	https://www.nature.com/articles/s41591-024-02856-4	https://github.com/mahmoodlab/CONCH
+pathology	2024	Nature	A whole-slide foundation model for digital pathology from real-world data	https://pubmed.ncbi.nlm.nih.gov/38778098/	https://github.com/prov-gigapath/prov-gigapath
+pathology	2024	CVPR	Generalizable Whole Slide Image Classification with Fine-Grained Visual-Semantic Interaction	https://openaccess.thecvf.com/content/CVPR2024/papers/Li_Generalizable_Whole_Slide_Image_Classification_with_Fine-Grained_Visual-Semantic_Interaction_CVPR_2024_paper.pdf	—
+pathology	2024	Medical Image Analysis	PathoDuet: Foundation models for pathological slide analysis of H&E and IHC stains	https://pubmed.ncbi.nlm.nih.gov/39106763/	—
+pathology	2024	CVPR	Quilt-LLaVA: Visual Instruction Tuning by Extracting Localized Narratives from Open-Source Histopathology Videos	https://openaccess.thecvf.com/content/CVPR2024/papers/Seyfioglu_Quilt-LLaVA_Visual_Instruction_Tuning_by_Extracting_Localized_Narratives_from_Open-Source_CVPR_2024_paper.pdf	—
+pathology	2024	Nature Medicine	Towards a general-purpose foundation model for computational pathology	https://www.nature.com/articles/s41591-024-02857-3	https://github.com/mahmoodlab/UNI
+pathology	2024	CVPR	Transcriptomics-guided Slide Representation Learning in Computational Pathology	https://openaccess.thecvf.com/content/CVPR2024/papers/Jaume_Transcriptomics-guided_Slide_Representation_Learning_in_Computational_Pathology_CVPR_2024_paper.pdf	—
+pathology	2023	Nature Medicine	A visual–language foundation model for pathology image analysis using medical Twitter	https://www.nature.com/articles/s41591-023-02504-3	https://github.com/PathologyFoundation/plip
+pathology	2023	medRxiv	Scaling Self-Supervised Learning for Histopathology with Masked Image Modeling	https://doi.org/10.1101/2023.07.21.23292757	https://github.com/owkin/HistoSSLscaling
+tracking	2025	Journal of Visualized Experiments	Analysis of Multidimensional Microscopy Data Using Cell-ACDC	https://pubmed.ncbi.nlm.nih.gov/41284619/	—
+tracking	2024	Briefings in Bioinformatics	SC-Track: a robust cell-tracking algorithm for generating accurate single-cell lineages from diverse cell segmentations	https://pubmed.ncbi.nlm.nih.gov/38704671/	—
+tracking	2020	Cell Reports	EllipTrack: A Global-Local Cell-Tracking Pipeline for 2D Fluorescence Time-Lapse Microscopy	https://pubmed.ncbi.nlm.nih.gov/32755578/	—
+tracking	2019	Methods in Molecular Biology	2D + Time Object Tracking Using Fiji and ilastik	https://pubmed.ncbi.nlm.nih.gov/31432491/	—
+tracking	2014	Bioinformatics	A benchmark for comparison of cell tracking algorithms	https://pubmed.ncbi.nlm.nih.gov/24526711/	—
+tracking	2013	IEEE JBHI	A robust algorithm for segmenting and tracking clustered cells in time-lapse fluorescent microscopy	https://pubmed.ncbi.nlm.nih.gov/25055315/	—
+tracking	2009	Journal of Microscopy	Automated tracking of migrating cells in phase-contrast video microscopy sequences using image registration	https://pubmed.ncbi.nlm.nih.gov/19335457/	—
+tracking	2007	MICCAI	Cell population tracking and lineage construction with spatiotemporal context	https://pubmed.ncbi.nlm.nih.gov/18044581/	—
+microscopy	2025	Methods in Molecular Biology	Deep Learning-Based Image Restoration and Super-Resolution for Fluorescence Microscopy: Overview and Resources	https://pubmed.ncbi.nlm.nih.gov/40220224/	—
+microscopy	2025	Optics Express	HD2Net: a deep learning framework for simultaneous denoising and deaberration in fluorescence microscopy	https://pubmed.ncbi.nlm.nih.gov/40798277/	—
+microscopy	2023	Microscopy	Edge effect of wide spectrum denoising in super-resolution microscopy	https://pubmed.ncbi.nlm.nih.gov/36744613/	—
+microscopy	2021	Nature Methods	Three-dimensional residual channel attention networks denoise and sharpen fluorescence microscopy image volumes	https://pubmed.ncbi.nlm.nih.gov/34059829/	—
+microscopy	2020	Neural Networks	Mu-net: Multi-scale U-net for two-photon microscopy image denoising and restoration	https://pubmed.ncbi.nlm.nih.gov/32078964/	—
+microscopy	2018	Nature Methods	Content-aware image restoration: pushing the limits of fluorescence microscopy	https://pubmed.ncbi.nlm.nih.gov/30478326/	—
+microscopy	2017	Methods	Super-resolution for everybody: An image processing workflow to obtain high-resolution images with a standard confocal microscope	https://pubmed.ncbi.nlm.nih.gov/27826080/	—
+microscopy	2013	IEEE Transactions on Image Processing	A Kalman filter approach for denoising and deblurring 3-D microscopy images	https://pubmed.ncbi.nlm.nih.gov/24122555/	—
+grn	2026	IEEE TCBB	Inferring Gene Regulatory Networks From Single-Cell Transcriptomics Jointly Through Graph Neural Networks and Transformer	https://pubmed.ncbi.nlm.nih.gov/42886592/	—
+grn	2026	IEEE JBHI	TransGRN: A Transfer Learning-Based Framework for Inferring Gene Regulatory Networks Across Cell Lines	https://pubmed.ncbi.nlm.nih.gov/41191474/	—
+grn	2025	NeurIPS	Gene Regulatory Network Inference in the Presence of Selection Bias and Latent Confounders	https://proceedings.neurips.cc/paper_files/paper/2025/hash/1b3035f142d6abc301fb0476151314b5-Abstract-Conference.html	—
+grn	2025	IEEE Transactions on Neural Networks and Learning Systems	GRACE: Unveiling Gene Regulatory Networks With Causal Mechanistic Graph Neural Networks in Single-Cell RNA-Sequencing Data	https://pubmed.ncbi.nlm.nih.gov/38896510/	—
+grn	2025	NeurIPS	KINDLE: Knowledge-Guided Distillation for Prior-Free Gene Regulatory Network Inference	https://proceedings.neurips.cc/paper_files/paper/2025/hash/b61094e0bf5e9211456a2d2d8a03bb80-Abstract-Conference.html	—
+grn	2024	NeurIPS	Pruning neural network models for gene regulatory dynamics using data and domain knowledge	https://proceedings.neurips.cc/paper_files/paper/2024/hash/d52d2281babd36913643392a09a56832-Abstract-Conference.html	—
+grn	2020	Nature Methods	Benchmarking algorithms for gene regulatory network inference from single-cell transcriptomic data	https://pubmed.ncbi.nlm.nih.gov/31907445/	https://github.com/Murali-group/Beeline
+grn	2020	Computers in Biology and Medicine	SCGRNs: Novel supervised inference of single-cell gene regulatory networks of complex diseases	https://pubmed.ncbi.nlm.nih.gov/32174324/	—
+grn	2017	Nature Methods	SCENIC: single-cell regulatory network inference and clustering	https://pubmed.ncbi.nlm.nih.gov/28991892/	https://github.com/aertslab/SCENIC
+grn	2014	Briefings in Bioinformatics	Supervised, semi-supervised and unsupervised inference of gene regulatory networks	https://pubmed.ncbi.nlm.nih.gov/23698722/	—
+interactome	2026	Briefings in Bioinformatics	The role of protein embeddings for protein-protein interaction prediction with graph neural networks	https://pubmed.ncbi.nlm.nih.gov/42319252/	—
+interactome	2024	Bioinformatics	DualNetGO: a dual network model for protein function prediction via effective feature selection	https://pubmed.ncbi.nlm.nih.gov/38963311/	—
+interactome	2023	Briefings in Bioinformatics	HNetGO: protein function prediction via heterogeneous network transformer	https://pubmed.ncbi.nlm.nih.gov/37861172/	—
+interactome	2023	Bioinformatics	Supervised biological network alignment with graph neural networks	https://pubmed.ncbi.nlm.nih.gov/37387160/	—
+interactome	2022	IEEE/ACM TCBB	Synergy Between Embedding and Protein Functional Association Networks for Drug Label Prediction Using Harmonic Function	https://pubmed.ncbi.nlm.nih.gov/33064647/	—
+interactome	2020	BMC Bioinformatics	Graph embeddings on gene ontology annotations for protein-protein interaction prediction	https://pubmed.ncbi.nlm.nih.gov/33323115/	—
+knowledge	2026	Bioinformatics	TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion	https://pubmed.ncbi.nlm.nih.gov/43133589/	—
+knowledge	2025	Bioinformatics	BioGraphFusion: graph knowledge embedding for biological completion and reasoning	https://pubmed.ncbi.nlm.nih.gov/40680165/	https://github.com/Y-TARL/BioGraphFusion
+knowledge	2024	Computational and Structural Biotechnology Journal	BioKGrapher: Initial evaluation of automated knowledge graph construction from biomedical literature	https://pubmed.ncbi.nlm.nih.gov/39502384/	—
+knowledge	2024	Artificial Intelligence in Medicine	Medical knowledge graph completion via fusion of entity description and type information	https://pubmed.ncbi.nlm.nih.gov/38658132/	—
+knowledge	2023	Scientific Data	Building a knowledge graph to enable precision medicine	https://pubmed.ncbi.nlm.nih.gov/36732524/	—
+knowledge	2022	IEEE JBHI	Biomedical Relation Extraction With Knowledge Graph-Based Recommendations	https://pubmed.ncbi.nlm.nih.gov/35536818/	—
+knowledge	2021	Nucleic Acids Research	CROssBAR: comprehensive resource of biomedical relations with knowledge graph representations	https://pubmed.ncbi.nlm.nih.gov/34181736/	—
+knowledge	2021	Expert Opinion on Drug Discovery	Knowledge graphs and their applications in drug discovery	https://pubmed.ncbi.nlm.nih.gov/33843398/	—
+knowledge	2021	BMC Medical Informatics and Decision Making	Path-based knowledge reasoning with textual semantic information for medical knowledge graph completion	https://pubmed.ncbi.nlm.nih.gov/34844576/	—
+knowledge	2021	Briefings in Bioinformatics	PharmKG: a dedicated knowledge graph benchmark for bomedical data mining	https://pubmed.ncbi.nlm.nih.gov/33341877/	—
+gene	2026	Computers in Biology and Medicine	Het2Gene: a phenotype-driven model for gene prioritization by heterogeneous graph embedding	https://pubmed.ncbi.nlm.nih.gov/41724063/	—
+gene	2024	Science Advances	Phenome-wide identification of therapeutic genetic targets, leveraging knowledge graphs, graph neural networks, and UK Biobank data	https://pubmed.ncbi.nlm.nih.gov/38718126/	—
+gene	2024	American Journal of Human Genetics	STIGMA: Single-cell tissue-specific gene prioritization using machine learning	https://pubmed.ncbi.nlm.nih.gov/38228144/	—
+gene	2023	Bioinformatics	XGDAG: explainable gene-disease associations via graph neural networks	https://pubmed.ncbi.nlm.nih.gov/37531293/	—
+gene	2022	ICLR	GeneDisco: A Benchmark for Experimental Design in Drug Discovery	https://arxiv.org/abs/2110.11875	https://github.com/genedisco/genedisco
+gene	2021	Human Genetics	A network-based machine-learning framework to identify both functional modules and disease genes	https://pubmed.ncbi.nlm.nih.gov/33409574/	—
+gene	2021	Nucleic Acids Research	Open Targets Genetics: systematic identification of trait-associated genes using large-scale genetics and functional genomics	https://pubmed.ncbi.nlm.nih.gov/33045747/	—
+gene	2020	American Journal of Human Genetics	Mantis-ml: Disease-Agnostic Gene Prioritization from High-Throughput Genomic Screens by Stochastic Semi-supervised Learning	https://pubmed.ncbi.nlm.nih.gov/32386536/	—
+gene	2017	Artificial Intelligence in Medicine	Gene2DisCo: Gene to disease using disease commonalities	https://pubmed.ncbi.nlm.nih.gov/28882544/	—
+pathway	2026	IEEE TCBB	Effect Size-Driven Pathway Meta-Analysis for Gene Expression Data	https://pubmed.ncbi.nlm.nih.gov/41284422/	—
+pathway	2025	Methods in Molecular Biology	Functional Pathway Inference Analysis (FPIA)	https://pubmed.ncbi.nlm.nih.gov/40779112/	—
+pathway	2020	Briefings in Bioinformatics	Comprehensive and critical evaluation of individualized pathway activity measurement tools on pan-cancer data	https://pubmed.ncbi.nlm.nih.gov/30462155/	—
+pathway	2018	Journal of Genetics and Genomics	CGPS: A machine learning-based approach integrating multiple gene set analysis tools for better prioritization of biologically relevant pathways	https://pubmed.ncbi.nlm.nih.gov/30292791/	—
+pathway	2013	BMC Bioinformatics	GSVA: gene set variation analysis for microarray and RNA-seq data	https://pubmed.ncbi.nlm.nih.gov/23323831/	—
+pathway	2003	Bioinformatics	Extracting active pathways from gene expression data	https://pubmed.ncbi.nlm.nih.gov/14534196/	—
+nlp	2026	LREC	Injecting Structured Biomedical Knowledge into Language Models:Continual Pretraining vs. GraphRAG	https://aclanthology.org/2026.lrec-1.855/	—
+nlp	2025	NEJM AI	A Multimodal Biomedical Foundation Model Trained from Fifteen Million Image-Text Pairs	https://pubmed.ncbi.nlm.nih.gov/42932457/	—
+nlp	2024	ClinicalNLP	A Multilevel Analysis of PubMed-only BERT-based Biomedical Models	https://aclanthology.org/2024.clinicalnlp-1.10/	—
+nlp	2024	arXiv	BioMedLM: A 2.7B Parameter Language Model Trained On Biomedical Text	https://arxiv.org/abs/2403.18421	https://github.com/stanford-crfm/BioMedLM
+nlp	2024	LREC	CamemBERT-bio: Leveraging Continual Pre-training for Cost-Effective Models on French Biomedical Data	https://aclanthology.org/2024.lrec-main.241/	—
+nlp	2024	Studies in Health Technology and Informatics	Comparative Evaluation of Pre-Trained Language Models for Biomedical Information Retrieval	https://pubmed.ncbi.nlm.nih.gov/39176920/	—
+nlp	2024	BioNLP	Pre-training data selection for biomedical domain adaptation using journal impact metrics	https://aclanthology.org/2024.bionlp-1.27/	—
+nlp	2023	ClinicalNLP	UMLS-KGI-BERT: Data-Centric Knowledge Integration in Transformers for Biomedical Entity Recognition	https://aclanthology.org/2023.clinicalnlp-1.35/	—
+nlp	2022	BioNLP	BioBART: Pretraining and Evaluation of A Biomedical Generative Language Model	https://aclanthology.org/2022.bionlp-1.9/	—
+nlp	2022	Briefings in Bioinformatics	BioGPT: generative pre-trained transformer for biomedical text generation and mining	https://pubmed.ncbi.nlm.nih.gov/36156661/	https://github.com/microsoft/BioGPT
+nlp	2022	ACL	LinkBERT: Pretraining Language Models with Document Links	https://aclanthology.org/2022.acl-long.551/	https://github.com/michiyasunaga/LinkBERT
+nlp	2021	ACM Transactions on Computing for Healthcare	Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing	https://arxiv.org/abs/2007.15779	—
+nlp	2020	Bioinformatics	BioBERT: a pre-trained biomedical language representation model for biomedical text mining	https://pubmed.ncbi.nlm.nih.gov/31501885/	https://github.com/dmis-lab/biobert
+nlp	2020	COLING	BioMedBERT: A Pre-trained Biomedical Language Model for QA and IR	https://aclanthology.org/2020.coling-main.59/	—
+nlp	2019	EMNLP-IJCNLP	SciBERT: A Pretrained Language Model for Scientific Text	https://aclanthology.org/D19-1371/	https://github.com/allenai/scibert
+extract	2026	Cell Reports Medicine	A unified framework and benchmark for generalizable biomedical knowledge extraction and applications with large language models	https://pubmed.ncbi.nlm.nih.gov/42580345/	—
+extract	2025	BioNLP	Benchmarking zero-shot biomedical relation triplet extraction across language model architectures	https://aclanthology.org/2025.bionlp-1.9/	—
+extract	2025	IEEE TCBB	Bi-Encoder-Based Approach to Biomedical Document-Level Entity Recognition and Relation Extraction	https://pubmed.ncbi.nlm.nih.gov/40811286/	—
+extract	2025	ISMB/ECCB · Bioinformatics	Enhancing biomedical relation extraction with directionality	https://doi.org/10.1093/bioinformatics/btaf226	—
+extract	2025	Findings of ACL	GLiM: Integrating Graph Transformer and LLM for Document-Level Biomedical Relation Extraction with Incomplete Labeling	https://aclanthology.org/2025.findings-acl.727/	—
+extract	2024	EMNLP	Bio-RFX: Refining Biomedical Extraction via Advanced Relation Classification and Structural Constraints	https://aclanthology.org/2024.emnlp-main.588/	—
+extract	2024	BioNLP	End-to-End Relation Extraction of Pharmacokinetic Estimates from the Scientific Literature	https://aclanthology.org/2024.bionlp-1.12/	—
+extract	2024	Artificial Intelligence in Medicine	From zero to hero: Harnessing transformers for biomedical named entity recognition in zero- and few-shot contexts	https://pubmed.ncbi.nlm.nih.gov/39197375/	—
+extract	2024	CL4Health	Intent Detection and Entity Extraction from Biomedical Literature	https://aclanthology.org/2024.cl4health-1.33/	—
+extract	2023	International Journal of Medical Informatics	Clinical named entity recognition and relation extraction using natural language processing of medical free text: A systematic review	https://pubmed.ncbi.nlm.nih.gov/37295138/	—
+extract	2022	Methods in Molecular Biology	BioBERT and Similar Approaches for Relation Extraction	https://pubmed.ncbi.nlm.nih.gov/35713867/	—
+extract	2022	Briefings in Bioinformatics	BioRED: a rich biomedical relation extraction dataset	https://pubmed.ncbi.nlm.nih.gov/35849818/	https://github.com/ncbi/BioRED
+extract	2022	Briefings in Bioinformatics	Deep learning joint models for extracting entities and relations in biomedical: a survey and comparison	https://pubmed.ncbi.nlm.nih.gov/36125190/	—
+extract	2021	NAACL	Self-Alignment Pretraining for Biomedical Entity Representations	https://aclanthology.org/2021.naacl-main.334/	https://github.com/cambridgeltl/sapbert
+retrieve	2026	Journal of the American Medical Informatics Association	A critical evaluation of generative query expansion on biomedical literature retrieval	https://pubmed.ncbi.nlm.nih.gov/41921511/	—
+retrieve	2026	Nature	Synthesizing scientific literature with retrieval-augmented language models	https://pubmed.ncbi.nlm.nih.gov/41639446/	—
+retrieve	2025	ACL	Query-driven Document-level Scientific Evidence Extraction from Biomedical Studies	https://aclanthology.org/2025.acl-long.1359/	—
+retrieve	2025	Findings of EMNLP	Scientific Paper Retrieval with LLM-Guided Semantic-Based Ranking	https://aclanthology.org/2025.findings-emnlp.108/	—
+retrieve	2024	PSB	Clinfo.ai: An Open-Source Retrieval-Augmented Large Language Model System for Answering Medical Questions using Scientific Literature	https://pubmed.ncbi.nlm.nih.gov/38160266/	—
+retrieve	2024	EACL	Comparing Knowledge Sources for Open-Domain Scientific Claim Verification	https://aclanthology.org/2024.eacl-long.128/	—
+retrieve	2024	DETERMIT	Complexity-Aware Scientific Literature Search: Searching for Relevant and Accessible Scientific Text	https://aclanthology.org/2024.determit-1.2/	—
+retrieve	2024	EMNLP	LitSearch: A Retrieval Benchmark for Scientific Literature Search	https://aclanthology.org/2024.emnlp-main.840/	—
+retrieve	2024	Nucleic Acids Research	PubTator 3.0: an AI-powered literature resource for unlocking biomedical knowledge	https://pubmed.ncbi.nlm.nih.gov/38572754/	—
+retrieve	2024	BioNLP	REAL: A Retrieval-Augmented Entity Linking Approach for Biomedical Concept Recognition	https://aclanthology.org/2024.bionlp-1.29/	—
+retrieve	2023	Bioinformatics	MedCPT: Contrastive Pre-trained Transformers with large-scale PubMed search logs for zero-shot biomedical information retrieval	https://pubmed.ncbi.nlm.nih.gov/37930897/	https://github.com/ncbi/MedCPT
+retrieve	2023	EMNLP	SciRepEval: A Multi-Format Benchmark for Scientific Document Representations	https://aclanthology.org/2023.emnlp-main.338/	https://github.com/allenai/SPECTER2
+retrieve	2022	Methods in Molecular Biology	Biomedical Literature Mining and Its Components	https://pubmed.ncbi.nlm.nih.gov/35713856/	—
+retrieve	2022	EMNLP	BioReader: a Retrieval-Enhanced Text-to-Text Transformer for Biomedical Literature	https://aclanthology.org/2022.emnlp-main.390/	—
+qa	2026	IEEE TCBB	Efficient Tuning Framework for Resource- Constrained Biomedical Question Answering	https://pubmed.ncbi.nlm.nih.gov/41489946/	—
+qa	2026	Database	MedHopQA: a disease-centred multi-hop reasoning benchmark and evaluation framework for LLM-based biomedical question answering	https://pubmed.ncbi.nlm.nih.gov/42742456/	—
+qa	2026	BioNLP	VERICITE: Evaluating Sentence-Level Citation Faithfulness in Retrieval-Augmented Medical Question Answering	https://aclanthology.org/2026.bionlp-1.62/	—
+qa	2024	LREC	DrBenchmark: A Large Language Understanding Evaluation Benchmark for French Biomedical Domain	https://aclanthology.org/2024.lrec-main.478/	—
+qa	2024	Computers in Biology and Medicine	MedConceptsQA: Open source medical concepts QA benchmark	https://pubmed.ncbi.nlm.nih.gov/39276611/	—
+qa	2024	Findings of EMNLP	SeRTS: Self-Rewarding Tree Search for Biomedical Retrieval-Augmented Generation	https://aclanthology.org/2024.findings-emnlp.71/	—
+qa	2024	BioNLP	Using Large Language Models to Evaluate Biomedical Query-Focused Summarisation	https://aclanthology.org/2024.bionlp-1.18/	—
+qa	2019	EMNLP-IJCNLP	PubMedQA: A Dataset for Biomedical Research Question Answering	https://aclanthology.org/D19-1259/	https://github.com/pubmedqa/pubmedqa
+qa	2017	Methods of Information in Medicine	A Machine Learning-based Method for Question Type Classification in Biomedical Question Answering	https://pubmed.ncbi.nlm.nih.gov/28361158/	—
+agent	2026	Cell Genomics	Agentic genomics: From pipeline automation to autonomous validation	https://pubmed.ncbi.nlm.nih.gov/42480539/	—
+agent	2026	Science	Autonomous biomedical research with an artificial intelligence agent	https://pubmed.ncbi.nlm.nih.gov/42424436/	—
+agent	2026	Patterns	BioMaster: Multi-agent system for automated bioinformatics analysis workflow	https://pubmed.ncbi.nlm.nih.gov/42630761/	—
+agent	2026	Briefings in Bioinformatics	Evaluating agentic bioinformatics through functionality, evidence, and validation	https://pubmed.ncbi.nlm.nih.gov/43084574/	—
+agent	2026	Smart Medicine	MacAma: Multi-AI Agent as a Co-Scientist for Automated Meta-Analysis	https://pubmed.ncbi.nlm.nih.gov/42549328/	—
+agent	2026	ICLR	SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation	https://proceedings.iclr.cc/paper_files/paper/2026/hash/047c84ec50bd8ea29349b996fc64af4b-Abstract-Conference.html	—
+agent	2026	Biology	Trustworthy Agentic AI in Bioinformatics: From Workflow Automation to Traceable and Validated Biological Inference	https://pubmed.ncbi.nlm.nih.gov/42737969/	—
+agent	2025	Findings of EMNLP	Agent Laboratory: Using LLM Agents as Research Assistants	https://aclanthology.org/2025.findings-emnlp.320/	—
+agent	2025	Computers in Biology and Medicine	LITERAS: Biomedical literature review and citation retrieval agents	https://pubmed.ncbi.nlm.nih.gov/40383055/	—
+agent	2025	NAACL	ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models	https://aclanthology.org/2025.naacl-long.342/	—
+agent	2025	NeurIPS	scPilot: Large Language Model Reasoning Toward Automated Single-Cell Analysis and Discovery	https://proceedings.neurips.cc/paper_files/paper/2025/hash/01dde7941bce255c2a061eef4fbb7fad-Abstract-Conference.html	—
+agent	2024	Advanced Science	An AI Agent for Fully Automated Multi-Omic Analyses	https://pubmed.ncbi.nlm.nih.gov/39361263/	—
+agent	2024	Findings of EMNLP	BLADE: Benchmarking Language Model Agents for Data-Driven Science	https://aclanthology.org/2024.findings-emnlp.815/	https://github.com/behavioral-data/BLADE
