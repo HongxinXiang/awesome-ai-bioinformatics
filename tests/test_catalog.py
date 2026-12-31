@@ -51,6 +51,19 @@ class CatalogTests(unittest.TestCase):
             self.assertIn(row.prediction, labels)
             self.assertIn(row.holdout, labels)
 
+    def test_homepage_navigation(self):
+        home = self.outputs["README.md"]
+        visible, _, disclosure = home.partition("<details>")
+        self.assertIn("](asset/bioinformatics.jpg)", visible)
+        self.assertNotIn("asset/landscape.svg", visible)
+        self.assertIn("## Browse by task", visible)
+        self.assertIn('id="research-landscape"', visible)
+        for task in self.db.tasks:
+            self.assertIn(build.taskref(self.db, task.id, prefix=""), visible)
+        for row in self.db.routes:
+            self.assertIn(f"| {build.text(row.input)} | {build.text(row.prediction)} | "
+                          f"{build.text(row.holdout)} |", disclosure.split("</details>")[0])
+
     def test_duplicate_url_is_rejected(self):
         with TemporaryDirectory() as td:
             dest = Path(td)

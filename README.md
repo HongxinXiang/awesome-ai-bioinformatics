@@ -1,53 +1,69 @@
-<p align="center"><img src="asset/logo.png" width="620" alt="Awesome AI Bioinformatics"></p>
+![Genomic signals and a DNA helix flow into a folded protein, cells and a network](asset/bioinformatics.jpg)
 
 # Awesome AI Bioinformatics
 
-[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
-[![License](https://img.shields.io/github/license/HongxinXiang/awesome-ai-bioinformatics)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/HongxinXiang/awesome-ai-bioinformatics)](https://github.com/HongxinXiang/awesome-ai-bioinformatics/commits/master/)
-
-A field guide for computer scientists working with biological data. Start with the data you have, find a prediction task, and compare methods under the same evaluation protocol.
-
-**[Datasets and benchmarks](benchmarks/README.md)** · **[Foundation models](models/README.md)** · **[Papers by venue](papers/README.md)** · **[Tutorials and tools](tutorials/README.md)** · **[Contribute](CONTRIBUTE.md)**
-
 <!-- catalog:start -->
 
-**12 fields** · **65 tasks** · **760 papers** · **129 data resources** · **66 models** · **66 learning resources and tools**
+A field guide to AI in biology. Explore **65 tasks** across **12 fields**, from protein folding to spatial omics.
 
-## Research landscape
-
-[![Examples of inputs, predictions and units to hold out across the research fields](asset/landscape.svg)](asset/landscape.svg)
+**[760 papers](papers/README.md)** · **[129 data resources](benchmarks/README.md)** · **[66 models](models/README.md)** · **[66 tutorials and tools](tutorials/README.md)** · **[Evaluation guide](benchmarks/evaluation.md)** · **[Contribute](CONTRIBUTE.md)**
 
 ## Browse by task
 
 | Field | Tasks |
 | --- | --- |
-| [Molecules](topics/mol/README.md) | [Molecular representations](topics/mol/README.md#mrepr) · [Property prediction](topics/mol/README.md#property) · [Conformation generation](topics/mol/README.md#conformer) · [Generation and optimization](topics/mol/README.md#molgen) · [Chemical diagram recognition](topics/mol/README.md#ocsr) · [Reaction and retrosynthesis prediction](topics/mol/README.md#reaction) |
-| [Proteins](topics/protein/README.md) | [Protein representation learning](topics/protein/README.md#plm) · [Structure prediction](topics/protein/README.md#structure) · [Function annotation](topics/protein/README.md#function) · [Variant scoring](topics/protein/README.md#mutation) · [Interaction prediction](topics/protein/README.md#ppi) · [Conformational dynamics](topics/protein/README.md#dynamics) |
-| [DNA and genomics](topics/dna/README.md) | [Genome language models](topics/dna/README.md#glm) · [Regulatory activity](topics/dna/README.md#regulatory) · [Noncoding variant effects](topics/dna/README.md#variant) · [Expression from sequence](topics/dna/README.md#expression) · [Chromatin contacts](topics/dna/README.md#genome3d) · [Genomic benchmarks](topics/dna/README.md#genomebench) |
-| [RNA and transcriptomics](topics/rna/README.md) | [RNA representations](topics/rna/README.md#rlm) · [Secondary structure](topics/rna/README.md#fold) · [Splice prediction](topics/rna/README.md#splice) · [RNA–protein binding](topics/rna/README.md#rbp) · [Noncoding RNA annotation](topics/rna/README.md#ncrna) |
-| [Single-cell biology](topics/cell/README.md) | [Cell foundation models](topics/cell/README.md#clm) · [Cell type annotation](topics/cell/README.md#annotation) · [Integration and batch correction](topics/cell/README.md#batch) · [Trajectory inference](topics/cell/README.md#trajectory) · [Perturbation response](topics/cell/README.md#perturb) |
-| [Drug discovery](topics/drug/README.md) | [Drug–target interaction](topics/drug/README.md#dti) · [Binding affinity](topics/drug/README.md#affinity) · [Molecular docking](topics/drug/README.md#dock) · [Drug–drug interaction](topics/drug/README.md#ddi) · [Drug repurposing](topics/drug/README.md#repurpose) · [Drug response](topics/drug/README.md#response) · [ADMET](topics/drug/README.md#admet) |
-| [Spatial omics](topics/spatial/README.md) | [Spatial domains](topics/spatial/README.md#domain) · [Cell type deconvolution](topics/spatial/README.md#deconv) · [Spatial alignment](topics/spatial/README.md#align) · [Cell communication](topics/spatial/README.md#communication) · [Expression from histology](topics/spatial/README.md#histogene) |
-| [Multi-omics](topics/multi/README.md) | [Joint embeddings](topics/multi/README.md#joint) · [Cross-modality prediction](topics/multi/README.md#cross) · [Patient stratification](topics/multi/README.md#subtype) · [Single-cell multi-omics](topics/multi/README.md#paired) · [Missing modalities](topics/multi/README.md#missing) |
-| [Mass spectrometry](topics/ms/README.md) | [Spectrum prediction](topics/ms/README.md#spectra) · [Metabolite identification](topics/ms/README.md#metabolite) · [Peptide identification](topics/ms/README.md#peptide) · [Retention time](topics/ms/README.md#retention) · [Spectral representations](topics/ms/README.md#msrep) |
-| [Biomedical imaging](topics/image/README.md) | [Cell segmentation](topics/image/README.md#segment) · [Morphological profiling](topics/image/README.md#profile) · [Computational pathology](topics/image/README.md#pathology) · [Cell tracking](topics/image/README.md#tracking) · [Microscopy restoration](topics/image/README.md#microscopy) |
-| [Biological networks](topics/network/README.md) | [Gene regulatory networks](topics/network/README.md#grn) · [Protein networks](topics/network/README.md#interactome) · [Knowledge graphs](topics/network/README.md#knowledge) · [Disease gene prioritization](topics/network/README.md#gene) · [Pathway inference](topics/network/README.md#pathway) |
-| [Biomedical language models and agents](topics/llm/README.md) | [Biomedical pretraining](topics/llm/README.md#nlp) · [Entity and relation extraction](topics/llm/README.md#extract) · [Literature retrieval](topics/llm/README.md#retrieve) · [Question answering](topics/llm/README.md#qa) · [Research assistants](topics/llm/README.md#agent) |
+| **[Molecules](topics/mol/README.md)** | [Molecular representations](topics/mol/README.md#mrepr) · [Property prediction](topics/mol/README.md#property) · [Conformation generation](topics/mol/README.md#conformer) · [Generation and optimization](topics/mol/README.md#molgen) · [Chemical diagram recognition](topics/mol/README.md#ocsr) · [Reaction and retrosynthesis prediction](topics/mol/README.md#reaction) |
+| **[Proteins](topics/protein/README.md)** | [Protein representation learning](topics/protein/README.md#plm) · [Structure prediction](topics/protein/README.md#structure) · [Function annotation](topics/protein/README.md#function) · [Variant scoring](topics/protein/README.md#mutation) · [Interaction prediction](topics/protein/README.md#ppi) · [Conformational dynamics](topics/protein/README.md#dynamics) |
+| **[DNA and genomics](topics/dna/README.md)** | [Genome language models](topics/dna/README.md#glm) · [Regulatory activity](topics/dna/README.md#regulatory) · [Noncoding variant effects](topics/dna/README.md#variant) · [Expression from sequence](topics/dna/README.md#expression) · [Chromatin contacts](topics/dna/README.md#genome3d) · [Genomic benchmarks](topics/dna/README.md#genomebench) |
+| **[RNA and transcriptomics](topics/rna/README.md)** | [RNA representations](topics/rna/README.md#rlm) · [Secondary structure](topics/rna/README.md#fold) · [Splice prediction](topics/rna/README.md#splice) · [RNA–protein binding](topics/rna/README.md#rbp) · [Noncoding RNA annotation](topics/rna/README.md#ncrna) |
+| **[Single-cell biology](topics/cell/README.md)** | [Cell foundation models](topics/cell/README.md#clm) · [Cell type annotation](topics/cell/README.md#annotation) · [Integration and batch correction](topics/cell/README.md#batch) · [Trajectory inference](topics/cell/README.md#trajectory) · [Perturbation response](topics/cell/README.md#perturb) |
+| **[Drug discovery](topics/drug/README.md)** | [Drug–target interaction](topics/drug/README.md#dti) · [Binding affinity](topics/drug/README.md#affinity) · [Molecular docking](topics/drug/README.md#dock) · [Drug–drug interaction](topics/drug/README.md#ddi) · [Drug repurposing](topics/drug/README.md#repurpose) · [Drug response](topics/drug/README.md#response) · [ADMET](topics/drug/README.md#admet) |
+| **[Spatial omics](topics/spatial/README.md)** | [Spatial domains](topics/spatial/README.md#domain) · [Cell type deconvolution](topics/spatial/README.md#deconv) · [Spatial alignment](topics/spatial/README.md#align) · [Cell communication](topics/spatial/README.md#communication) · [Expression from histology](topics/spatial/README.md#histogene) |
+| **[Multi-omics](topics/multi/README.md)** | [Joint embeddings](topics/multi/README.md#joint) · [Cross-modality prediction](topics/multi/README.md#cross) · [Patient stratification](topics/multi/README.md#subtype) · [Single-cell multi-omics](topics/multi/README.md#paired) · [Missing modalities](topics/multi/README.md#missing) |
+| **[Mass spectrometry](topics/ms/README.md)** | [Spectrum prediction](topics/ms/README.md#spectra) · [Metabolite identification](topics/ms/README.md#metabolite) · [Peptide identification](topics/ms/README.md#peptide) · [Retention time](topics/ms/README.md#retention) · [Spectral representations](topics/ms/README.md#msrep) |
+| **[Biomedical imaging](topics/image/README.md)** | [Cell segmentation](topics/image/README.md#segment) · [Morphological profiling](topics/image/README.md#profile) · [Computational pathology](topics/image/README.md#pathology) · [Cell tracking](topics/image/README.md#tracking) · [Microscopy restoration](topics/image/README.md#microscopy) |
+| **[Biological networks](topics/network/README.md)** | [Gene regulatory networks](topics/network/README.md#grn) · [Protein networks](topics/network/README.md#interactome) · [Knowledge graphs](topics/network/README.md#knowledge) · [Disease gene prioritization](topics/network/README.md#gene) · [Pathway inference](topics/network/README.md#pathway) |
+| **[Biomedical language models and agents](topics/llm/README.md)** | [Biomedical pretraining](topics/llm/README.md#nlp) · [Entity and relation extraction](topics/llm/README.md#extract) · [Literature retrieval](topics/llm/README.md#retrieve) · [Question answering](topics/llm/README.md#qa) · [Research assistants](topics/llm/README.md#agent) |
+
+<a id="research-landscape"></a>
+
+<details>
+<summary><strong>What should the model generalize to?</strong> See example test splits for all 12 fields.</summary>
+
+Choose a test set that reflects the intended use. For example, to study transfer to unseen patients, keep all samples from each patient in the same split.
+
+| Field | Input | Prediction | Hold out |
+| --- | --- | --- | --- |
+| [Molecules](topics/mol/README.md) | Molecular graphs | Property or conformer | Scaffold |
+| [Proteins](topics/protein/README.md) | Sequences and structures | Function or fold | Homology cluster |
+| [DNA and genomics](topics/dna/README.md) | Genomic intervals | Regulatory activity | Chromosome |
+| [RNA and transcriptomics](topics/rna/README.md) | Transcripts | Base pairs or splice sites | RNA family |
+| [Single-cell biology](topics/cell/README.md) | Single-cell counts | Cell identity or response | Donor or perturbation |
+| [Drug discovery](topics/drug/README.md) | Compounds and targets | Affinity or sensitivity | Drug or target |
+| [Spatial omics](topics/spatial/README.md) | Counts and coordinates | Tissue domains | Specimen |
+| [Multi-omics](topics/multi/README.md) | Paired assays | Missing measurements | Individual |
+| [Mass spectrometry](topics/ms/README.md) | Fragment spectra | Analyte identity | Compound |
+| [Biomedical imaging](topics/image/README.md) | Microscopy and slides | Masks or slide labels | Patient or plate |
+| [Biological networks](topics/network/README.md) | Nodes and relations | Missing associations | Entity or time |
+| [Biomedical language models and agents](topics/llm/README.md) | Articles and questions | Ranked evidence | Document or time |
+
+[View as a diagram](asset/landscape.svg) · [Open the TSV file](data/routes.tsv)
+
+</details>
 
 <!-- catalog:end -->
 
 ## Where to start
 
-| Your question | First stop | What to check |
+| Research question | Start here | What to check |
 | --- | --- | --- |
-| Can my model predict properties of a new chemical series? | [Molecular property prediction](topics/mol/README.md#property) | Scaffold overlap, duplicate structures and missing assay labels |
-| Can embeddings recognize a remote protein family? | [Protein representation learning](topics/protein/README.md#plm) | Sequence identity, alignment coverage and the probe budget |
-| Does a longer input help predict regulatory effects? | [DNA and genomics](topics/dna/README.md#regulatory) | Identical loci, usable context and overlap between windows |
+| Can I predict properties of a new chemical series? | [Molecular properties](topics/mol/README.md#property) | Shared scaffolds, duplicate structures and missing assay labels |
+| Can embeddings recognize a distant protein family? | [Protein representations](topics/protein/README.md#plm) | Sequence identity, alignment coverage and probe budget |
+| Does longer DNA context improve regulatory predictions? | [Regulatory activity](topics/dna/README.md#regulatory) | Identical loci, usable context and window overlap |
 | Can a model predict the effect of an unseen drug? | [Single-cell perturbations](topics/cell/README.md#perturb) | Drug-disjoint splits, matched controls and simple baselines |
-| Can a model retrieve the relevant paper and support its answer? | [Evidence retrieval](topics/llm/README.md#retrieve) | Corpus date, article versions and citation support |
+| Can a model find evidence for its answer? | [Literature retrieval](topics/llm/README.md#retrieve) | Corpus date, article versions and citation support |
 
-See the [evaluation guide](benchmarks/evaluation.md) for worked examples. The [paper index](papers/README.md) covers selected publications. Each venue has a selective reading list.
+The [evaluation guide](benchmarks/evaluation.md) walks through five comparisons, including a test of whether longer DNA context helps and a worked example of gene ranking.
 
 ## Collections
 
@@ -87,3 +103,7 @@ Thanks to [all contributors](https://github.com/HongxinXiang/awesome-ai-bioinfor
 <a id="tutorials"></a>
 
 **Further reading** · [Conferences](conferences/README.md) · [Tutorials](tutorials/README.md) · [Original table of contents](chapters/README.md)
+
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+[![License](https://img.shields.io/github/license/HongxinXiang/awesome-ai-bioinformatics)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/HongxinXiang/awesome-ai-bioinformatics)](https://github.com/HongxinXiang/awesome-ai-bioinformatics/commits/master/)

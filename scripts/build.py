@@ -65,16 +65,35 @@ def selected(db, name, key):
 
 
 def render_home(db, original):
-    intro = (f"**{len(db.topics)} fields** · **{len(db.tasks)} tasks** · **{len(db.papers)} papers** · "
-             f"**{len(db.datasets)} data resources** · **{len(db.models)} models** · **{len(db.resources)} learning resources and tools**")
-    rows = []
+    intro = (f"A field guide to AI in biology. Explore **{len(db.tasks)} tasks** across "
+             f"**{len(db.topics)} fields**, from protein folding to spatial omics.")
+    indexes = [
+        (f"{len(db.papers)} papers", "papers/README.md"),
+        (f"{len(db.datasets)} data resources", "benchmarks/README.md"),
+        (f"{len(db.models)} models", "models/README.md"),
+        (f"{len(db.resources)} tutorials and tools", "tutorials/README.md"),
+        ("Evaluation guide", "benchmarks/evaluation.md"),
+        ("Contribute", "CONTRIBUTE.md"),
+    ]
+    rows, examples = [], []
     for d in db.topics:
         path = f"topics/{d.id}/README.md"
         tasks = [link(t.task, path + "#" + t.id) for t in db.tasks_by_domain[d.id]]
-        rows.append([link(d.title, path), " · ".join(tasks)])
-    body = "\n\n".join([intro, "## Research landscape",
-        "[![Examples of inputs, predictions and units to hold out across the research fields](asset/landscape.svg)](asset/landscape.svg)",
-        "## Browse by task", table(["Field", "Tasks"], rows)])
+        rows.append(["**" + link(d.title, path) + "**", " · ".join(tasks)])
+        r = db.route[d.id]
+        examples.append([link(d.title, path), text(r.input), text(r.prediction), text(r.holdout)])
+    body = "\n\n".join([
+        intro, " · ".join("**" + link(name, url) + "**" for name, url in indexes),
+        "## Browse by task", table(["Field", "Tasks"], rows),
+        anchor("research-landscape"),
+        "<details>\n<summary><strong>What should the model generalize to?</strong> "
+        f"See example test splits for all {len(db.topics)} fields.</summary>",
+        "Choose a test set that reflects the intended use. For example, to study transfer to "
+        "unseen patients, keep all samples from each patient in the same split.",
+        table(["Field", "Input", "Prediction", "Hold out"], examples),
+        "[View as a diagram](asset/landscape.svg) · [Open the TSV file](data/routes.tsv)",
+        "</details>",
+    ])
     start, end = "<!-- catalog:start -->", "<!-- catalog:end -->"
     require(original.count(start) == original.count(end) == 1, "Missing README markers")
     return original.split(start)[0] + start + "\n\n" + body + "\n\n" + end + original.split(end)[1]
